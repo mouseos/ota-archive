@@ -1,0 +1,25 @@
+{
+  "preBuild": "TECNO/H6113/TECNO-KC2:9/PPR1.180610.011/AI-190925V186:user/release-keys",
+  "postBuild": "TECNO/H6113/TECNO-KC2:9/PPR1.180610.011/AI-200117V257:user/release-keys",
+  "postTimestamp": 1579272361,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/tecno_tecnokc2_h6113/a6b109f06265bb5cc9f748dcbdd22dd667e6082f.zip",
+  "sizeBytes": 821965038,
+  "securityPatch": "2020-01-05",
+  "sdk": "28",
+  "device": "TECNO-KC2",
+  "checkinDevice": "TECNO-KC2",
+  "title": "KC2-H6113AI-P-190925V186-200117V257_20200118095241",
+  "description": "Caution! This update may crash rooted devices. <br>\nPlease plug in charger to OTA upgrade when power is lower than 50%. <br>\nUpdate Version: KC2-H6113AI-P-200117V257<br>\nChanged Functions: <br>\n1. Updated Google Security Patch to Jan 5, 2020. <br>\n2. Updated Google GMS Package to 9_201911. <br>\n\nFixed issues:  <br>\n1. Optimized the stability issue from user feedback. <br>\n\nReminding: <br>\n1. Optimized system stability and performance while fixing other issues. <br>\n2. Visit the TECNO spot forum (http://bbs.tecno-mobile.com) for more information. <br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 471,
+  "archiveUrls": []
+}
