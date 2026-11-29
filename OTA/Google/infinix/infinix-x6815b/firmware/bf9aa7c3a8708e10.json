@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6815B-OP/Infinix-X6815B:12/SP1A.210812.016/221217V275:user/release-keys",
+  "postBuild": "Infinix/X6815B-OP/Infinix-X6815B:12/SP1A.210812.016/230524V404:user/release-keys",
+  "postTimestamp": 1684919995,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/fafce0105269c315dcf102c6d73530d8515a40af.zip",
+  "sizeBytes": 901558808,
+  "securityPatch": "2023-05-05",
+  "sdk": "31",
+  "device": "Infinix-X6815B",
+  "checkinDevice": "Infinix-X6815B",
+  "title": "X6815B-H772AB-S-OP-221217V275-230524V404_20230524175953",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version: X6815B-H772AB-S-OP-230524V404<br>\n\nOptimized Issues:<br>\n1. Updated Google Security Patch to May. 5, 2023.<br>\n2. Improved the user experience.<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3015,
+  "archiveUrls": []
+}
