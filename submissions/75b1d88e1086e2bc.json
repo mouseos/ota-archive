@@ -1,0 +1,9 @@
+{
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/9a3ae393b83166a55512a058f751cd18f64dcf0c.zip",
+  "fingerprint": "google/husky/husky:17/CP4A.261105.040.A1/16581829:user/release-keys",
+  "manufacturer": "nothing",
+  "brand": "google",
+  "model": "pixel_8_pro",
+  "title": "Android 17",
+  "description": "このアップデートでは、デバイスの重大なバグの修正、パフォーマンスと安定性の改善が行われています。詳しくは <a href=\"http://g.co/pixel/community\">g.co/pixel/community</a> をご覧ください。\n\n<p>モバイル ネットワーク経由で、またはローミング時にアップデートをダウンロードすると、追加料金が発生する場合があります。"
+}
