@@ -22,5 +22,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "app",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-kyocera-kyg01/bfa4fff32d0b978c4e7d80cf7b2e86a566825e67.zip"
+  ]
 }
