@@ -1,0 +1,28 @@
+{
+  "preBuild": "Nokia/Apollo_00EEA/APO_sprout:14/UKQ1.231003.002/00WW_3_23I:user/release-keys|Nokia/Apollo_00WW/APO_sprout:14/UKQ1.231003.002/00WW_3_23I:user/release-keys",
+  "postBuild": "Nokia/Apollo_00EEA/APO_sprout:14/UKQ1.231003.002/00WW_3_23K:user/release-keys|Nokia/Apollo_00WW/APO_sprout:14/UKQ1.231003.002/00WW_3_23K:user/release-keys",
+  "postTimestamp": 1769152580,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/f8e0033d7fab643be3921b615730540b133fffeb.zip",
+  "sizeBytes": 104228692,
+  "securityPatch": "2026-01-05",
+  "sdk": "34",
+  "device": "APO_sprout",
+  "checkinDevice": "APO_sprout",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2026-01<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3020,
+  "archiveUrls": []
+}
