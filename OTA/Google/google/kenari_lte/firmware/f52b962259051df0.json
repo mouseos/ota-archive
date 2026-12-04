@@ -26,5 +26,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 3345,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-google-kenari_lte/fe673c9b7be620f449fad2b0693aaa0150b688f1.zip"
+  ]
 }
