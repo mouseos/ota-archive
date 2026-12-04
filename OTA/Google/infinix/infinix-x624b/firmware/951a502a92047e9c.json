@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-190426V223:user/release-keys",
+  "postBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-190603V233:user/release-keys",
+  "postTimestamp": 1559547461,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx624b_h8026/bcabe4b9040c00828c74f7333981986e038c9338.zip",
+  "sizeBytes": 91257485,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X624B",
+  "checkinDevice": "Infinix-X624B",
+  "title": "X624B-H8026IJK-O-190426V223-190603V233_20190604190222",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\n<b>Update Version:</b>X624B-H8026IJK-O-190603V233 <br>\n<b>Changed Functions:</b><br>\n<li>1. Temporarily removed online lock screen wallpaper setting on this version for certification reason, recommend download 3rd Party apps to set if need. </li>\n<b>Fixed issues:</b><br>\n<li>1. Fixed Gboard install issue </li>\n<b>Reminding:</b><br>\n<li>1.Optimized system stability and performance while fixing other issues.</li>\n<li>2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.</li>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 79429632,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3516,
+  "archiveUrls": []
+}

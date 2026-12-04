@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6531B-OP/Infinix-X6531B:14/UP1A.231005.007/251110V1089:user/release-keys",
+  "postBuild": "Infinix/X6531B-OP/Infinix-X6531B:14/UP1A.231005.007/251218V1100:user/release-keys",
+  "postTimestamp": 1766030903,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/2038f74562bf9cfc5e111b90b221b8c47706279e.zip",
+  "sizeBytes": 155876466,
+  "securityPatch": "2026-01-01",
+  "sdk": "34",
+  "device": "Infinix-X6531B",
+  "checkinDevice": "Infinix-X6531B",
+  "title": "X6531B-V631BAeAfAgAhAiAjAkAmAnAoAp-U-OP-251110V1089-251218V1100_20251219165353",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6531B-V631BAeAfAgAhAiAjAkAmAnAoAp-U-OP-251218V1100<br><br>Changed Functions:<br>1. Updated Google Security Patch to January 1, 2026.<br><br>Fixed Issues:<br>1. Improved the system stability.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3501,
+  "archiveUrls": []
+}

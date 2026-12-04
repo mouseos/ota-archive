@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-190620V239:user/release-keys",
+  "postBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-190716V245:user/release-keys",
+  "postTimestamp": 1563252319,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx624b_h8026/fe0f7cf96d2fe1eefa1ba728f765227b15522225.zip",
+  "sizeBytes": 197353229,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X624B",
+  "checkinDevice": "Infinix-X624B",
+  "title": "X624B-H8026IJK-O-190620V239-190716V245_20190717184847",
+  "description": "Caution! This update may crash rooted devices.<br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br> \nUpdate Version: X624B-H8026IJK-O-190716V245<br> \nOptimized issues:<br> \n1.Updated to the Google Security Patch 201908<br> \n2.The XClub App just updates to V4.0.0, new version, new UI, new experience. Discover breaking news, funny jokes, and hot topics here, also can join in any topic you are interested in, get your news, ask for advice, discuss and share your opinions. Under workable network and open XClub app to click the update button now<br> \nReminding:<br> \n1.Optimized system stability and performance while fixing other issues.<br> \n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 77406208,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3523,
+  "archiveUrls": []
+}

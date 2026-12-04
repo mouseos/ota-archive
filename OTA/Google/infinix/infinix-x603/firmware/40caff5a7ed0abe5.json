@@ -1,0 +1,24 @@
+{
+  "preBuild": "Infinix/H575/Infinix-X603:7.0/NRD90M/X603-H575B-N-IN-181127V105:user/release-keys",
+  "postBuild": "Infinix/H575/Infinix-X603:7.0/NRD90M/X603-H575B-N-IN-190307V114:user/release-keys",
+  "postTimestamp": 1551960349,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx603_h575/1699a95710aaed524217c0a498305497d6c448d2.zip",
+  "sizeBytes": 128301408,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X603",
+  "checkinDevice": "Infinix-X603",
+  "title": "X603-H575B-N-IN-181127V105-190307V114_20190308122154",
+  "description": "Caution! This update may crash rooted devices.     <br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.      <br>\nVersion Update：X603-H575B-N-IN-190307V114    <br>\n\nOptimized issues:   <br>\n1.\tOptimized the system stability and performance  <br>\n2.\tImproved GPS performance, optimized GPS positioning speed  <br>\n\nChanged Functions :   <br>\n1.\tUpdated Whatsapp and XClub apps  <br>\n2.\tUpdated default input from Touchpal to Google keyboard  <br>\n\nReminding:     <br>\n1.Optimized system stability and performance while fixing other issues.     <br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.    <br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 101072896,
+  "partitions": [
+    "system"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3489,
+  "archiveUrls": []
+}

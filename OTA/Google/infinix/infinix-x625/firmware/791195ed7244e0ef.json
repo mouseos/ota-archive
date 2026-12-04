@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H624EF/Infinix-X625:9/PPR1.180610.011/EF-190605V260:user/release-keys",
+  "postBuild": "Infinix/H624EF/Infinix-X625:9/PPR1.180610.011/EF-190802V276:user/release-keys",
+  "postTimestamp": 1564752355,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx625_h624ef/f3af8a0c9af9a566fee6e6ec3e08681f6bc29c80.zip",
+  "sizeBytes": 764796744,
+  "securityPatch": "2019-08-05",
+  "sdk": "28",
+  "device": "Infinix-X625",
+  "checkinDevice": "Infinix-X625",
+  "title": "X625-H624EF-P-190605V260-190802V276_20190805174835",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version: X625B-H624EF-P-190802V276<br>\nChanged Functions:<br>\n1. Updated to the latest Google Security Patch 20190805<br>\n2. Updated to the GMS package 201906<br>\nOptimized issues:<br>\n1. Improved front & rear cameras effect and performance<br>\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3513,
+  "archiveUrls": []
+}

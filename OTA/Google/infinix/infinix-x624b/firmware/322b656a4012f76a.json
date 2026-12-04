@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-200722V372:user/release-keys",
+  "postBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-201009V401:user/release-keys",
+  "postTimestamp": 1602246173,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/e0da49875c76a369e09b7c04d59cf16221d3125d.zip",
+  "sizeBytes": 20315003,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X624B",
+  "checkinDevice": "Infinix-X624B",
+  "title": "X624B-H8026IJK-O-200722V372-201009V401_20201010150324",
+  "description": "Caution! This update may crash rooted devices.<br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br> \nUpdate Version:X624B-H8026IJK-O-201009V401<br> \n\nChanged Functions: <br>      \n1.Updated Google Security Patch to October 5, 2020. <br> \n\n\nReminding:<br>     \n1.Optimized system stability and performance while fixing other issues.<br> \n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3543,
+  "archiveUrls": []
+}

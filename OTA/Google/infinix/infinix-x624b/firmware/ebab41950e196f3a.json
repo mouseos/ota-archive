@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-190716V245:user/release-keys",
+  "postBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-191017V275:user/release-keys",
+  "postTimestamp": 1571320129,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx624b_h8026/c93011eb02de5bc56531704da67ec64bb43900c2.zip",
+  "sizeBytes": 392462977,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X624B",
+  "checkinDevice": "Infinix-X624B",
+  "title": "X624B-H8026IJK-O-190716V245-191017V275_20191021102546",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version: X624B-H8026IJK-O-191017V275<br>\nOptimized issues:<br>\n1.Updated to the Google Security Patch 201910<br>\n2.Added Gboard input function app<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3526,
+  "archiveUrls": []
+}

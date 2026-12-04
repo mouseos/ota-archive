@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X662-GL/Infinix-X662:11/RP1A.200720.011/230215V523:user/release-keys",
+  "postBuild": "Infinix/X662-GL/Infinix-X662:11/RP1A.200720.011/230323V527:user/release-keys",
+  "postTimestamp": 1679518793,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/510948b24669fb9376622e768650bce2f83e36b0.zip",
+  "sizeBytes": 22626674,
+  "securityPatch": "2023-02-01",
+  "sdk": "30",
+  "device": "Infinix-X662",
+  "checkinDevice": "Infinix-X662",
+  "title": "X662-H6914ABC-R-GL-230215V523-230323V527_20230323052927",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version: X662-H6914ABC-R-GL-230323V527<br>    \n\nOptimized issues:  <br>    \n1.Updated Google Security Patch to Feb. 1, 2023. <br>                              \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3537,
+  "archiveUrls": []
+}

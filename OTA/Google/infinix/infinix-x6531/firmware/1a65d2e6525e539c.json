@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6531-OP/Infinix-X6531:14/UP1A.231005.007/250909V3170:user/release-keys",
+  "postBuild": "Infinix/X6531-OP/Infinix-X6531:14/UP1A.231005.007/251031V3196:user/release-keys",
+  "postTimestamp": 1761916927,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/c49d961f046ed8776771155dd98e02d7ad688663.zip",
+  "sizeBytes": 88071480,
+  "securityPatch": "2025-10-05",
+  "sdk": "34",
+  "device": "Infinix-X6531",
+  "checkinDevice": "Infinix-X6531",
+  "title": "X6531-V631APQRSTUVWXYZAaAbAcAd-U-OP-250909V3170-251031V3196_20251101101127",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6531-V631APQRSTUVWXYZAaAbAcAd-U-OP-251031V3196<br><br>Fixed Issues:<br>1. Optimized for the occasional issue of unresponsive touch screen.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3504,
+  "archiveUrls": []
+}

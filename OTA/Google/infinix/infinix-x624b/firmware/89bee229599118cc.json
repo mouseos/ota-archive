@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-190603V233:user/release-keys",
+  "postBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-190620V239:user/release-keys",
+  "postTimestamp": 1561023145,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx624b_h8026/37b03aa24c440f053838b59b9374b8065659efa0.zip",
+  "sizeBytes": 89458214,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X624B",
+  "checkinDevice": "Infinix-X624B",
+  "title": "X624B-H8026IJK-O-190603V233-190620V239_20190621143930",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\n<b>Update Version:</b>X624B-H8026IJK-O-190620V239 <br>\n<b>Changed Functions:</b><br>\n<li>1. Updated to Google Security Patch 201906  </li>\n<li>2. Added Weather apk</li>\n\n<b>Optimized issues: </b><br>\n<li>1. Optimized the battery power management, improved the battery drain performance </li>\n\n\n\n<b>Reminding:</b><br>\n<li>1.Optimized system stability and performance while fixing other issues.</li>\n<li>2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.</li>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 32415744,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3520,
+  "archiveUrls": []
+}

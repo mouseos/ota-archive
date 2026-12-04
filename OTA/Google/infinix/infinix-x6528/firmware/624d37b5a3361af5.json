@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X6528-OP/Infinix-X6528:13/TP1A.220624.014/240930V1861:user/release-keys",
+  "postBuild": "Infinix/X6528-OP/Infinix-X6528:13/TP1A.220624.014/241118V1904:user/release-keys",
+  "postTimestamp": 1731896805,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/d0e522eb1c73b92f458cc6b7d62b1ac4e6d1aa3d.zip",
+  "sizeBytes": 151880160,
+  "securityPatch": "2024-11-05",
+  "sdk": "33",
+  "device": "Infinix-X6528",
+  "checkinDevice": "Infinix-X6528",
+  "title": "X6528-F069TUVWXYBdBeBfBpCrDmDnDpEaEbEc-T-OP-OTA-V1861-V1904-20241118_180152",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6528-F069TUVWXYBdBeBfBpCrDmDnDpEaEbEc-T-OP-241118V1904<br><br>Changed Functions:<br>1. Updated Google Security Patch to November 5, 2024.<br><br>Fixed Issues:<br>1. Optimized for the issue of slow switching between front and back cameras in Telegram video call scenarios.<br>2. Fixed the occasional system lagging issue occurred after Ella Translate is enabled.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3474,
+  "archiveUrls": []
+}

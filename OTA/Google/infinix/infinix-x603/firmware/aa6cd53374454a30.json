@@ -1,0 +1,24 @@
+{
+  "preBuild": "Infinix/H575/Infinix-X603:7.0/NRD90M/X603-H575B-N-IN-180918V100:user/release-keys",
+  "postBuild": "Infinix/H575/Infinix-X603:7.0/NRD90M/X603-H575B-N-IN-181127V105:user/release-keys",
+  "postTimestamp": 1543289461,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx603_h575/c449c779f14a6863a5e9d839a20ec988245c865d.zip",
+  "sizeBytes": 148762740,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X603",
+  "checkinDevice": "Infinix-X603",
+  "title": "X603-H575B-N-IN-180918V100-181127V105_20181128191105",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\n<b>Update Version:</b>X603-H575B-N-IN-181127V105<br>\n<b>Changed Functions:</b><br>\n<li>1.Updated to latest Google Security Patch 20181105.</li>\n<li>2.Temporarily removed font settings on this version for certification test reason, recommend download 3rd Party apps to set the font if need.</li>\n<b>Optimized issues: </b><br>\n<li>Optimized the system stability and performance.</li>\n<b>Reminding:</b><br>\n<li>1.Optimized system stability and performance while fixing other issues.</li>\n<li>2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.</li>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 73596928,
+  "partitions": [
+    "system"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3485,
+  "archiveUrls": []
+}

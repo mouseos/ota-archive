@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H624EF/Infinix-X625:9/PPR1.180610.011/EF-201031V321:user/release-keys",
+  "postBuild": "Infinix/H624EF/Infinix-X625:9/PPR1.180610.011/EF-210105V328:user/release-keys",
+  "postTimestamp": 1609822014,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/12fc444a733a1861de1de48cf4b293febbd00891.zip",
+  "sizeBytes": 362970360,
+  "securityPatch": "2021-01-05",
+  "sdk": "28",
+  "device": "Infinix-X625",
+  "checkinDevice": "Infinix-X625",
+  "title": "X625B-H624EF-P-201031V321-210105V328_20210105191332",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X625B-H624EF-P-210105V328<br>\n\nChanged Functions: <br>     \n1.Updated Google Security Patch to January 5, 2021. <br>\n\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3539,
+  "archiveUrls": []
+}

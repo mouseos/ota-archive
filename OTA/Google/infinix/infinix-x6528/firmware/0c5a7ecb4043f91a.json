@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X6528-OP/Infinix-X6528:13/TP1A.220624.014/250411V1942:user/release-keys",
+  "postBuild": "Infinix/X6528-OP/Infinix-X6528:13/TP1A.220624.014/250610V1974:user/release-keys",
+  "postTimestamp": 1749550543,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/c9c53d3477c03628a12334827e9dc71b32555a82.zip",
+  "sizeBytes": 199507992,
+  "securityPatch": "2025-06-05",
+  "sdk": "33",
+  "device": "Infinix-X6528",
+  "checkinDevice": "Infinix-X6528",
+  "title": "X6528-F069TUVWXYBdBeBfBpCrDmDnDpEaEbEc-T-OP-OTA-250411V1942-250610V1974_20250611_113209",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6528-F069TUVWXYBdBeBfBpCrDmDnDpEaEbEc-T-OP-250610V1974<br><br>Changed Functions:<br>1. Updated Google Security Patch to June 5, 2025.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3481,
+  "archiveUrls": []
+}

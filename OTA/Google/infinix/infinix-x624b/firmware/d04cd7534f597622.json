@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-190417V219:user/release-keys",
+  "postBuild": "Infinix/H8026/Infinix-X624B:8.1.0/O11019/IJK-190426V223:user/release-keys",
+  "postTimestamp": 1556263826,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx624b_h8026/e09269b4e06306add45f8a21d00cb47ee255a5d2.zip",
+  "sizeBytes": 10543404,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X624B",
+  "checkinDevice": "Infinix-X624B",
+  "title": "X624B-H8026IJK-O-190417V219-190426V223_20190428154529",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\n<b>Update Version:</b> X624B-H8026IJK-O-190426V223 <br>\n<b>Changed Functions:</b><br>\n<li>1. Updated to Google Security Patch 201905  </li>\n<b>Fixed issues:</b><br>\n<li>1. Fixed issue that incoming call notification not pop up display  </li>\n<b>Reminding:</b><br>\n<li>1.Optimized system stability and performance while fixing other issues.</li>\n<li>2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.</li>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3512,
+  "archiveUrls": []
+}
