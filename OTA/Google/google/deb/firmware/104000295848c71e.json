@@ -18,5 +18,7 @@
   "hasApex": false,
   "source": "otachecker",
   "sourceId": 3389,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-google-deb/1b2ee5fc2f576782f3ba9f2de5ca9aeac6cf5006.zip"
+  ]
 }
