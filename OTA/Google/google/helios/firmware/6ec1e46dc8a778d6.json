@@ -26,5 +26,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 3356,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-google-helios/c50ea93ec0fcd088d3f765bb5b59137acc843a3f.zip"
+  ]
 }
