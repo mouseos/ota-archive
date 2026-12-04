@@ -1,9 +1,9 @@
 {
-  "preBuild": "google/sailfish/sailfish:10/QP1A.190711.020/5800535:user/release-keys",
+  "preBuild": "google/sailfish/sailfish:10/QP1A.190711.019/5790879:user/release-keys",
   "postBuild": "google/sailfish/sailfish:10/QP1A.191005.007.A1/5908163:user/release-keys",
   "postTimestamp": 1569803324,
-  "otaUrl": "https://ota.googlezip.net/packages/ota-api/google_sailfish_sailfish/bd784947e555aece15129789316931d0bdf39ecf.zip",
-  "sizeBytes": 6553964,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/google_sailfish_sailfish/e7ceddf86eec20d1c0fcd10af925562fc6758e92.zip",
+  "sizeBytes": 6881292,
   "securityPatch": "2019-10-06",
   "sdk": "29",
   "device": "sailfish",
@@ -20,7 +20,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 1598,
+  "sourceId": 3426,
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-sailfish/bd784947e555aece15129789316931d0bdf39ecf.zip"
   ]

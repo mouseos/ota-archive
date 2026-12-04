@@ -1,0 +1,22 @@
+{
+  "preBuild": "google/razor/flo:6.0.1/MOB30M/2862625:user/release-keys",
+  "postBuild": "google/razor/flo:6.0.1/MOB30P/2960889:user/release-keys",
+  "postTimestamp": 1465505783,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_razor/9569f97315343b9e1d676d32c7521309baf3b97a.zip",
+  "sizeBytes": 12711951,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "flo",
+  "checkinDevice": "flo",
+  "title": "Android System Update",
+  "description": "This software update will improve the security of your Nexus 7 with the 2016-07 patches.\n\nDownloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "incremental",
+  "abType": "FILE",
+  "requiredCacheBytes": null,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3375,
+  "archiveUrls": []
+}

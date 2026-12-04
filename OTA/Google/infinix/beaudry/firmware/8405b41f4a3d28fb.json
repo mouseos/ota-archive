@@ -1,0 +1,28 @@
+{
+  "preBuild": "",
+  "postBuild": "Infinix/Infinix_2K_EU/beaudry:14/UKRA.251202.025/14698297:user/release-keys",
+  "postTimestamp": 1768206559,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/5fb9bee80d1619ef974fe994570bad9496d8006f.zip",
+  "sizeBytes": 933220399,
+  "securityPatch": "2026-01-01",
+  "sdk": "34",
+  "device": "beaudry",
+  "checkinDevice": "beaudry",
+  "title": "Infinix_2K_14698297_Android14",
+  "description": "System upgrade",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3895,
+  "archiveUrls": []
+}

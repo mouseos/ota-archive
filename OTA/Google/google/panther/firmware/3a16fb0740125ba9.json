@@ -1,0 +1,29 @@
+{
+  "preBuild": "",
+  "postBuild": "google/panther/panther:17/CP3A.261005.002.A1/16269273:user/release-keys",
+  "postTimestamp": 1788575968,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/4f6fbed18178f144ab3cea84e53a32acbb3174c2.zip",
+  "sizeBytes": 3112004893,
+  "securityPatch": "2026-10-05",
+  "sdk": "37",
+  "device": "panther",
+  "checkinDevice": "panther",
+  "title": "Android 17",
+  "description": "This update fixes critical bugs and improves the performance and stability of your device. Learn more at g.co/pixel/community. \n\n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3366,
+  "archiveUrls": []
+}

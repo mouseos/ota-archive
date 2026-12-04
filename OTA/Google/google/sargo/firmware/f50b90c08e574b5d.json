@@ -1,9 +1,9 @@
 {
-  "preBuild": "google/sargo/sargo:12/SP1A.210812.015/7679548:user/release-keys",
+  "preBuild": "google/sargo/sargo:12/SP1A.211105.002.A1/7807550:user/release-keys",
   "postBuild": "google/sargo/sargo:12/SQ1A.211205.008/7888514:user/release-keys",
   "postTimestamp": 1636136601,
-  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/d944824f37deb3797d31b92a9efd471bbe900dc2.zip",
-  "sizeBytes": 111583098,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/2f28fb54d1583ac5b92d548d2a4e8155b79f1072.zip",
+  "sizeBytes": 104714554,
   "securityPatch": "2021-12-05",
   "sdk": "31",
   "device": "sargo",
@@ -22,7 +22,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "otachecker",
-  "sourceId": 62,
+  "sourceId": 3435,
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-sargo/d944824f37deb3797d31b92a9efd471bbe900dc2.zip"
   ]

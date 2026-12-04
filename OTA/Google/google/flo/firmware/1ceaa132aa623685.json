@@ -1,0 +1,22 @@
+{
+  "preBuild": "google/razor/flo:6.0.1/MMB29V/2554798:user/release-keys",
+  "postBuild": "google/razor/flo:6.0.1/MOB30D/2704746:user/release-keys",
+  "postTimestamp": 1458689815,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_razor/a11f81829e396f38786367d7d3b081ec4fa6ecf9.zip",
+  "sizeBytes": 13883592,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "flo",
+  "checkinDevice": "flo",
+  "title": "Android 6.0.1",
+  "description": "This software update will upgrade your Nexus 7 to a new version of Android 6.0.1 Marshmallow, which improves performance and stability and fixes bugs. Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "incremental",
+  "abType": "FILE",
+  "requiredCacheBytes": null,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3373,
+  "archiveUrls": []
+}

@@ -1,0 +1,30 @@
+{
+  "preBuild": "",
+  "postBuild": "google/godric_btwifi/godric_btwifi:17/CP3A.260905.002/15989242:user/release-keys|google/godric_lte/godric_lte:17/CP3A.260905.002/15989242:user/release-keys|google/goteria/goteria:17/CP3A.260905.002/15989242:user/release-keys|google/wisteria_btwifi/wisteria_btwifi:17/CP3A.260905.002/15989242:user/release-keys|google/wisteria_lte/wisteria_lte:17/CP3A.260905.002/15989242:user/release-keys",
+  "postTimestamp": 1785504624,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/92c0e8d28ab7a5373d1c6ec39ff650a922de19dc.zip",
+  "sizeBytes": 2631929344,
+  "securityPatch": "2026-08-05",
+  "sdk": "37",
+  "device": "godric_btwifi",
+  "checkinDevice": "godric_btwifi",
+  "title": "System update",
+  "description": "This update includes new features, critical bug fixes and improves the performance and stability of your device. \n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3355,
+  "archiveUrls": []
+}

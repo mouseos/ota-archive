@@ -1,0 +1,30 @@
+{
+  "preBuild": "google/godric_btwifi/godric_btwifi:17/CP3A.260905.002/15989242:user/release-keys|google/godric_lte/godric_lte:17/CP3A.260905.002/15989242:user/release-keys|google/goteria/goteria:17/CP3A.260905.002/15989242:user/release-keys|google/wisteria_btwifi/wisteria_btwifi:17/CP3A.260905.002/15989242:user/release-keys|google/wisteria_lte/wisteria_lte:17/CP3A.260905.002/15989242:user/release-keys",
+  "postBuild": "google/godric_btwifi/godric_btwifi:17/CP4A.261205.006/16767904:user/release-keys|google/godric_lte/godric_lte:17/CP4A.261205.006/16767904:user/release-keys|google/goteria/goteria:17/CP4A.261205.006/16767904:user/release-keys|google/wisteria_btwifi/wisteria_btwifi:17/CP4A.261205.006/16767904:user/release-keys|google/wisteria_lte/wisteria_lte:17/CP4A.261205.006/16767904:user/release-keys",
+  "postTimestamp": 1793306836,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/d76d0c18af8d1d6fd2d9c1c2605ec3bc486e140b.zip",
+  "sizeBytes": 813387527,
+  "securityPatch": "2026-12-05",
+  "sdk": "37",
+  "device": "godric_btwifi",
+  "checkinDevice": "godric_btwifi",
+  "title": "System update",
+  "description": "This update includes new features, critical bug fixes and improves the performance and stability of your device. \n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3350,
+  "archiveUrls": []
+}

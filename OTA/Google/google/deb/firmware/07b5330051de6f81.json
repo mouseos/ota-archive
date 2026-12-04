@@ -1,0 +1,22 @@
+{
+  "preBuild": "google/razorg/deb:6.0/MRA58K/2256973:user/release-keys",
+  "postBuild": "google/razorg/deb:6.0/MRA58V/2324235:user/release-keys",
+  "postTimestamp": 1444387369,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_razorg/1c4d3a8234eca8fc5e5021d7e1d0f3c277601b37.zip",
+  "sizeBytes": 2235177,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "deb",
+  "checkinDevice": "deb",
+  "title": "Android System Update",
+  "description": "This software update will upgrade your Nexus 7 to Android 6.0, Marshmallow, which delivers major improvements to the functionality and performance of your device. Get help with whatever you're doing with Now on Tap: just tap & hold the Home button from any app on your tablet. Enjoy a longer-lasting battery with Doze, which extends standby time. Protect your privacy with runtime app permissions, which give you more control over your personal data. To find out more, visit http://www.android.com/marshmallow. Downloading updates over a mobile network or while roaming may cause additional charges. Installing this update may take up to 45 min.",
+  "otaType": "incremental",
+  "abType": null,
+  "requiredCacheBytes": null,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3405,
+  "archiveUrls": []
+}

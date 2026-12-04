@@ -1,0 +1,29 @@
+{
+  "preBuild": "",
+  "postBuild": "google/stallion/stallion:17/CP3A.261005.005/16271449:user/release-keys",
+  "postTimestamp": 1788626659,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/e34b7e3fc66771136dd300c5ec4cfee2f2f251ce.zip",
+  "sizeBytes": 3509326228,
+  "securityPatch": "2026-10-05",
+  "sdk": "37",
+  "device": "stallion",
+  "checkinDevice": "stallion",
+  "title": "Android 17",
+  "description": "This update fixes critical bugs and improves the performance and stability of your device. Learn more at g.co/pixel/community. \n\n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3410,
+  "archiveUrls": []
+}

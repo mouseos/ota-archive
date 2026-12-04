@@ -1,9 +1,9 @@
 {
-  "preBuild": "google/ryu/dragon:8.1.0/OPM1.171019.011/4448085:user/release-keys",
+  "preBuild": "google/ryu/dragon:8.1.0/OPM1.171019.026/4609799:user/release-keys",
   "postBuild": "google/ryu/dragon:8.1.0/OPM4.171019.016.C1/4726793:user/release-keys",
   "postTimestamp": 1523989985,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/google_dragon_ryu/22ceb8916e1b5412497d2a0894fcc27276c62ecb.zip",
-  "sizeBytes": 33170673,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/google_dragon_ryu/aff2eb644032362eb3fc8b067a57bf4d77baae84.zip",
+  "sizeBytes": 17026178,
   "securityPatch": null,
   "sdk": null,
   "device": "dragon",
@@ -12,7 +12,7 @@
   "description": "This update fixes critical bugs and improves the performance and stability of your Pixel C. If you download updates over the cellular network or while roaming, additional charges may apply.",
   "otaType": "incremental",
   "abType": "BLOCK",
-  "requiredCacheBytes": 52781056,
+  "requiredCacheBytes": 54607872,
   "partitions": [
     "system",
     "vendor"
@@ -20,7 +20,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 1995,
+  "sourceId": 3425,
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-dragon/22ceb8916e1b5412497d2a0894fcc27276c62ecb.zip"
   ]

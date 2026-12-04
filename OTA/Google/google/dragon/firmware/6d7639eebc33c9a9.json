@@ -1,0 +1,25 @@
+{
+  "preBuild": "google/ryu/dragon:8.1.0/OPM1.171019.022.A1/4609966:user/release-keys",
+  "postBuild": "google/ryu/dragon:8.1.0/OPM1.171019.026/4609799:user/release-keys",
+  "postTimestamp": 1518825805,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/google_dragon_ryu/0a9a43385b4a6f700046396101ee00ca140c2598.zip",
+  "sizeBytes": 19372798,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "dragon",
+  "checkinDevice": "dragon",
+  "title": "Android 8.1.0",
+  "description": "This update fixes critical bugs and improves the performance and stability of your Pixel C. If you download updates over the cellular network or while roaming, additional charges may apply.",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 30351360,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3424,
+  "archiveUrls": []
+}

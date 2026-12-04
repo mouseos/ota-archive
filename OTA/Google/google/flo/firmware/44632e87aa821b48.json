@@ -1,0 +1,22 @@
+{
+  "preBuild": "google/razor/flo:6.0/MRA58U/2324227:user/release-keys",
+  "postBuild": "google/razor/flo:6.0/MRA58V/2324235:user/release-keys",
+  "postTimestamp": 1444387695,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_razor/4c6989a4542d37e23a121bf370bd748aa37df692.zip",
+  "sizeBytes": 2158240,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "flo",
+  "checkinDevice": "flo",
+  "title": "Android System Update",
+  "description": "This software update will improve the security of your Nexus 7 with the November 2015 patches.\n\nDownloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "incremental",
+  "abType": null,
+  "requiredCacheBytes": null,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3379,
+  "archiveUrls": []
+}

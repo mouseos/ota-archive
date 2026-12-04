@@ -1,9 +1,9 @@
 {
-  "preBuild": "google/razor/flo:5.0.1/LRX22C/1602158:user/release-keys",
+  "preBuild": "google/razor/flo:6.0.1/MOB30D/2704746:user/release-keys",
   "postBuild": "google/razor/flo:6.0.1/MOB30J/2775141:user/release-keys",
   "postTimestamp": 1461018176,
-  "otaUrl": "https://android.googleapis.com/packages/ota/google_razor/a881114300d0811b021f3746aaeb8132e62929fa.zip",
-  "sizeBytes": 380054890,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_razor/0773c641719309c578b873068ddcfff492912f84.zip",
+  "sizeBytes": 11967268,
   "securityPatch": null,
   "sdk": null,
   "device": "flo",
@@ -17,7 +17,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 1981,
+  "sourceId": 3374,
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-flo/a881114300d0811b021f3746aaeb8132e62929fa.zip"
   ]

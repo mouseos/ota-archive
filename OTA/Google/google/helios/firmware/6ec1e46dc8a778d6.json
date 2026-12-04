@@ -1,0 +1,30 @@
+{
+  "preBuild": "",
+  "postBuild": "google/helios/helios:17/CP3A.260905.002/15989242:user/release-keys|google/sol/sol:17/CP3A.260905.002/15989242:user/release-keys|google/solios/solios:17/CP3A.260905.002/15989242:user/release-keys",
+  "postTimestamp": 1785504614,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/c50ea93ec0fcd088d3f765bb5b59137acc843a3f.zip",
+  "sizeBytes": 2250920558,
+  "securityPatch": "2026-08-05",
+  "sdk": "37",
+  "device": "helios",
+  "checkinDevice": "helios",
+  "title": "System update",
+  "description": "This update includes new features, critical bug fixes and improves the performance and stability of your device. \n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3356,
+  "archiveUrls": []
+}
