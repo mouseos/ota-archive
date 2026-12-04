@@ -25,5 +25,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 3601,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-google-cheetah/d476f8711dd3ed3dd93a3c1e03a5501ec76107ae.zip"
+  ]
 }
