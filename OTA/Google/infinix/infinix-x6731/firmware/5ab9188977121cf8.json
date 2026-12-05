@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6731-GL/Infinix-X6731:14/UP1A.231005.007/240829V449:user/release-keys",
+  "postBuild": "Infinix/X6731-GL/Infinix-X6731:14/UP1A.231005.007/241022V595:user/release-keys",
+  "postTimestamp": 1729590561,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/728886eff55fe4322393788786f534995f9ba35f.zip",
+  "sizeBytes": 1087407932,
+  "securityPatch": "2024-10-05",
+  "sdk": "34",
+  "device": "Infinix-X6731",
+  "checkinDevice": "Infinix-X6731",
+  "title": "X6731-H935AB-U-GL-240829V449-241022V595_20241023124136",
+  "description": "Please plug in charger to OTA upgrade when power is lower than 50%.<br>\n<br>\nUpdate Version:<br>\nX6731-H935AB-U-GL-241022V595<br>\n<br>\nChanged Functions:<br>\nUpdated Google Security Patch to October 5, 2024.<br>\n<br>\nFixed Issues:<br>\n1. Optimized Camera parameters for better photography experience in backlit scenes.<br>\n2. Fixed the issue of inconsistency between the background color and dynamic color of the YouTube notification icon.<br>\n3. Fixed the UI compatibility issue for the third-party app Loklok in the floating window mode.<br>\n4. Fixed the issue that the profile picture cannot be set in the third-party app FirstCry.<br>\n<br>\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5299,
+  "archiveUrls": []
+}

@@ -1,0 +1,28 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/Shadow_04US/SDT:13/TKQ1.221223.001/04US_1_550:user/release-keys",
+  "postTimestamp": 1721805650,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/71d257ae5db5bb697133225ee51ac0b90cd05d01.zip",
+  "sizeBytes": 2788718231,
+  "securityPatch": "2024-08-05",
+  "sdk": "33",
+  "device": "SDT",
+  "checkinDevice": "SDT",
+  "title": "System update available",
+  "description": "T-Mobile is pleased to inform that there is a new, free software update ready for your Android smartphone.<br>\n\n<br>This release includes various bug fixes, security and system improvements.\nIt is strongly recommended that you install this Software Update to protect your device.<br>\n \n<br>This will not consume your data.<br>\n\n<br>Please charge your device at least 40% and do not turn off the device or unplug the charger while the update is installing. During installation you cannot use your device at all, even to dial 9-1-1.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5036,
+  "archiveUrls": []
+}

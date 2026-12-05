@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6731-GL/Infinix-X6731:14/UP1A.231005.007/241022V595:user/release-keys",
+  "postBuild": "Infinix/X6731-GL/Infinix-X6731:14/UP1A.231005.007/241212V625:user/release-keys",
+  "postTimestamp": 1733998055,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/742e3dd68e5f24d900c387ab2850b0faafb21d53.zip",
+  "sizeBytes": 734473067,
+  "securityPatch": "2024-12-05",
+  "sdk": "34",
+  "device": "Infinix-X6731",
+  "checkinDevice": "Infinix-X6731",
+  "title": "X6731-H935AB-U-GL-241022V595-241212V625_20241213150326",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6731-H935AB-U-GL-241212V625<br><br>Changed Functions:<br>1. Updated Google Security Patch to December 2024.<br>2. Updated Google Mainline to September 2024.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5302,
+  "archiveUrls": []
+}

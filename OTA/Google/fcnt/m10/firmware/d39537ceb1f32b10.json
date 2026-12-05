@@ -1,0 +1,28 @@
+{
+  "preBuild": "FCNT/M10/M10:16/W1WK36.0-113-10/d86417-d38e3b:user/release-keys",
+  "postBuild": "FCNT/M10/M10:16/W1WK36.0-113-37/c971ba-973d3:user/release-keys",
+  "postTimestamp": 1794493609,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/dc8ed83a4d632af19e58e954ec5d44b19a44a979.zip",
+  "sizeBytes": 178358145,
+  "securityPatch": "2026-11-01",
+  "sdk": "34",
+  "device": "M10",
+  "checkinDevice": "M10",
+  "title": "システムアップデートが利用可能",
+  "description": "【更新内容】（ビルド番号：W1WK36.0-113-37）<br> \n・セキュリティの向上<br> <br> \n※その他の更新も含まれています。<br> \n※インストール中は本機の電源を切らないでください。<br> 注意事項に関する詳細は弊社ホームページをご確認ください。",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "app",
+  "archiveUrls": []
+}

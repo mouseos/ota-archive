@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X6731B-RU/Infinix-X6731B:14/UP1A.231005.007/250417V468:user/release-keys",
+  "postBuild": "Infinix/X6731B-RU/Infinix-X6731B:14/UP1A.231005.007/250624V486:user/release-keys",
+  "postTimestamp": 1750761611,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/8a8a89eee4afa8896f73402e585c5a104b9be0e5.zip",
+  "sizeBytes": 186120551,
+  "securityPatch": "2025-06-05",
+  "sdk": "34",
+  "device": "Infinix-X6731B",
+  "checkinDevice": "Infinix-X6731B",
+  "title": "X6731B-H896A-U-RU-250417V468-250624V486_20250625102815",
+  "description": "<br>Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br><br>Версия обновления:<br>X6731B-H896A-U-RU-250624V486<br><br>Изменён функционал:<br> 1. Обновлен патч безопасности Google от 5 июня 2025 года.<br><br>Заключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm_dlkm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5324,
+  "archiveUrls": []
+}

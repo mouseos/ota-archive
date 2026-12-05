@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X6731B-RU/Infinix-X6731B:14/UP1A.231005.007/240927V329:user/release-keys",
+  "postBuild": "Infinix/X6731B-RU/Infinix-X6731B:14/UP1A.231005.007/241023V394:user/release-keys",
+  "postTimestamp": 1729676446,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/68340b0d4fe2cf5fc34f9257eddffff9ebc8576d.zip",
+  "sizeBytes": 267613790,
+  "securityPatch": "2024-10-05",
+  "sdk": "34",
+  "device": "Infinix-X6731B",
+  "checkinDevice": "Infinix-X6731B",
+  "title": "X6731B-H896A-U-RU-240927V329-241023V394_20241029094043",
+  "description": "Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\n<br>\nВерсия обновления:<br>\nX6731B-H896A-U-RU-241023V394<br>\n<br>\nИзменён функционал:<br>\n Обновлен патч безопасности Google от 5 октября 2024 года.<br>\n<br>\nУстраненная проблема:<br>\n1. Исправлены проблемы совместимости пользовательского интерфейса стороннего приложения «Loklok» в оконном режиме.<br>\n2. Исправлена проблема с искаженными изображениями, возникавшая при использовании камеры сторонним приложением «Horego» для сканирования.<br>\n<br>\nЗаключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm_dlkm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5301,
+  "archiveUrls": []
+}

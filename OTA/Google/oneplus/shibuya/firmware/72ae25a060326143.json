@@ -1,0 +1,25 @@
+{
+  "preBuild": "",
+  "postBuild": "OnePlus/OnePlus_Y_Series/shibuya:9/PTO7.211208.001/7982125:user/release-keys",
+  "postTimestamp": 1639009525,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/3ccc28e23f28039e002eb5aeb129530bb07dbdc7.zip",
+  "sizeBytes": 890466546,
+  "securityPatch": "2021-11-05",
+  "sdk": "28",
+  "device": "shibuya",
+  "checkinDevice": "shibuya",
+  "title": "System Update Available",
+  "description": "Instructions: Added issue feedback to facilitate faster diagnosis. Just click the \"Feedback\" button in the lower right corner of \"ConnectServer\" App\nBug fixes and performance improvements",
+  "otaType": "full",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5379,
+  "archiveUrls": []
+}

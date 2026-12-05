@@ -1,9 +1,9 @@
 {
-  "preBuild": "Nokia/RiddlerWifi_00EEA/RDD:11/RP1A.201005.001/00WW_1_280:user/release-keys|Nokia/RiddlerWifi_00RU/RDD:11/RP1A.201005.001/00WW_1_280:user/release-keys|Nokia/RiddlerWifi_00WW/RDD:11/RP1A.201005.001/00WW_1_280:user/release-keys|Nokia/Riddler_00EEA/RDD:11/RP1A.201005.001/00WW_1_280:user/release-keys|Nokia/Riddler_00RU/RDD:11/RP1A.201005.001/00WW_1_280:user/release-keys|Nokia/Riddler_00WW/RDD:11/RP1A.201005.001/00WW_1_280:user/release-keys",
+  "preBuild": "Nokia/RiddlerWifi_00EEA/RDD:11/RP1A.201005.001/00WW_1_28D:user/release-keys|Nokia/RiddlerWifi_00RU/RDD:11/RP1A.201005.001/00WW_1_28D:user/release-keys|Nokia/RiddlerWifi_00WW/RDD:11/RP1A.201005.001/00WW_1_28D:user/release-keys|Nokia/Riddler_00EEA/RDD:11/RP1A.201005.001/00WW_1_28D:user/release-keys|Nokia/Riddler_00RU/RDD:11/RP1A.201005.001/00WW_1_28D:user/release-keys|Nokia/Riddler_00WW/RDD:11/RP1A.201005.001/00WW_1_28D:user/release-keys",
   "postBuild": "Nokia/RiddlerWifi_00EEA/RDD:11/RP1A.201005.001/00WW_1_310:user/release-keys|Nokia/RiddlerWifi_00RU/RDD:11/RP1A.201005.001/00WW_1_310:user/release-keys|Nokia/RiddlerWifi_00WW/RDD:11/RP1A.201005.001/00WW_1_310:user/release-keys|Nokia/Riddler_00EEA/RDD:11/RP1A.201005.001/00WW_1_310:user/release-keys|Nokia/Riddler_00RU/RDD:11/RP1A.201005.001/00WW_1_310:user/release-keys|Nokia/Riddler_00WW/RDD:11/RP1A.201005.001/00WW_1_310:user/release-keys",
   "postTimestamp": 1670900911,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/3d859d61f43eb5651effb681e5170f067cbd431e.zip",
-  "sizeBytes": 23899520,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/5854360d90c45b26d4efcb8d9d46f54c0b46f653.zip",
+  "sizeBytes": 20856436,
   "securityPatch": "2022-12-05",
   "sdk": "30",
   "device": "RDD",
@@ -23,7 +23,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 3039,
+  "sourceId": 5051,
   "archiveUrls": [
     "https://archive.org/download/ota-google-nokia-rdd/c0c7cd5cbf81a75060d6bfa6027b7810960427f6.zip"
   ]

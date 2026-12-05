@@ -1,0 +1,26 @@
+{
+  "preBuild": "Infinix/X6821-GL/Infinix-X6821:13/TP1A.220624.014/240326V1025:user/release-keys",
+  "postBuild": "Infinix/X6821-GL/Infinix-X6821:13/TP1A.220624.014/240513V1121:user/release-keys",
+  "postTimestamp": 1715575455,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/b97b1a79708bd78f717e2ed3a00e6c0a356fcf2c.zip",
+  "sizeBytes": 359785838,
+  "securityPatch": "2024-05-05",
+  "sdk": "33",
+  "device": "Infinix-X6821",
+  "checkinDevice": "Infinix-X6821",
+  "title": "X6821-H891JK-T-GL-240326V1025-240513V1121_20240513133504",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X6821-H891JK-T-GL-240513V1121<br>    \n\nOptimized issues:  <br>                     \n1.Updated Google Security Patch to May 5, 2024. <br>            \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5351,
+  "archiveUrls": []
+}
