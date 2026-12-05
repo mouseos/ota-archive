@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/GN2200/OP515AL1:12/RKQ1.211119.001/c150d4_16c64_3c542:user/release-keys",
+  "preBuild": "OnePlus/GN2200/OP515AL1:12/RKQ1.211119.001/d7acd9-22c7e-1296c3:user/release-keys",
   "postBuild": "OnePlus/GN2200/OP515AL1:12/RKQ1.211119.001/12bdbd3_62cb-689c5:user/release-keys",
   "postTimestamp": 1692589799,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/28212776d8d527246310a543f95c4da2ef7c1ffe.zip",
-  "sizeBytes": 644261220,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/22aef6754a69b6c22ffb276ee58de3b7fd9aff75.zip",
+  "sizeBytes": 631214567,
   "securityPatch": "2023-08-05",
   "sdk": "31",
   "device": "OP515AL1",
@@ -17,7 +17,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 277,
+  "sourceId": 4892,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-op515al1/28212776d8d527246310a543f95c4da2ef7c1ffe.zip"
   ]

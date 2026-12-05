@@ -1,0 +1,22 @@
+{
+  "preBuild": "OnePlus/OnePlusN200/OnePlusN200:12/SKQ1.210216.001/R.1a8c53e-1-16457e:user/release-keys",
+  "postBuild": "OnePlus/OnePlusN200/OnePlusN200:12/SKQ1.210216.001/R.205d809_1-735849:user/release-keys",
+  "postTimestamp": 1760452654,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/30a720715d7b01d4ab0ad8ea0cc5f5e07788a61e.zip",
+  "sizeBytes": 44692086,
+  "securityPatch": "2024-10-05",
+  "sdk": "31",
+  "device": "OnePlusN200",
+  "checkinDevice": "OnePlusN200",
+  "title": "DE2117_11.C.37 is available",
+  "description": "New version: DE2117_11_C.37  <p>A new software update is available for your Android Smartphone.</p> This release includes the following: <p> • Improves system stability and compatibility</p> If you choose not to do so now, the update will take place AUTOMATICALLY between 2 AM and 6 AM starting November 1st, 2025.  Data rates may apply. Please do not turn off your device while the update is installing. During Installation you cannot use your device at all, even to dial 9-1-1.",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4516,
+  "archiveUrls": []
+}

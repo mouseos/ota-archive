@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/OnePlus8TTMO/OnePlus8TTMO:13/RKQ1.211119.001/R.e4fd2d_7-7000:user/release-keys",
+  "preBuild": "OnePlus/OnePlus8TTMO/OnePlus8TTMO:13/RKQ1.211119.001/R.f824e0-19ad3-1397b3:user/release-keys",
   "postBuild": "OnePlus/OnePlus8TTMO/OnePlus8TTMO:13/RKQ1.211119.001/R.12ce209_1-193908:user/release-keys",
   "postTimestamp": 1692859615,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a21e122e767372edc2b0a35c874ed22086b442c8.zip",
-  "sizeBytes": 1949962599,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/1fc8973a6f86b1e571756bf712a3fe52c3a2328d.zip",
+  "sizeBytes": 1946857795,
   "securityPatch": "2023-08-05",
   "sdk": "33",
   "device": "OnePlus8TTMO",
@@ -17,7 +17,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 337,
+  "sourceId": 4910,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-oneplus8ttmo/a21e122e767372edc2b0a35c874ed22086b442c8.zip"
   ]

@@ -1,0 +1,22 @@
+{
+  "preBuild": "OnePlus/OnePlus8TTMO/OnePlus8TTMO:14/UKQ1.230924.001/R.19c7cbf_1-2f4222:user/release-keys",
+  "postBuild": "OnePlus/OnePlus8TTMO/OnePlus8TTMO:14/UKQ1.230924.001/R.205d8f7_a298-989e5a:user/release-keys",
+  "postTimestamp": 1760457009,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/1823f21c0349392d3437e59174184db2417337b0.zip",
+  "sizeBytes": 133904996,
+  "securityPatch": "2024-09-05",
+  "sdk": "34",
+  "device": "OnePlus8TTMO",
+  "checkinDevice": "OnePlus8TTMO",
+  "title": "KB2007_14.0.0.1600(EX01) is available",
+  "description": "New Version Available: KB2007_14.0.0.1600(EX01) \n \n<p>A new software update is now available for your Android smartphone.</p>\nRelease Highlights:\n<p>•General bug fixes. </p> \n \nAutomatic Update Schedule:\n<p>If you choose not to update now, the update will be automatically applied between 2 AM and 6 AM starting on Oct. 31st, 2025.</p>\nNote:\n<p>Data rates may apply.</p>\n<p>Please do not turn off your device while the update is being installed. During the installation, your device will be temporarily unavailable, even for emergency calls to 911.</p>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4514,
+  "archiveUrls": []
+}

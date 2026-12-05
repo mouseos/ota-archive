@@ -1,0 +1,22 @@
+{
+  "preBuild": "OnePlus/OnePlus9Pro/OnePlus9Pro:14/UKQ1.230924.001/R.1d5a0be-1-4ffee:user/release-keys",
+  "postBuild": "OnePlus/OnePlus9Pro/OnePlus9Pro:14/UKQ1.230924.001/R.209d31b_1-39324b:user/release-keys",
+  "postTimestamp": 1761534769,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/c8adf48d36a7dc6c6fabdd983ab1c98c3a84e98e.zip",
+  "sizeBytes": 11065305,
+  "securityPatch": "2025-04-01",
+  "sdk": "34",
+  "device": "OnePlus9Pro",
+  "checkinDevice": "OnePlus9Pro",
+  "title": "LE2125_14.0.0.1902 is available",
+  "description": "New Version Available: LE2125_14.0.0.1902 <p>A new software update is now available for your Android smartphone.</p>Release Highlights:<p>•Fixed minor bugs and improved stability. </p>  Automatic Update Schedule:<p>If you choose not to update now, the update will be automatically applied between 2 AM and 6 AM starting on Dec. 9th, 2025.</p>Note:<p>Data rates may apply.</p><p>Please do not turn off your device while the update is being installed. During the installation, your device will be temporarily unavailable, even for emergency calls to 911.</p>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4184,
+  "archiveUrls": []
+}

@@ -1,0 +1,22 @@
+{
+  "preBuild": "OnePlus/CPH2459/OP5159L1:12/RKQ1.211119.001/17c062b_2_1:user/release-keys",
+  "postBuild": "OnePlus/CPH2459/OP5159L1:12/RKQ1.211119.001/1c6d568-1-4acf3c:user/release-keys",
+  "postTimestamp": 1738986583,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a35a9741e0e8e5d9c337edae9464e439caac837e.zip",
+  "sizeBytes": 182035677,
+  "securityPatch": "2025-02-01",
+  "sdk": "31",
+  "device": "OP5159L1",
+  "checkinDevice": "OP5159L1",
+  "title": "CPH2459_11_C.26 is available",
+  "description": "New version: CPH2459_11_C.26  <p>A new software update is available for your Android Smartphone.</p> This release includes the following: <p> • Android security patch upgraded to February, 2025</p> If you choose not to do so now, the update will take place AUTOMATICALLY between 2 AM and 6 AM starting February 23rd, 2025.  Data rates may apply. Please do not turn off your device while the update is installing. During Installation you cannot use your device at all, even to dial 9-1-1.",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4978,
+  "archiveUrls": []
+}

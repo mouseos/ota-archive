@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/CPH2515/OP5958L1:14/RKQ1.211119.001/T.R4T1.162af19_1_a490:user/release-keys",
+  "preBuild": "OnePlus/CPH2515/OP5958L1:13/RKQ1.211119.001/T.R4T1.1592db5_f4ce-1:user/release-keys",
   "postBuild": "OnePlus/CPH2515/OP5958L1:14/UKQ1.230924.001/T.R4T1.18e0496-a36-117e45:user/release-keys",
   "postTimestamp": 1720173081,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/7c5077f9fe7bfeece5adef0911386b1ae9beee5a.zip",
-  "sizeBytes": 1565517987,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/af995d17fb04a8511ba3ac0ea3967b2e84c2caab.zip",
+  "sizeBytes": 2733966558,
   "securityPatch": "2024-07-05",
   "sdk": "34",
   "device": "OP5958L1",
@@ -17,7 +17,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 267,
+  "sourceId": 4819,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-op5958l1/7c5077f9fe7bfeece5adef0911386b1ae9beee5a.zip"
   ]

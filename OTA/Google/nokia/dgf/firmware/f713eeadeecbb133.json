@@ -1,0 +1,26 @@
+{
+  "preBuild": "Nokia/Dragon_02US/DGF:12/SP1A.210812.016/02US_1_240:user/release-keys",
+  "postBuild": "Nokia/Dragon_02US/DGF:12/SP1A.210812.016/02US_1_260:user/release-keys",
+  "postTimestamp": 1707012038,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a60b550e5ce4221d4808105886dfa7712d80da73.zip",
+  "sizeBytes": 18780842,
+  "securityPatch": "2024-02-05",
+  "sdk": "31",
+  "device": "DGF",
+  "checkinDevice": "DGF",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Android 12 (02US_1_260)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2024-02<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 4925,
+  "archiveUrls": []
+}

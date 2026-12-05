@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/OnePlus9ProTMO/OnePlus9ProTMO:12/SKQ1.210216.001/R.202203101719:user/release-keys",
+  "preBuild": "OnePlus/OnePlus9ProTMO/OnePlus9ProTMO:12/SKQ1.210216.001/R.202204081820:user/release-keys",
   "postBuild": "OnePlus/OnePlus9ProTMO/OnePlus9ProTMO:12/RKQ1.211119.001/R.202303281802:user/release-keys",
   "postTimestamp": 1679997273,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/09d62a1356349d39a7fcfca141cb1c039d49a091.zip",
-  "sizeBytes": 1790738340,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/9bd506dda64ec904a3242c1fb64b61fa15c5bd00.zip",
+  "sizeBytes": 1787214508,
   "securityPatch": "2023-03-05",
   "sdk": "31",
   "device": "OnePlus9ProTMO",
@@ -17,6 +17,6 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 353,
+  "sourceId": 4848,
   "archiveUrls": []
 }

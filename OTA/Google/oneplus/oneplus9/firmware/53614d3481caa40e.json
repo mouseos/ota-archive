@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/OnePlus9/OnePlus9:14/UKQ1.230924.001/R.1b54031-8e6e-42a35:user/release-keys",
+  "preBuild": "OnePlus/OnePlus9/OnePlus9:14/UKQ1.230924.001/R.1a46f9a_1-1:user/release-keys",
   "postBuild": "OnePlus/OnePlus9/OnePlus9:14/UKQ1.230924.001/R.1d5a0be-1-4ffee:user/release-keys",
   "postTimestamp": 1744209527,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/28252deac84e3bc54584bd82aac4ed7f4dceb2da.zip",
-  "sizeBytes": 1006412505,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/3814f3bdafd7043936c839021bb298f0fddf94ba.zip",
+  "sizeBytes": 1247066462,
   "securityPatch": "2025-04-01",
   "sdk": "34",
   "device": "OnePlus9",
@@ -17,7 +17,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 816,
+  "sourceId": 5013,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-oneplus9/28252deac84e3bc54584bd82aac4ed7f4dceb2da.zip"
   ]

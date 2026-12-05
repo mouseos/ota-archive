@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/OnePlusN10METRO/OnePlusN10METRO:11/RKQ1.201217.002/2108030048:user/release-keys",
+  "preBuild": "OnePlus/OnePlusN10METRO/OnePlusN10METRO:11/RKQ1.201217.002/2201111735:user/release-keys",
   "postBuild": "OnePlus/OnePlusN10METRO/OnePlusN10METRO:11/RKQ1.201217.002/2311071520:user/release-keys",
   "postTimestamp": 1699346046,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/ddd607c5ccb78d33705bf989ed48a361f3f24a40.zip",
-  "sizeBytes": 195002579,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/0728d37c085ea21cb061ec6ee24cf6c8bc840401.zip",
+  "sizeBytes": 172850521,
   "securityPatch": "2023-11-05",
   "sdk": "30",
   "device": "OnePlusN10METRO",
@@ -17,7 +17,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 1487,
+  "sourceId": 4817,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-oneplusn10metro/ddd607c5ccb78d33705bf989ed48a361f3f24a40.zip"
   ]

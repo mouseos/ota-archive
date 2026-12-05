@@ -1,0 +1,30 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/PenguinWifi_00EEA/PGN:14/UP1A.231005.007/00WW_3_450:user/release-keys|Nokia/PenguinWifi_00WW/PGN:14/UP1A.231005.007/00WW_3_450:user/release-keys|Nokia/Penguin_00EEA/PGN:14/UP1A.231005.007/00WW_3_450:user/release-keys|Nokia/Penguin_00WV/PGN:14/UP1A.231005.007/00WW_3_450:user/release-keys|Nokia/Penguin_00WW/PGN:14/UP1A.231005.007/00WW_3_450:user/release-keys",
+  "postTimestamp": 1758014157,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/50e627e7deb5aa89d04321bf6e8b1d4b3f2a52c7.zip",
+  "sizeBytes": 2858037717,
+  "securityPatch": "2025-09-05",
+  "sdk": "34",
+  "device": "PGN",
+  "checkinDevice": "PGN",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Important software update - Android 14 (V3.450)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2025-09<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 4224,
+  "archiveUrls": []
+}

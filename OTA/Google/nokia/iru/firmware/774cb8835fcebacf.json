@@ -1,0 +1,28 @@
+{
+  "preBuild": "Nokia/Irisumts_00WW/IRU:11/RP1A.201005.001/00WW_1_22G:user/release-keys",
+  "postBuild": "Nokia/Irisumts_00WW/IRU:11/RP1A.201005.001/00WW_1_22H:user/release-keys",
+  "postTimestamp": 1693329722,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/8f29e0a7d3d40c6daba0b13abc534d57c0718459.zip",
+  "sizeBytes": 14982770,
+  "securityPatch": "2023-09-05",
+  "sdk": "30",
+  "device": "IRU",
+  "checkinDevice": "IRU",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2023-09<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "hmdodm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4914,
+  "archiveUrls": []
+}

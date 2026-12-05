@@ -1,0 +1,22 @@
+{
+  "preBuild": "OnePlus/GN2200/OP515AL1:12/RKQ1.211119.001/1d3ac82_3632-57a656:user/release-keys",
+  "postBuild": "OnePlus/GN2200/OP515AL1:12/RKQ1.211119.001/205d7df_4d4b-89d1b3:user/release-keys",
+  "postTimestamp": 1760452059,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/871d028b21e375000f2ab0d4873bd9b274fdc1a3.zip",
+  "sizeBytes": 35259155,
+  "securityPatch": "2025-03-01",
+  "sdk": "31",
+  "device": "OP515AL1",
+  "checkinDevice": "OP515AL1",
+  "title": "GN2200_11_C.37 is available",
+  "description": "New Version Available: GN2200_11_C.37 <p>A new software update is now available for your Android smartphone.</p>Release Highlights:<p>•Fixed minor bugs and improved stability. </p>Automatic Update Schedule:<p>If you choose not to update now, the update will be automatically applied between 2 AM and 6 AM starting on Nov. 15th, 2025.</p>Note:<p>Data rates may apply.</p><p>Please do not turn off your device while the update is being installed. During the installation, your device will be temporarily unavailable, even for emergency calls to 911.</p>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4188,
+  "archiveUrls": []
+}

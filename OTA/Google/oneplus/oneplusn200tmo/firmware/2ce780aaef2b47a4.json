@@ -1,0 +1,22 @@
+{
+  "preBuild": "OnePlus/OnePlusN200TMO/OnePlusN200TMO:12/SKQ1.210216.001/R.202302151903:user/release-keys",
+  "postBuild": "OnePlus/OnePlusN200TMO/OnePlusN200TMO:12/SKQ1.210216.001/R.202308251200:user/release-keys",
+  "postTimestamp": 1694685228,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/e1a53c2ea1372c95aa2294e0e102eeacb5138f9d.zip",
+  "sizeBytes": 502492520,
+  "securityPatch": "2023-09-05",
+  "sdk": "31",
+  "device": "OnePlusN200TMO",
+  "checkinDevice": "OnePlusN200TMO",
+  "title": "DE2118_11_C.25 is available",
+  "description": "New version: DE2118_11_C.25 \n \n<p>A new software update is now available for your Android smartphone.</p> \nThis release includes the following: \n<p>• Updated Android security patch to 2023-09-05.</p> \n<p>• General bugs fix. </p> \n \nIf you choose not to update now, the update will be automatically applied between 2AM and 6AM starting on October 29th, 2023.  \nData rates may apply. \nPlease refrain from turning off your device while the update is being installed. \nDuring the installation, your device will be temporarily unavailable, even for emergency calls to 9-1-1.",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4874,
+  "archiveUrls": []
+}

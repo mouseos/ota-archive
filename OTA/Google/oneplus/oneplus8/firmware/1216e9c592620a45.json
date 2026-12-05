@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/OnePlus8_IND/OnePlus8:12/SKQ1.210216.001/Q.202202221844:user/release-keys",
+  "preBuild": "OnePlus/OnePlus8_IND/OnePlus8:12/SKQ1.210216.001/Q.202204021758:user/release-keys",
   "postBuild": "OnePlus/OnePlus8_IND/OnePlus8:12/SKQ1.210216.001/Q.202204272107:user/release-keys",
   "postTimestamp": 1651065217,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/6d929de8d98a0e6ab1a8c8cc8e9006b388c7ce7b.zip",
-  "sizeBytes": 850781260,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/01e5dca88670d0987993fdd27606ffe064338187.zip",
+  "sizeBytes": 95261328,
   "securityPatch": "2022-03-05",
   "sdk": "31",
   "device": "OnePlus8",
@@ -17,7 +17,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 301,
+  "sourceId": 4838,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-oneplus8/6d929de8d98a0e6ab1a8c8cc8e9006b388c7ce7b.zip"
   ]

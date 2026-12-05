@@ -1,0 +1,26 @@
+{
+  "preBuild": "Nokia/Dragon_02US/DGF:12/SP1A.210812.016/02US_1_340:user/release-keys",
+  "postBuild": "Nokia/Dragon_02US/DGF:12/SP1A.210812.016/02US_1_360:user/release-keys",
+  "postTimestamp": 1749192249,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/8fd91232ce3a7fdcc2b1524fb6a5c2697cf0cde5.zip",
+  "sizeBytes": 3984757,
+  "securityPatch": "2025-06-01",
+  "sdk": "31",
+  "device": "DGF",
+  "checkinDevice": "DGF",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2025-06<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 4937,
+  "archiveUrls": []
+}
