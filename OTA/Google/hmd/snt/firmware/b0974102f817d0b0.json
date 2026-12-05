@@ -24,5 +24,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 4180,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-hmd-snt/f8e461c0ae814d6c8655abec668d643270d2a7e0.zip"
+  ]
 }
