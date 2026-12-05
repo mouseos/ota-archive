@@ -26,5 +26,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 4192,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-nokia-sfi/25bc96bc4abe3e76c53a81539fe02e78b9d0fa92.zip"
+  ]
 }
