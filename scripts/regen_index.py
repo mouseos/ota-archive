@@ -83,6 +83,7 @@ def official_name(dmap, devices, display_model, model, manufacturer, brand):
     return {}
 FW_FIELDS = ["preBuild", "postBuild", "postTimestamp", "otaUrl", "sizeBytes",
              "securityPatch", "sdk", "title", "description", "otaType", "source",
+             "sourceId",
              "abType", "requiredCacheBytes", "partitions", "hasFirmware", "hasApex",
              "archiveUrls"]
 _TAG = re.compile(r"<[^>]+>")

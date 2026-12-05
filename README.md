@@ -34,6 +34,10 @@ against `firmware[].preBuild`, follow `postBuild` → next.
   hash + otaType), `regen_index.py` (per-model index.json), `list_pending.py`,
   `ia_upload.py` (archive.org). `checkin*.py` / `*_pb2.py` are the android-checkin
   reference protobufs.
+- Discovery credit: many firmware entries were discovered via
+  [OTAChecker.com](https://otachecker.com/) (`scripts/import_otachecker.py`).
+  Those records keep their `sourceId`, and the web site links each one back to
+  `https://otachecker.com/ota/<sourceId>` as its source.
 - `.github/workflows/pipeline.yml` — cron (6h): resolve → regen index → commit → purge
   jsDelivr; then a matrix job uploads pending firmware to archive.org. The web site
   (mouseos/ota-archive-web) polls this repo on its own schedule — there is no
