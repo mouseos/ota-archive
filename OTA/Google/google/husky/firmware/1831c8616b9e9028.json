@@ -25,5 +25,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 3401,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-google-husky/b471c215a921ac43aaef0bc56bcf4840dc807ce4.zip"
+  ]
 }
