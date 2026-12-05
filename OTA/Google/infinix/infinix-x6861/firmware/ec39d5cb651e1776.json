@@ -32,5 +32,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 5381,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-infinix-infinix-x6861/0fa8b3f91b1c9f0000ea3885c35522a05d2c0ce4.zip"
+  ]
 }
