@@ -1,0 +1,28 @@
+{
+  "preBuild": "",
+  "postBuild": "google/oriole/oriole:17/CP3A.261005.002.A2/16701390:user/release-keys",
+  "postTimestamp": 1792723369,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/6d56660b50afbe18780a630a0d5882fb46aaf1c0.zip",
+  "sizeBytes": 2996461745,
+  "securityPatch": "2026-10-05",
+  "sdk": "37",
+  "device": "oriole",
+  "checkinDevice": "oriole",
+  "title": "Android 17",
+  "description": "This update fixes critical bugs and improves the performance and stability of your device. Learn more at g.co/pixel/community. \n\n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5113,
+  "archiveUrls": []
+}

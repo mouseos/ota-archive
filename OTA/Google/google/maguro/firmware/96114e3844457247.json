@@ -1,9 +1,9 @@
 {
-  "preBuild": "google/yakju/maguro:4.1.2/JZO54K/485486:user/release-keys",
+  "preBuild": "google/yakju/maguro:4.1.1/JRO03C/398337:user/release-keys",
   "postBuild": "google/yakju/maguro:4.2.2/JDQ39/573038:user/release-keys",
   "postTimestamp": 1360362364,
-  "otaUrl": "https://android.googleapis.com/packages/ota/google_maguro/f0c08c6aba0fd24169f4d086a292660cd0ef25e5.zip",
-  "sizeBytes": 88101218,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_maguro/74c5d3603fdd6cbdbc0c70b269af15ab3ee6ffa0.zip",
+  "sizeBytes": 90744789,
   "securityPatch": null,
   "sdk": null,
   "device": "maguro",
@@ -19,7 +19,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 3472,
+  "sourceId": 4535,
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-maguro/f0c08c6aba0fd24169f4d086a292660cd0ef25e5.zip"
   ]

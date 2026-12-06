@@ -1,0 +1,29 @@
+{
+  "preBuild": "",
+  "postBuild": "google/yogi/yogi:17/CP4A.261205.008.B2/16937301:user/release-keys",
+  "postTimestamp": 1794807094,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/83c94ea2f9263baaf9834e044cd7c27f799369f2.zip",
+  "sizeBytes": 3806386995,
+  "securityPatch": "2026-12-05",
+  "sdk": "37",
+  "device": "yogi",
+  "checkinDevice": "yogi",
+  "title": "Android 17",
+  "description": "<p><b>Your Pixel is getting better</b> with the latest features and enhancements. Learn more on our Community page.</p>\n<p><b>What's new?</b></p>\n<p>• Your phone can even anticipate more of your needs and help you take action with a tap. Offload routine tasks to Gemini – like booking a ride and summarizing text. [1]</p>\n<p>• Create custom widgets, like a spending tracker or a game day widget with team colors. Your home screen can be as personalized as you want it to be. [1]</p>\n<p>• Give your phone a makeover with brand-new custom icon styles. Redesign all your home screen icons with a consistent look.</p>\n<p>• Transit Mode now can turn on automatically when your phone detects you’re on a train. It adjusts your sound, turns on Bluetooth, and can turn on Motion Assist for smoother browsing. [2]</p>\n<p>• Ask math transforms your everyday math by bringing natural-language step-by-step problem solving and custom tools directly into your calculator. [3]</p>\n<p>• Gemini screens unknown calls for you conversationally to see who’s calling and why. Follow along via the live transcript and pick up whenever you're ready. [4]</p>\n<p>• Message notification summaries and organizer now in more countries and languages. [5]</p>\n<br>\n\n  <p>[1] Available for select devices, countries, and languages to users 18+. Feature availability will vary; may require subscription for higher usage. Check responses.</p>\n  <p>[2] Automatic train detection and Motion Assist in Transit Mode are off by default and can be turned on in Settings.</p>\n  <p>[3] Available in select markets and devices.</p>\n  <p>[4] Available only on Pixel 11 in the US.</p>\n  <p>[5] Available on Pixel 9 and newer phones (excluding Pixel 9a and Pixel 10a) in select countries and languages.</p>\n  <br>\n  <p>Downloading updates over a cellular network, metered Wi-Fi, or while roaming may cause additional charges.</p>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5653,
+  "archiveUrls": []
+}

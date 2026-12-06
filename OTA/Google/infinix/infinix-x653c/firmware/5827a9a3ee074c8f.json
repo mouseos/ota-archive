@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H6114/Infinix-X653C:9/PPR1.180610.011/GH-200102V215:user/release-keys",
+  "postBuild": "Infinix/H6114/Infinix-X653C:9/PPR1.180610.011/GH-200328V225:user/release-keys",
+  "postTimestamp": 1585337636,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx653c_h6114/276dd86566b6519e153e6f34519086c058e42cc4.zip",
+  "sizeBytes": 299739351,
+  "securityPatch": "2020-04-05",
+  "sdk": "28",
+  "device": "Infinix-X653C",
+  "checkinDevice": "Infinix-X653C",
+  "title": "X653C-H6114GH-PGo-200102V215-200328V225_20200330190727",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X653C-H6114GH-PGo-200328V225<br>\nChanged Functions:<br>\n1. Updated to the latest Google Security Patch 05Apr 2020<br>\n\nOptimized issue:<br>\n1. Enhanced the security and stability for the system<br>\n2. Updated some applications to give you the ultimate user experience<br>\n3. Improved system performance to get a better fluency experience<br>\nFixed issues:<br>  \n1. Fixed translation display problem<br>\n2. Fixed the application error issue<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4538,
+  "archiveUrls": []
+}

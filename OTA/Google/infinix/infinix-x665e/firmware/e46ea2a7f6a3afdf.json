@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X665E-RU/Infinix-X665E:12/SP1A.210812.016/230717V1451:user/release-keys",
+  "postBuild": "Infinix/X665E-RU/Infinix-X665E:12/SP1A.210812.016/230912V1482:user/release-keys",
+  "postTimestamp": 1694514568,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/3cffb10dd586f6e6aaf524d01dc611a4d2e41926.zip",
+  "sizeBytes": 127773575,
+  "securityPatch": "2023-09-05",
+  "sdk": "31",
+  "device": "Infinix-X665E",
+  "checkinDevice": "Infinix-X665E",
+  "title": "X665E-H6126YAbAe-S-RU-230717V1451-230912V1482_20230912190926",
+  "description": "Внимание! Рутованное устройство после этого обновления может перестать работать.<br>\nЕсли заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\nВерсия обновления:X665E-H6126YAbAe-S-RU-230912V1482<br>\n\nУстраненная проблема: <br>\n1. Обновлен патч безопасности Google от 5 сентября 2023 года.<br>\n2. Удалены некоторые предустановленные приложения, которыми редко используются: HiTranslate и Xshare mini. Если вам все еще нужны эти приложения, пожалуйста, загрузите последнюю версию в Google Play.<br>\n\nНапоминание:<br>\n1.Оптимизированы стабильность и быстродействие системы, а также устранен ряд других проблем.<br>\n2. Подробную информацию можно найти на форуме XClub (Geekbar).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 4889,
+  "archiveUrls": []
+}

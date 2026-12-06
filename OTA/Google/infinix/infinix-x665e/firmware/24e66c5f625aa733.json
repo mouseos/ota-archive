@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X665E-RU/Infinix-X665E:12/SP1A.210812.016/221215V1217:user/release-keys",
+  "postBuild": "Infinix/X665E-RU/Infinix-X665E:12/SP1A.210812.016/230223V1362:user/release-keys",
+  "postTimestamp": 1677127071,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/8a4f28ea8bb85215afa800b7df049dec62cd7bf1.zip",
+  "sizeBytes": 193343897,
+  "securityPatch": "2023-02-01",
+  "sdk": "31",
+  "device": "Infinix-X665E",
+  "checkinDevice": "Infinix-X665E",
+  "title": "X665E-H6126YAb-S-RU-221215V1217-230223V1362_20230223135942",
+  "description": "Внимание! Рутованное устройство после этого обновления может перестать работать.<br>\nЕсли заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\nВерсия обновления:<br>X665E-H6126YAb-S-RU-230223V1362<br> \nОптимизация: <br>                    \n1. Улучшен пользовательский интерфейс.<br>\nЗаключение: <br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XCLUB (Geekbar).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 4873,
+  "archiveUrls": []
+}

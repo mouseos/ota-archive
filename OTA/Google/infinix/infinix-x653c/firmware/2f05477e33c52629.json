@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H6114/Infinix-X653C:9/PPR1.180610.011/GH-210112V253:user/release-keys",
+  "postBuild": "Infinix/H6114/Infinix-X653C:9/PPR1.180610.011/GH-210304V261:user/release-keys",
+  "postTimestamp": 1614856752,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/c768062a42e0f639cfcd17bbb4b85d6cbc39e7bb.zip",
+  "sizeBytes": 128380153,
+  "securityPatch": "2021-03-05",
+  "sdk": "28",
+  "device": "Infinix-X653C",
+  "checkinDevice": "Infinix-X653C",
+  "title": "X653C-H6114GH-PGo-210112V253-210304V261_20210305160041",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X653C-H6114GH-PGo-210304V261<br>\n\nChanged Functions:<br>\n1.Update Google Security Patch to March 5,2021<br>\n\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4550,
+  "archiveUrls": []
+}

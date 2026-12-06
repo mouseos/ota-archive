@@ -1,0 +1,29 @@
+{
+  "preBuild": "",
+  "postBuild": "google/yogi/yogi:17/CD1A.260905.001.B1/16238327:user/release-keys",
+  "postTimestamp": 1788323040,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/3744642190c64cde920e8e3674e961ebfd185120.zip",
+  "sizeBytes": 3815108240,
+  "securityPatch": "2026-09-01",
+  "sdk": "37",
+  "device": "yogi",
+  "checkinDevice": "yogi",
+  "title": "Android 17",
+  "description": "This update fixes critical bugs and improves the performance and stability of your device. Learn more at g.co/pixel/community. \n\n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5652,
+  "archiveUrls": []
+}

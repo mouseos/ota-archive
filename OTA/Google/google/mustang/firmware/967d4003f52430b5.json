@@ -1,0 +1,29 @@
+{
+  "preBuild": "",
+  "postBuild": "google/mustang/mustang:16/BD3A.250721.001.E1/14034804:user/release-keys",
+  "postTimestamp": 1756878615,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/2d9ff46761fdaf1f5f9eb55a14b55504c8544193.zip",
+  "sizeBytes": 3259683832,
+  "securityPatch": "2025-09-05",
+  "sdk": "36",
+  "device": "mustang",
+  "checkinDevice": "mustang",
+  "title": "Android 16",
+  "description": "This update fixes critical bugs and improves the performance and stability of your device. Learn more at g.co/pixel/community. \n\n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5134,
+  "archiveUrls": []
+}

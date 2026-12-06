@@ -1,14 +1,14 @@
 {
-  "preBuild": "Infinix/X6857-OP/Infinix-X6857:16/BP2A.250605.031.A3/201400022:user/release-keys",
+  "preBuild": "Infinix/X6857-OP/Infinix-X6857:16/BP2A.250605.031.A3/301500013:user/release-keys",
   "postBuild": "Infinix/X6857-OP/Infinix-X6857:16/BP2A.250605.031.A3/301600015:user/release-keys",
   "postTimestamp": 1792070163,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/2711cb10ef07527a47c7f524da7fb80f9a050d4d.zip",
-  "sizeBytes": 1620146623,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/adff09ff2afc506dfaf325001eeca478cfcac774.zip",
+  "sizeBytes": 458960476,
   "securityPatch": "2026-10-05",
   "sdk": "36",
   "device": "Infinix-X6857",
   "checkinDevice": "Infinix-X6857",
-  "title": "X6857-16.2.0.140SP10-OP010PF001AZ-16.3.0.160SP03-OP004PF001AZ_20261023183451",
+  "title": "X6857-16.3.0.150SP04-OP004PF001AZ-16.3.0.160SP03-OP004PF001AZ_20261023183231",
   "description": "It is recommended to perform OTA upgrade when the battery is over 50%.<br>\n<br>\nUpdate Version:<br>\nX6857-16.3.0.160SP03(OP004PF001AZ)<br>\n<br>\nChanged Functions:<br>\n1. Optimized audio stability during calls in weak network conditions for clearer, more stable sound.<br>\n2. Updated Google Security Patch to October 2026 to enhance system security.<br>\n<br>\nFixed Issues:<br>\n1. Fixed the issue where the video screen could turn white with no image displayed after taking a screenshot while the video was paused.<br>\n2. Fixed the issue where the notification dot could occasionally remain after an OTA update was installed.<br>\n3. Fixed the issue where the system could occasionally lag and become unresponsive.<br>\n<br>\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
   "otaType": "incremental",
   "abType": "AB",
@@ -33,7 +33,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "otachecker",
-  "sourceId": 2950,
+  "sourceId": 4372,
   "archiveUrls": [
     "https://archive.org/download/ota-google-infinix-infinix-x6857/2711cb10ef07527a47c7f524da7fb80f9a050d4d.zip"
   ]

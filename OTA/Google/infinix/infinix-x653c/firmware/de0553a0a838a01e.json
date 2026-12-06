@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H6114/Infinix-X653C:9/PPR1.180610.011/GH-200803V240:user/release-keys",
+  "postBuild": "Infinix/H6114/Infinix-X653C:9/PPR1.180610.011/GH-201015V247:user/release-keys",
+  "postTimestamp": 1602775601,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/6bde7c7bfc55c513c3e106cd480a3cd31148fbc4.zip",
+  "sizeBytes": 156882962,
+  "securityPatch": "2020-10-05",
+  "sdk": "28",
+  "device": "Infinix-X653C",
+  "checkinDevice": "Infinix-X653C",
+  "title": "X653C-H6114GH-PGo-200803V240-201015V247_20201020185327",
+  "description": "Please plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X653C-H6114GH-PGo-201015V247<br>\nOptimized issues:<br>\n1.Updated Google Security Patch to October 5, 2020.<br>\n2.Supported Philippine language<br>\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4545,
+  "archiveUrls": []
+}

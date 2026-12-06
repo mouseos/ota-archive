@@ -1,0 +1,22 @@
+{
+  "preBuild": "google/hammerhead/hammerhead:6.0.1/MMB29Q/2480792:user/release-keys",
+  "postBuild": "google/hammerhead/hammerhead:6.0.1/MMB29V/2554798:user/release-keys",
+  "postTimestamp": 1453505831,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_hammerhead/b2653f34ff9162e0e43d402ee8575f97cf7a4629.zip",
+  "sizeBytes": 9763813,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "hammerhead",
+  "checkinDevice": "hammerhead",
+  "title": "Android System Update",
+  "description": "This software update will improve the security of your Nexus 5 with the March 2016 patches.\n\nDownloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "incremental",
+  "abType": null,
+  "requiredCacheBytes": null,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4542,
+  "archiveUrls": []
+}

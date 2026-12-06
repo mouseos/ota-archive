@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H6114/Infinix-X653C:9/PPR1.180610.011/GH-200328V225:user/release-keys",
+  "postBuild": "Infinix/H6114/Infinix-X653C:9/PPR1.180610.011/GH-200617V232:user/release-keys",
+  "postTimestamp": 1592386109,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx653c_h6114/141a9dd37d5f20f7f385e822c14523bc7d05ab0f.zip",
+  "sizeBytes": 162148107,
+  "securityPatch": "2020-06-05",
+  "sdk": "28",
+  "device": "Infinix-X653C",
+  "checkinDevice": "Infinix-X653C",
+  "title": "X653C-H6114GH-PGo-200328V225-200617V232_20200617201330",
+  "description": "Caution! This update may crash rooted devices. <br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.  <br> \nUpdate Version:   X653C-H6114GH-PGo-200617V232 <br> \nChanged Functions: <br> \n1.Updated to the latest Google Security Patch 20200605. <br> \n\nOptimized issue (Optimized issue): <br> \n1. Imported the latest Google security patches to enhance the security and stability of system. <br> \n2. Updated the 3rd party applications to bring the ultimate user experience. <br> \n3. Improved the system running performance, make better fluency experience. <br> \n\nFixed issues: <br> \n1. Updated some strings translation. <br> \n2. Fixed the application error problem. <br> \n\nReminding:   <br> \n1. Optimized system stability and performance while fixing other issues.  <br> \n2. Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information. <br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4541,
+  "archiveUrls": []
+}

@@ -1,0 +1,28 @@
+{
+  "preBuild": "Infinix/F162/Infinix-X668C:12/SP1A.210812.016/GL-V82-20220804:user/release-keys",
+  "postBuild": "Infinix/F162/Infinix-X668C:12/SP1A.210812.016/GL-V179-20221108:user/release-keys",
+  "postTimestamp": 1667876278,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/16ad278858d9d3ce4b50285464787e895a81d235.zip",
+  "sizeBytes": 777075112,
+  "securityPatch": "2022-09-05",
+  "sdk": "31",
+  "device": "Infinix-X668C",
+  "checkinDevice": "Infinix-X668C",
+  "title": "X668C-F162-12.0-GL-OTA-V82-V179-20221108_162849",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version: X668C-F162-12.0-GL-V179-20221108<br>\n\nChanged Functions:<br>\n1. Pre-installed the third-party app Viu.<br>\n2. Updated modem.<br>\n3. Updated the charging animation.<br>\n4. Updated the default ringtones.<br>\n5. Updated Google Security Patch to September.<br>\n6. Added MemFusion.<br>\n\nOptimized Issues: <br>\n1. Optimized Camera for better shooting effects.<br>\n\nFixed Issues:<br>\n1. Fixed the occasional issue of startup failure, and improved the stability.<br>\n\n\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XCLUB (Geekbar) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 4856,
+  "archiveUrls": []
+}

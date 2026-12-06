@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X665E-RU/Infinix-X665E:12/SP1A.210812.016/230515V1425:user/release-keys",
+  "postBuild": "Infinix/X665E-RU/Infinix-X665E:12/SP1A.210812.016/230717V1451:user/release-keys",
+  "postTimestamp": 1689570775,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a8df08f9ecb153a8330ff0fbd1de3d52b9884928.zip",
+  "sizeBytes": 225661910,
+  "securityPatch": "2023-07-05",
+  "sdk": "31",
+  "device": "Infinix-X665E",
+  "checkinDevice": "Infinix-X665E",
+  "title": "X665E-H6126YAbAe-S-RU-230515V1425-230717V1451_20230717134800",
+  "description": "Внимание! Рутованное устройство после этого обновления может перестать работать.<br>\nЕсли заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\nВерсия обновления:X665E-H6126YAbAe-S-RU-230717V1451<br>\n\nУстраненная проблема: <br>\n1. Обновлен патч безопасности Google от 5 июля 2023 года.<br>\n2. Улучшен пользовательский интерфейс.<br>\n\nНапоминание:<br>\n1.Оптимизированы стабильность и быстродействие системы, а также устранен ряд других проблем.<br>\n2. Подробную информацию можно найти на форуме XClub (Geekbar).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 4884,
+  "archiveUrls": []
+}
