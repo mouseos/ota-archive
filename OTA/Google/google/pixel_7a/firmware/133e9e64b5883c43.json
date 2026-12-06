@@ -24,7 +24,5 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "checkin",
-  "archiveUrls": [
-    "https://archive.org/download/ota-google-google-pixel_7a/a62a7a7b4fc781001214bf8366ade69406218d5e.zip"
-  ]
+  "archiveUrls": []
 }
