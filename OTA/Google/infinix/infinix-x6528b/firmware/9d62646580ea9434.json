@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X6528B-RU/Infinix-X6528B:13/TP1A.220624.014/250610V226:user/release-keys",
+  "postBuild": "Infinix/X6528B-RU/Infinix-X6528B:13/TP1A.220624.014/250731V229:user/release-keys",
+  "postTimestamp": 1753950328,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/de1351250602fbd6edd72bae0857b24572670347.zip",
+  "sizeBytes": 64318484,
+  "securityPatch": "2025-08-05",
+  "sdk": "33",
+  "device": "Infinix-X6528B",
+  "checkinDevice": "Infinix-X6528B",
+  "title": "X6528B-F069AbAeBi-T-RU-OTA-250610V226-250731V229_20250807_195756",
+  "description": "<br>Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br><br>Версия обновления:<br>X6528B-F069AbAeBi-T-RU-250731V229<br><br>Изменён функционал:<br> 1. Обновлен патч безопасности Google от 5 августа 2025 года.<br><br>Заключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5163,
+  "archiveUrls": []
+}

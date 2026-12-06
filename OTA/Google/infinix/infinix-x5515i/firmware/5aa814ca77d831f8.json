@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H398/Infinix-X5515I:9/PPR1.180610.011/I-190716V201:user/release-keys",
+  "postBuild": "Infinix/H398/Infinix-X5515I:9/PPR1.180610.011/I-200715V211:user/release-keys",
+  "postTimestamp": 1594802067,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx5515i_h398/53d11b91c14a990e084cac127434db501fc9f2a1.zip",
+  "sizeBytes": 646810687,
+  "securityPatch": "2020-05-05",
+  "sdk": "28",
+  "device": "Infinix-X5515I",
+  "checkinDevice": "Infinix-X5515I",
+  "title": "X5515I-H398I-P-190716V201-200715V211_20200720104808",
+  "description": "Caution! This update may crash rooted devices.<br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br> \nUpdate Version:X5515I-H398I-P-200715V211<br> \nChanged Functions:<br> \n1.Updated to Google Security Patch 20200505 <br> \n\nOptimized issues:<br> \n1.  Optimized system performance and stability <br> \n\nReminding:<br> \n1.Optimized system stability and performance while fixing other issues.<br> \n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 452984832,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5215,
+  "archiveUrls": []
+}

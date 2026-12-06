@@ -1,0 +1,28 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/Shadowcat_00EEA/SCTA_sprout:11/RP1A.201005.001/00WW_1_330:user/release-keys|Nokia/Shadowcat_00EEA/SCT_sprout:11/RP1A.201005.001/00WW_1_330:user/release-keys|Nokia/Shadowcat_00RU/SCTA:11/RP1A.201005.001/00WW_1_330:user/release-keys|Nokia/Shadowcat_00WW/SCT_sprout:11/RP1A.201005.001/00WW_1_330:user/release-keys",
+  "postTimestamp": 1658501645,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/b5598d18b4887043857dcae526e3441ae1fde412.zip",
+  "sizeBytes": 1832698711,
+  "securityPatch": "2022-07-05",
+  "sdk": "30",
+  "device": "SCTA_sprout",
+  "checkinDevice": "SCTA_sprout",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Android 11 (V1.330)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2022-07<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5912,
+  "archiveUrls": []
+}

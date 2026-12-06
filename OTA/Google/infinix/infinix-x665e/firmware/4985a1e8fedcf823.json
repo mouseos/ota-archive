@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X665E-RU/Infinix-X665E:12/SP1A.210812.016/240710V1728:user/release-keys",
+  "postBuild": "Infinix/X665E-RU/Infinix-X665E:12/SP1A.210812.016/240911V1735:user/release-keys",
+  "postTimestamp": 1726043612,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/0936de42911221a82916417d9da3785012463f1e.zip",
+  "sizeBytes": 133298894,
+  "securityPatch": "2024-09-05",
+  "sdk": "31",
+  "device": "Infinix-X665E",
+  "checkinDevice": "Infinix-X665E",
+  "title": "X665E-H6126YAbAe-S-RU-240710V1728-240911V1735_20240912135548",
+  "description": "Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\n<br>\nВерсия обновления:<br>\nX665E-H6126YAbAe-S-RU-240911V1735<br>\n<br>\nИзменён функционал:<br>\n 1. Обновлен патч безопасности Google от 5 сентября 2024 года.<br>\n<br>\nЗаключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 4919,
+  "archiveUrls": []
+}

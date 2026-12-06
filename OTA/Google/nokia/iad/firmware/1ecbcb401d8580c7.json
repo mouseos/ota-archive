@@ -1,0 +1,28 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/SEI300DNK/IAD:11/RTT0.210618.003/2466:user/release-keys",
+  "postTimestamp": 1656060389,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a8d45fe12f95cb3fcb9195e57c2db7509e0c19db.zip",
+  "sizeBytes": 714176479,
+  "securityPatch": "2022-05-01",
+  "sdk": "30",
+  "device": "IAD",
+  "checkinDevice": "IAD",
+  "title": "New version is available",
+  "description": "",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5898,
+  "archiveUrls": []
+}

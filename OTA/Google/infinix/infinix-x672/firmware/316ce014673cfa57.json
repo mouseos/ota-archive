@@ -1,0 +1,27 @@
+{
+  "preBuild": "",
+  "postBuild": "Infinix/X672-GL/Infinix-X672:12/SP1A.210812.016/230706V2100:user/release-keys",
+  "postTimestamp": 1688598380,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/ba1b3f81666784dd332df2bf3687eef0eafae28e.zip",
+  "sizeBytes": 4266780118,
+  "securityPatch": "2023-06-05",
+  "sdk": "31",
+  "device": "Infinix-X672",
+  "checkinDevice": "Infinix-X672",
+  "title": "Tcard_X672-H815ABC-S-GL-230706V2100",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X672-H815ABC-S-GL-230706V2100<br>\nChanged Functions: <br>\n1. Upgraded XOS from XOS 10.6 to XOS 12.0.<br>\n2. Upgraded the following core functions:<br>\n• AOD 3.0: The entry of AOD settings is optimized. You can check the clock even when the screen is off.<br>\n• Screenshot: You can take scrolling screenshots, choose from more screenshot styles, and doodle after taking screenshots.<br>\n• Notepad: Support recognition of phone numbers and URLs. You can swipe right to access Notepad when the screen is locked.<br>\n• XArena 3.0: Support color enhancement and resurrection countdown for games.<br>\n• AI Gallery: Support people and media albums, as well as display of more high-quality photos.<br>\n• Smart Scanner: Support code scanning for recharge cards and medicines, as well as recognition of documents and other content.<br>\n• Privacy Panel: The privacy panel function is added.<br>\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5258,
+  "archiveUrls": []
+}

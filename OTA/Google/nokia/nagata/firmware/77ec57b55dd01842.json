@@ -1,0 +1,27 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/Nokia_2K_ATV3/nagata:11/RTM8.240401.040/11815610:user/release-keys",
+  "postTimestamp": 1715180251,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/649a08a75016aae1fc9bf65ac4a9a9a8f4487de7.zip",
+  "sizeBytes": 1058928161,
+  "securityPatch": "2024-05-01",
+  "sdk": "30",
+  "device": "nagata",
+  "checkinDevice": "nagata",
+  "title": "Androidtv Software Version 11815610 upgrade",
+  "description": "New Version: <br>1.Add some new features <br>2.Bug fixes and improvements <br>3.Optimize product experience<br>4.Fix Back button issue",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5921,
+  "archiveUrls": []
+}

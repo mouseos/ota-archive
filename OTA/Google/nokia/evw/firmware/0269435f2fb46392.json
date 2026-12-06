@@ -1,0 +1,25 @@
+{
+  "preBuild": "Nokia/Dynamo2_VZW/EVW:9/PKQ1.181105.001/00WW_1_13L:user/release-keys",
+  "postBuild": "Nokia/Dynamo2_VZW/EVW:9/PKQ1.181105.001/00WW_1_13M:user/release-keys",
+  "postTimestamp": 1610078505,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/47964bc5c395412a8b14f48609149f8133b7933e.zip",
+  "sizeBytes": 133169244,
+  "securityPatch": "2021-01-01",
+  "sdk": "28",
+  "device": "EVW",
+  "checkinDevice": "EVW",
+  "title": "System update available",
+  "description": "<br><b>System update available</b></br>\n\n<br><b>Notification</b>\n\n<br>- This update will restart your phone. During the update you won't be able to make or receive 911 calls for 15 minutes.\n<br>\n\n<br><b>What's New</b>\n <br>- This software update improves the security of your Nokia 2 V.\n <br>\n<br>   https://www.verizonwireless.com/support/nokia-2-v-update/",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 88080384,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5899,
+  "archiveUrls": []
+}

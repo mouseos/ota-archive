@@ -1,0 +1,27 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/DVB95NA/longshan:11/RTM6.230109.126/9978021:user/release-keys",
+  "postTimestamp": 1682001373,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/ff25adb70f1e878504643cdf224fb2211546ec5a.zip",
+  "sizeBytes": 946334057,
+  "securityPatch": "2023-05-01",
+  "sdk": "30",
+  "device": "longshan",
+  "checkinDevice": "longshan",
+  "title": "System upgrade",
+  "description": "1.Don't switch off during the upgrade process, or it may fail to restart; \n<br>2. System performance was optimize;\n<br>3. Resolved some system errors;",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5920,
+  "archiveUrls": []
+}

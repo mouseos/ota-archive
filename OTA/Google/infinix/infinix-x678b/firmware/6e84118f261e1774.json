@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X678B-RU/Infinix-X678B:14/UP1A.231005.007/240910V777:user/release-keys",
+  "postBuild": "Infinix/X678B-RU/Infinix-X678B:14/UP1A.231005.007/241021V801:user/release-keys",
+  "postTimestamp": 1729498312,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/4c2e01b1fbf959f3a6b11764f776b4b716f024b6.zip",
+  "sizeBytes": 230087717,
+  "securityPatch": "2024-10-05",
+  "sdk": "34",
+  "device": "Infinix-X678B",
+  "checkinDevice": "Infinix-X678B",
+  "title": "X678B-H894Q-U-RU-240910V777-241021V801_20241022103618",
+  "description": "Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\n<br>\nВерсия обновления:<br>\nX678B-H894Q-U-RU-241021V801\n<br>\n<br>\nИзменён функционал:<br>\n 1. Обновлен патч безопасности Google от 5 октября 2024 года.<br>\n<br>\nУстраненная проблема:<br>\n1. Устранена проблема отсутствия звукового сигнала при завершении зарядки.<br>\n<br>\nЗаключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm_dlkm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5091,
+  "archiveUrls": []
+}

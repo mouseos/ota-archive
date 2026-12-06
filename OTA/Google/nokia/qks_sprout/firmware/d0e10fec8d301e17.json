@@ -1,0 +1,28 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/Quicksilver_00EEA/QKS_sprout:12/SKQ1.210821.001/00WW_2_580:user/release-keys|Nokia/Quicksilver_00RU/QKS:12/SKQ1.210821.001/00WW_2_580:user/release-keys|Nokia/Quicksilver_00WW/QKS_sprout:12/SKQ1.210821.001/00WW_2_580:user/release-keys",
+  "postTimestamp": 1659730231,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/e6e17f8d449abf1c1087171dd496ed2430273ac1.zip",
+  "sizeBytes": 2208461760,
+  "securityPatch": "2022-07-05",
+  "sdk": "31",
+  "device": "QKS_sprout",
+  "checkinDevice": "QKS_sprout",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Android 12 (V2.580)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2022-07<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5902,
+  "archiveUrls": []
+}

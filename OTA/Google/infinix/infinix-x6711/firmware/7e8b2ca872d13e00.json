@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6711-GL/Infinix-X6711:14/UP1A.231005.007/241017V810:user/release-keys",
+  "postBuild": "Infinix/X6711-GL/Infinix-X6711:14/UP1A.231005.007/241209V820:user/release-keys",
+  "postTimestamp": 1733738195,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/955ba6cd132c8e6779b8237b7b4d151385c9969c.zip",
+  "sizeBytes": 649246926,
+  "securityPatch": "2024-12-05",
+  "sdk": "34",
+  "device": "Infinix-X6711",
+  "checkinDevice": "Infinix-X6711",
+  "title": "X6711-H333EHI-U-GL-241017V810-241209V820_20241210161025",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6711-H333EHI-U-GL-241209V820<br><br>Changed Functions:<br>1. Updated Google Security Patch to December 5, 2024.<br>2. Updated Google Play System Update (GPSU) to September 1, 2024.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5259,
+  "archiveUrls": []
+}

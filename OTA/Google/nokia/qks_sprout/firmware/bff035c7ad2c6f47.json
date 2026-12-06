@@ -1,0 +1,28 @@
+{
+  "preBuild": "Nokia/Quicksilver_00EEA/QKS_sprout:12/SKQ1.210821.001/00WW_2_580:user/release-keys|Nokia/Quicksilver_00RU/QKS:12/SKQ1.210821.001/00WW_2_580:user/release-keys|Nokia/Quicksilver_00WW/QKS_sprout:12/SKQ1.210821.001/00WW_2_580:user/release-keys",
+  "postBuild": "Nokia/Quicksilver_00EEA/QKS_sprout:12/SKQ1.210821.001/00WW_2_58A:user/release-keys|Nokia/Quicksilver_00RU/QKS:12/SKQ1.210821.001/00WW_2_58A:user/release-keys|Nokia/Quicksilver_00WW/QKS_sprout:12/SKQ1.210821.001/00WW_2_58A:user/release-keys",
+  "postTimestamp": 1660554332,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a4bed7a8b705109f691518ec3b3f34045261f154.zip",
+  "sizeBytes": 21748246,
+  "securityPatch": "2022-08-01",
+  "sdk": "31",
+  "device": "QKS_sprout",
+  "checkinDevice": "QKS_sprout",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2022-08<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5903,
+  "archiveUrls": []
+}

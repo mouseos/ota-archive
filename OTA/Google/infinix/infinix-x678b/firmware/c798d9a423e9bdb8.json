@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X678B-RU/Infinix-X678B:14/UP1A.231005.007/240701V750:user/release-keys",
+  "postBuild": "Infinix/X678B-RU/Infinix-X678B:14/UP1A.231005.007/240910V777:user/release-keys",
+  "postTimestamp": 1725967195,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/11b9c0773b2022e8a5479ca6139d4890b9c730eb.zip",
+  "sizeBytes": 329386352,
+  "securityPatch": "2024-08-05",
+  "sdk": "34",
+  "device": "Infinix-X678B",
+  "checkinDevice": "Infinix-X678B",
+  "title": "X678B-H894Q-U-RU-240701V750-240910V777_20240911155120",
+  "description": "Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\n<br>\n\nВерсия обновления:<br>\nX678B-H894Q-U-RU-240910V777<br>\n<br>\n\nИзменён функционал:<br>\nОбновлен патч безопасности Google от 5 августа 2024 года.<br>\n<br>\n\nИсправлены проблемы:<br>\n1. Оптимизировано отображение содержания уведомлений на экране блокировки.<br>\n2. Оптимизированы периодические проблемы со стабильностью системы.<br>\n<br>\n\nЗаключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm_dlkm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5089,
+  "archiveUrls": []
+}

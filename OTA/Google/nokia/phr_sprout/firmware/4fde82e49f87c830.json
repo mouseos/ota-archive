@@ -1,0 +1,28 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/Punisher_00EEA/PHR_sprout:12/SKQ1.211006.001/00WW_2_310:user/release-keys|Nokia/Punisher_00RU/PHR:12/SKQ1.211006.001/00WW_2_310:user/release-keys|Nokia/Punisher_00WW/PHR_sprout:12/SKQ1.211006.001/00WW_2_310:user/release-keys",
+  "postTimestamp": 1652238848,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/3835d2733c190ef38b7064b94dd32cb26615e3ea.zip",
+  "sizeBytes": 2093591139,
+  "securityPatch": "2022-04-05",
+  "sdk": "31",
+  "device": "PHR_sprout",
+  "checkinDevice": "PHR_sprout",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Android 12 (V2.310)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2022-04<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5900,
+  "archiveUrls": []
+}

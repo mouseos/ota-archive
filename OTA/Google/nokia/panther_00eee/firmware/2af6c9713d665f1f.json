@@ -1,0 +1,25 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/Panther_00EEE/Panther_00EEE:11/RKQ1.200928.002/00EEE_3_24B:user/release-keys",
+  "postTimestamp": 1648091960,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/ee939b5ceee68687d6820d7de2a203feba92f3cf.zip",
+  "sizeBytes": 1511372603,
+  "securityPatch": "2022-04-05",
+  "sdk": "30",
+  "device": "Panther_00EEE",
+  "checkinDevice": "Panther_00EEE",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2022-04<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5901,
+  "archiveUrls": []
+}

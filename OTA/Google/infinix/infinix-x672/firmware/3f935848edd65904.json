@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X672-GL/Infinix-X672:12/SP1A.210812.016/230706V2100:user/release-keys",
+  "postBuild": "Infinix/X672-GL/Infinix-X672:12/SP1A.210812.016/230809V2313:user/release-keys",
+  "postTimestamp": 1691582600,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/54736446109c3130bbbd23f34756fdfe546e44aa.zip",
+  "sizeBytes": 61382062,
+  "securityPatch": "2023-08-05",
+  "sdk": "31",
+  "device": "Infinix-X672",
+  "checkinDevice": "Infinix-X672",
+  "title": "X672-H815ABC-S-GL-230706V2100-230809V2313_20230809203611",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X672-H815ABC-S-GL-230809V2313<br>\nChanged Functions: <br>\n1.Updated Google Security Patch to Aug 5, 2023. <br>\nFixed issues:<br>\n1. Optimized the stability issue from user feedback.<br>\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5261,
+  "archiveUrls": []
+}

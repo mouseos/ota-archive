@@ -1,0 +1,27 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/DVB92NA/redwood:11/RTM6.230109.082/9776461:user/release-keys",
+  "postTimestamp": 1679314867,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a8dd58fd146a96a000e13ba948909cff1fef483d.zip",
+  "sizeBytes": 919053432,
+  "securityPatch": "2023-04-01",
+  "sdk": "30",
+  "device": "redwood",
+  "checkinDevice": "redwood",
+  "title": "System upgrade",
+  "description": "1. Update Google security patch.\n<br>2. Update Google GTVS Apps.\n<br>3. Please do not turn off the power during the upgrade process, otherwise it may not restart.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5923,
+  "archiveUrls": []
+}

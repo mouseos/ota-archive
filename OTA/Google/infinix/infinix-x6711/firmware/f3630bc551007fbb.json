@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6711-GL/Infinix-X6711:14/UP1A.231005.007/241209V820:user/release-keys",
+  "postBuild": "Infinix/X6711-GL/Infinix-X6711:14/UP1A.231005.007/250219V833:user/release-keys",
+  "postTimestamp": 1739938586,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/6854371d48ec6378b000a88f7e0e8ad33ce195ee.zip",
+  "sizeBytes": 533157804,
+  "securityPatch": "2025-02-05",
+  "sdk": "34",
+  "device": "Infinix-X6711",
+  "checkinDevice": "Infinix-X6711",
+  "title": "X6711-H333EHI-U-GL-241209V820-250219V833_20250221185247",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6711-H333EHI-U-GL-250219V833<br><br>Changed Functions:<br>1. Updated Google Security Patch to February 5, 2025.<br><br>Fixed Issues:<br>1. Fixed the issue where HD pictures cannot be taken and sent in some WhatsApp versions.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5266,
+  "archiveUrls": []
+}

@@ -1,0 +1,27 @@
+{
+  "preBuild": "Nokia/Ronin_00EEA/RNN_sprout:12/SP1A.210812.016/00WW_2_36G:user/release-keys|Nokia/Ronin_00FD/RNNA_sprout:12/SP1A.210812.016/00WW_2_36G:user/release-keys|Nokia/Ronin_00FD/RNN_sprout:12/SP1A.210812.016/00WW_2_36G:user/release-keys|Nokia/Ronin_00RU/RNN:12/SP1A.210812.016/00WW_2_36G:user/release-keys|Nokia/Ronin_00WW/RNN:12/SP1A.210812.016/00WW_2_36G:user/release-keys|Nokia/Ronin_00WW/RNNA_sprout:12/SP1A.210812.016/00WW_2_36G:user/release-keys|Nokia/Ronin_00WW/RNN_sprout:12/SP1A.210812.016/00WW_2_36G:user/release-keys",
+  "postBuild": "Nokia/Ronin_00EEA/RNN_sprout:12/SP1A.210812.016/00WW_2_36H:user/release-keys|Nokia/Ronin_00FD/RNNA_sprout:12/SP1A.210812.016/00WW_2_36H:user/release-keys|Nokia/Ronin_00FD/RNN_sprout:12/SP1A.210812.016/00WW_2_36H:user/release-keys|Nokia/Ronin_00RU/RNN:12/SP1A.210812.016/00WW_2_36H:user/release-keys|Nokia/Ronin_00WW/RNN:12/SP1A.210812.016/00WW_2_36H:user/release-keys|Nokia/Ronin_00WW/RNNA_sprout:12/SP1A.210812.016/00WW_2_36H:user/release-keys|Nokia/Ronin_00WW/RNN_sprout:12/SP1A.210812.016/00WW_2_36H:user/release-keys",
+  "postTimestamp": 1675863827,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/acca4def9cb85a37ece57fb3989c9628893e6455.zip",
+  "sizeBytes": 25987367,
+  "securityPatch": "2023-02-05",
+  "sdk": "31",
+  "device": "RNN_sprout",
+  "checkinDevice": "RNN_sprout",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2023-02<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5917,
+  "archiveUrls": []
+}

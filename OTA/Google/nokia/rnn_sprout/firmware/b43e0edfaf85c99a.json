@@ -1,0 +1,27 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/Ronin_00EEA/RNN_sprout:12/SP1A.210812.016/00WW_2_360:user/release-keys|Nokia/Ronin_00FD/RNNA_sprout:12/SP1A.210812.016/00WW_2_360:user/release-keys|Nokia/Ronin_00FD/RNN_sprout:12/SP1A.210812.016/00WW_2_360:user/release-keys|Nokia/Ronin_00RU/RNN:12/SP1A.210812.016/00WW_2_360:user/release-keys|Nokia/Ronin_00WW/RNN:12/SP1A.210812.016/00WW_2_360:user/release-keys|Nokia/Ronin_00WW/RNNA_sprout:12/SP1A.210812.016/00WW_2_360:user/release-keys|Nokia/Ronin_00WW/RNN_sprout:12/SP1A.210812.016/00WW_2_360:user/release-keys",
+  "postTimestamp": 1657535826,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/d0628c5b3de07105374feeef188d67ab641da189.zip",
+  "sizeBytes": 2018401242,
+  "securityPatch": "2022-07-05",
+  "sdk": "31",
+  "device": "RNN_sprout",
+  "checkinDevice": "RNN_sprout",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Android 12 (V2.360)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2022-07<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5904,
+  "archiveUrls": []
+}

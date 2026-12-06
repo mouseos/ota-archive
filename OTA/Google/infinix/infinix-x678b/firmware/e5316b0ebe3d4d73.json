@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X678B-RU/Infinix-X678B:14/UP1A.231005.007/250217V839:user/release-keys",
+  "postBuild": "Infinix/X678B-RU/Infinix-X678B:14/UP1A.231005.007/250415V853:user/release-keys",
+  "postTimestamp": 1744692519,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/f46524a764684966721487bd67f08fb6ee9d6532.zip",
+  "sizeBytes": 204124814,
+  "securityPatch": "2025-04-05",
+  "sdk": "34",
+  "device": "Infinix-X678B",
+  "checkinDevice": "Infinix-X678B",
+  "title": "X678B-H894Q-U-RU-250217V839-250415V853_20250415184450",
+  "description": "<br>Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br><br>Версия обновления:<br>X678B-H894Q-U-RU-250415V853<br><br>Изменён функционал:<br> 1. Обновлен патч безопасности Google от 5 апреля 2025 года.<br><br>Заключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm_dlkm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5094,
+  "archiveUrls": []
+}

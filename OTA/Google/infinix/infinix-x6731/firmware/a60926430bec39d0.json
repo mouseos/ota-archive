@@ -1,0 +1,27 @@
+{
+  "preBuild": "",
+  "postBuild": "Infinix/X6731-GL/Infinix-X6731:14/UP1A.231005.007/240829V449:user/release-keys",
+  "postTimestamp": 1724941620,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/e492390e9d4aef70d0c2d7fc0e59b389daf9d360.zip",
+  "sizeBytes": 7025768785,
+  "securityPatch": "2024-08-05",
+  "sdk": "34",
+  "device": "Infinix-X6731",
+  "checkinDevice": "Infinix-X6731",
+  "title": "Tcard_X6731-H935AB-U-GL-240829V449",
+  "description": "Please plug in charger to OTA upgrade when power is lower than 50%.<br>\n<br>\nUpdate Version:<br>\nX6731-H935AB-U-GL-240829V449<br>\n<br>\nUpdate Content:<br>\nAndroid Version<br>\nUpgraded from Android 13 to Android 14 for enhanced security, more features, and a better user experience.<br>\n<br>\nOS Version<br>\nUpgraded from XOS 13.1.0 to XOS 14.5.0 for a smarter user interface that gives your device a new look.<br>\n<br>\nCamera<br>\n1. Brought a brand-new UI for you to enjoy a more concise and convenient interactive experience.<br>\n2. Supported Voice Shooting, freeing your hands and helping you to capture wonderful moments.<br>\n3. Supported Ultra Steady, allowing you to enjoy a more stable video shooting experience, making every moment clearer and more engaging.<br>\n4. Supported auto switching to large FOV (field of view) for group shooting with the front camera to accommodate more friends and make group photos more natural and wider.<br>\n<br>\nAI<br>\n1. Upgraded AI Voice Assistant for a brand-new UI, a surround light effect for assistant wakeup, and new features such as AI Search and Web Summarization, bringing you a more smarter user experience.<br>\n2. Added AI Wallpaper Generator, which supports wallpaper generation based on both text and images, allowing you to easily have your own personalized wallpapers.<br>\n<br>\nXArena<br>\n1. Added the performance adjustment panel for you to adjust game parameters as desired, providing a smoother gaming experience.<br>\n2. Added condition detection before gaming to ensure that your device is in the best condition, so you can play games without any worry.<br>\n3. Added a game sorting function to help you quickly find your favorite games.<br>\n<br>\nMOL<br>\n1. Supported Section Translation using the stylus pen, making your study and work more convenient and efficient.<br>\n2. Supported automatic language detection, making cross-language communication easier.<br>\n<br>\nPhone<br>\nSupported intelligently blocking unwanted calls and continuing to surf the internet when a call comes in, making your communication more secure and convenient.<br>\n<br>\nSettings<br>\n1. To check for system updates, please go to Settings > My Phone and find the top OS card.<br>\n2. To use Social Assistant, please go to Settings > Special Function > Smart Panel > Social Assistant.<br>\n<br>\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 5297,
+  "archiveUrls": []
+}

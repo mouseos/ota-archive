@@ -1,0 +1,27 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/Nokia_2K_ATV3/nagata:11/RTMA.250416.206/14022725:user/release-keys",
+  "postTimestamp": 1756697604,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/3daa603395b872ae4d31f52826ddb947795317fd.zip",
+  "sizeBytes": 1001782935,
+  "securityPatch": "2025-07-01",
+  "sdk": "30",
+  "device": "nagata",
+  "checkinDevice": "nagata",
+  "title": "Androidtv Software Version 14022725 upgrade",
+  "description": "New Version: <br>1.Add some new features <br>2.Bug fixes and improvements <br>3.Optimize product experience",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5922,
+  "archiveUrls": []
+}

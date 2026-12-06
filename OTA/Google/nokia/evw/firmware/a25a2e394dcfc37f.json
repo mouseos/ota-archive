@@ -1,0 +1,25 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/Dynamo2_VZW/EVW:9/PKQ1.181105.001/00WW_1_13A:user/release-keys",
+  "postTimestamp": 1559564066,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/nokia_evw_dynamo2vzw/311af665c61a4b450ba9fb6786d9fd748b775fb2.zip",
+  "sizeBytes": 904090266,
+  "securityPatch": "2019-06-01",
+  "sdk": "28",
+  "device": "EVW",
+  "checkinDevice": "EVW",
+  "title": "System update available",
+  "description": "<br><b>Notification</b>\n\n<br>- This update will restart your phone. During the update you won't be able to make or receive 911 calls for 15 minutes. \n<br>\n\n<br><b>What's New</b>\n <br>- Android 9.0 Pie including new system navigation and settings menu enhancement\n <br>- Security Patches\n\n<br> \n\n<br>   https://www.verizonwireless.com/support/nokia-2-v-update/",
+  "otaType": "full",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 5887,
+  "archiveUrls": []
+}
