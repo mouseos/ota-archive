@@ -23,5 +23,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 5883,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-nokia-drsa_sprout/f4d3a15d4eb41cb5e05ef18b9f5793be0a25a308.zip"
+  ]
 }
