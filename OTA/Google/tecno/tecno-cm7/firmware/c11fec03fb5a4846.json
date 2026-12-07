@@ -34,5 +34,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 6443,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-tecno-tecno-cm7/6220dd8eb38b38f129c5a721a16b3fdc50851f6a.zip"
+  ]
 }
