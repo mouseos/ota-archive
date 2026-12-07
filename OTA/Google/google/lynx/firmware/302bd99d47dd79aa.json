@@ -25,5 +25,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 3300,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-google-lynx/52229281fb00049d9ec05739d0a738891d743640.zip"
+  ]
 }
