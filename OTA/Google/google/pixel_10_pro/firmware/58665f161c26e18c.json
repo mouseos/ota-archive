@@ -24,5 +24,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "checkin",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-google-pixel_10_pro/e1f950d167a0bb4a52dc18e9f56ec4ca9c6679e3.zip"
+  ]
 }
