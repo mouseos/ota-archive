@@ -1,9 +1,9 @@
 {
-  "preBuild": "google/blueline/blueline:12/SP1A.210812.015/7679548:user/release-keys",
+  "preBuild": "google/blueline/blueline:12/SP1A.210812.016.A1/7796139:user/release-keys",
   "postBuild": "google/blueline/blueline:12/SP1A.210812.016.C1/8029091:user/release-keys",
   "postTimestamp": 1640393541,
-  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/7664f4bc7eadded63292dab82bb3c62b07b6f1d8.zip",
-  "sizeBytes": 12573513,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/25fd92cd05957448a722d2d41015ae6ad2a0d1c5.zip",
+  "sizeBytes": 12450499,
   "securityPatch": "2021-10-05",
   "sdk": "31",
   "device": "blueline",
@@ -22,7 +22,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "otachecker",
-  "sourceId": 26,
+  "sourceId": 3159,
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-blueline/7664f4bc7eadded63292dab82bb3c62b07b6f1d8.zip"
   ]

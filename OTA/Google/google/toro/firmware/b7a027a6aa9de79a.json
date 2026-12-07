@@ -1,0 +1,24 @@
+{
+  "preBuild": "google/mysid/toro:4.1.1/JRO03O/424425:user/release-keys",
+  "postBuild": "google/mysid/toro:4.2.2/JDQ39/573038:user/release-keys",
+  "postTimestamp": 1360363111,
+  "otaUrl": "https://android.googleapis.com/packages/ota/verizon_prime/5939ff9859464a3038bb6b56e6639ddb487ab80c.zip",
+  "sizeBytes": 93078810,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "toro",
+  "checkinDevice": "toro",
+  "title": "JDQ39 Update",
+  "description": "This Software Update includes new enhancements for your Galaxy Nexus. You will be unable to use your device or make emergency calls for the duration of the install, which is expected to take 5 to 7 minutes but could take longer. For more information, please visit <p> www.verizonwireless.com/galaxynexussupport",
+  "otaType": "incremental",
+  "abType": null,
+  "requiredCacheBytes": null,
+  "partitions": [
+    "radio"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3335,
+  "archiveUrls": []
+}

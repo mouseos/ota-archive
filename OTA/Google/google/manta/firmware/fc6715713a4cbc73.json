@@ -1,0 +1,22 @@
+{
+  "preBuild": "google/mantaray/manta:4.2.2/JDQ39/573038:user/release-keys",
+  "postBuild": "google/mantaray/manta:4.3/JWR66Y/776638:user/release-keys",
+  "postTimestamp": 1376435083,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_mantaray/0d50ca0930aeb040772788013898fb2257e93a24.zip",
+  "sizeBytes": 168062190,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "manta",
+  "checkinDevice": "manta",
+  "title": "Android 4.3 System Update",
+  "description": "This software update will upgrade your Nexus 10 to Android 4.3 Jelly Bean, which improves performance and stability. Create restricted profiles, for example, to limit family members’ access to apps and content on your tablet or to secure a tablet in a kiosk setting. Capture your thoughts on the go with Google Keep. To find out more, visit http://www.android.com/about/jelly-bean/",
+  "otaType": "incremental",
+  "abType": null,
+  "requiredCacheBytes": null,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3302,
+  "archiveUrls": []
+}

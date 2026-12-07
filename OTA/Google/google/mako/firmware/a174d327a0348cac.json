@@ -1,0 +1,24 @@
+{
+  "preBuild": "google/occam/mako:4.2.1/JOP40D/533553:user/release-keys",
+  "postBuild": "google/occam/mako:4.2.2/JDQ39/573038:user/release-keys",
+  "postTimestamp": 1360362168,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_mako/de8b8d101614cd06222b5cb44162b0b6e1fd2d7f.zip",
+  "sizeBytes": 53529568,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "mako",
+  "checkinDevice": "mako",
+  "title": "Android 4.2.2 System Update",
+  "description": "This system update for your Nexus 4 brings you the latest version of Android (4.2.2), with performance improvements, increased stability and bug fixes.",
+  "otaType": "incremental",
+  "abType": null,
+  "requiredCacheBytes": null,
+  "partitions": [
+    "radio"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4187,
+  "archiveUrls": []
+}

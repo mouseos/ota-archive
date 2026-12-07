@@ -1,0 +1,29 @@
+{
+  "preBuild": "",
+  "postBuild": "google/comet/comet:17/CP3A.261005.005/16271449:user/release-keys",
+  "postTimestamp": 1788626894,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/996d39a924173863ddbf902c535dbff1acc09275.zip",
+  "sizeBytes": 3333173320,
+  "securityPatch": "2026-10-05",
+  "sdk": "37",
+  "device": "comet",
+  "checkinDevice": "comet",
+  "title": "Android 17",
+  "description": "This update fixes critical bugs and improves the performance and stability of your device. Learn more at g.co/pixel/community. \n\n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3190,
+  "archiveUrls": []
+}

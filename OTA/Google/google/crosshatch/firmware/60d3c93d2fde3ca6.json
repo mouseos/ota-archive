@@ -1,9 +1,9 @@
 {
-  "preBuild": "google/crosshatch/crosshatch:12/SP1A.210812.015/7679548:user/release-keys",
+  "preBuild": "google/crosshatch/crosshatch:12/SP1A.210812.016.A1/7796139:user/release-keys",
   "postBuild": "google/crosshatch/crosshatch:12/SP1A.210812.016.C1/8029091:user/release-keys",
   "postTimestamp": 1640393672,
-  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/49993cc1753cd66e2c28c0a3bc641c7b72fca52a.zip",
-  "sizeBytes": 12573255,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/03577ffc9d031b5e80433914d40689451a2b04da.zip",
+  "sizeBytes": 12446910,
   "securityPatch": "2021-10-05",
   "sdk": "31",
   "device": "crosshatch",
@@ -22,7 +22,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "otachecker",
-  "sourceId": 43,
+  "sourceId": 3196,
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-crosshatch/49993cc1753cd66e2c28c0a3bc641c7b72fca52a.zip"
   ]

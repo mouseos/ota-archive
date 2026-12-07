@@ -1,0 +1,25 @@
+{
+  "preBuild": "google/angler/angler:8.1.0/OPM7.181105.004/5038062:user/release-keys",
+  "postBuild": "google/angler/angler:8.1.0/OPM7.181205.001/5080180:user/release-keys",
+  "postTimestamp": 1539967506,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/google_angler_angler/9232f87ab144034caa148abb039a281ff98c67a5.zip",
+  "sizeBytes": 45658805,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "angler",
+  "checkinDevice": "angler",
+  "title": "Android 8.1.0",
+  "description": "This update fixes critical bugs and improves the performance and stability of your Nexus 6P. If you download updates over the cellular network or while roaming, additional charges may apply.",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 13107200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3145,
+  "archiveUrls": []
+}

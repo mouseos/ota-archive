@@ -1,0 +1,29 @@
+{
+  "preBuild": "",
+  "postBuild": "google/komodo/komodo:17/CP3A.261005.005/16271449:user/release-keys",
+  "postTimestamp": 1788626773,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/0f6e3fbdfbbd13219ea6dc0a11f961309bac3ca8.zip",
+  "sizeBytes": 3387719101,
+  "securityPatch": "2026-10-05",
+  "sdk": "37",
+  "device": "komodo",
+  "checkinDevice": "komodo",
+  "title": "Android 17",
+  "description": "This update fixes critical bugs and improves the performance and stability of your device. Learn more at g.co/pixel/community. \n\n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3292,
+  "archiveUrls": []
+}

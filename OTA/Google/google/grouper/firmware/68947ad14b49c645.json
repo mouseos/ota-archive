@@ -1,0 +1,22 @@
+{
+  "preBuild": "google/nakasi/grouper:4.4.2/KOT49H/937116:user/release-keys",
+  "postBuild": "google/nakasi/grouper:4.4.3/KTU84L/1148727:user/release-keys",
+  "postTimestamp": 1398978998,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_nakasi/ce921efc1fa9197e9b336ce3f89cbfa2275ea4bb.zip",
+  "sizeBytes": 70951658,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "grouper",
+  "checkinDevice": "grouper",
+  "title": "Android 4.4.3 System Update",
+  "description": "This software update will upgrade your Nexus 7 to Android 4.4.3, which improves performance and stability and fixes bugs.",
+  "otaType": "incremental",
+  "abType": null,
+  "requiredCacheBytes": null,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3339,
+  "archiveUrls": []
+}

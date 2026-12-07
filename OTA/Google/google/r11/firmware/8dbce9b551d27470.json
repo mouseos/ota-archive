@@ -1,0 +1,27 @@
+{
+  "preBuild": "",
+  "postBuild": "google/r11/r11:15/BW1A.260305.003/14779101:user/release-keys",
+  "postTimestamp": 1769444909,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/6ae9b46efc38f6467bc2d8cd4dc1c10c85ba6c9f.zip",
+  "sizeBytes": 1603670046,
+  "securityPatch": "2025-06-05",
+  "sdk": "35",
+  "device": "r11",
+  "checkinDevice": "r11",
+  "title": "System update",
+  "description": "This update includes new features, critical bug fixes and improves the performance and stability of your device. \n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 4166,
+  "archiveUrls": []
+}

@@ -1,0 +1,27 @@
+{
+  "preBuild": "TECNO/LH8n-RU/TECNO-LH8n:14/UP1A.231005.007/240703V658:user/release-keys",
+  "postBuild": "TECNO/LH8n-RU/TECNO-LH8n:14/UP1A.231005.007/240910V770:user/release-keys",
+  "postTimestamp": 1725971462,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/57214f2ddf307c1773d21a6b4b05e5a9ec5585e4.zip",
+  "sizeBytes": 319065716,
+  "securityPatch": "2024-08-05",
+  "sdk": "34",
+  "device": "TECNO-LH8n",
+  "checkinDevice": "TECNO-LH8n",
+  "title": "LH8n-H333MN-U-RU-240703V658-240910V770_20240911112322",
+  "description": "Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\n<br>\nВерсия обновления:<br>\nLH8n-H333MN-U-RU-240910V770<br>\n<br>\nИзменён функционал:<br>\n 1. Обновлен патч безопасности Google от 5 августа 2024 года.<br>\n<br>\nУстраненная проблема:<br>\n1. Исправлена проблема, из-за которой меню «Настроек» зависало при установке уведомлений на «Заблок. экране».<br>\n<br>\nЗаключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти на форуме TECNO SPOT (https://tspot.tecno.com).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 6455,
+  "archiveUrls": []
+}

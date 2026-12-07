@@ -1,0 +1,27 @@
+{
+  "preBuild": "google/barbet/barbet:14/UP1A.231105.001/10817346:user/release-keys",
+  "postBuild": "google/barbet/barbet:14/UQ1A.240205.002/11224170:user/release-keys",
+  "postTimestamp": 1702625951,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/1cdfafa80aa234990d768bf613d101534ea7570d.zip",
+  "sizeBytes": 349748153,
+  "securityPatch": "2024-02-05",
+  "sdk": "34",
+  "device": "barbet",
+  "checkinDevice": "barbet",
+  "title": "Android 14",
+  "description": "This update fixes critical bugs and improves the performance and stability of your device. Learn more at g.co/pixel/community. \n\n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 3149,
+  "archiveUrls": []
+}

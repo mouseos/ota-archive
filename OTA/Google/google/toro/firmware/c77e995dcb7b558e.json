@@ -1,0 +1,24 @@
+{
+  "preBuild": "google/mysid/toro:4.0.4/IMM76K/336647:user/release-keys",
+  "postBuild": "google/mysid/toro:4.1.1/JRO03O/424425:user/release-keys",
+  "postTimestamp": 1344286583,
+  "otaUrl": "https://android.googleapis.com/packages/ota/verizon_prime/60fc80848c8ee89660c01b2656ef51bd9d875d2f.zip",
+  "sizeBytes": 153693099,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "toro",
+  "checkinDevice": "toro",
+  "title": "Android Update JRO03O",
+  "description": "This Android 4.1 (Jelly Bean) software update improves performance and responsiveness system wide for your Samsung Galaxy Nexus. This software update is available for download over WiFi. You will be unable to use your device or make emergency calls for the duration of the install, which is expected to take 6 to 9 minutes but could take longer. After the Jelly Bean update, swipe up from the bottom of the screen to search on Google and get suggestions from Google Now. Organize your home screens easily even when they’re packed with apps and widgets. Expand notifications with a pinch to get more info and take action. Swipe within camera to easily view and share your photos. For more features and more information, please visit <p> www.verizonwireless.com/galaxynexussupport",
+  "otaType": "incremental",
+  "abType": null,
+  "requiredCacheBytes": null,
+  "partitions": [
+    "radio"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3334,
+  "archiveUrls": []
+}

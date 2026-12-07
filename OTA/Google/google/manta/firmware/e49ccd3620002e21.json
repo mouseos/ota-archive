@@ -1,9 +1,9 @@
 {
-  "preBuild": "google/mantaray/manta:4.3/JWR66Y/776638:user/release-keys",
+  "preBuild": "google/mantaray/manta:4.4/KRT16S/920375:user/release-keys",
   "postBuild": "google/mantaray/manta:4.4.2/KOT49H/937116:user/release-keys",
   "postTimestamp": 1386200249,
-  "otaUrl": "https://android.googleapis.com/packages/ota/google_mantaray/b8e9c9ef70001efe0b419481581bf61264a21f95.zip",
-  "sizeBytes": 227747785,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_mantaray/1df84726f51ec49ef17741aec06ae10ff16c8521.zip",
+  "sizeBytes": 53702299,
   "securityPatch": null,
   "sdk": null,
   "device": "manta",
@@ -17,7 +17,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 2013,
+  "sourceId": 3303,
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-manta/b8e9c9ef70001efe0b419481581bf61264a21f95.zip"
   ]

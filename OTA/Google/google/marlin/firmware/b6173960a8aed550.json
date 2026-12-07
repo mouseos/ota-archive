@@ -1,9 +1,9 @@
 {
-  "preBuild": "google/marlin/marlin:10/QP1A.190711.020/5800535:user/release-keys",
+  "preBuild": "google/marlin/marlin:10/QP1A.190711.019/5790879:user/release-keys",
   "postBuild": "google/marlin/marlin:10/QP1A.191005.007.A1/5908163:user/release-keys",
   "postTimestamp": 1569803365,
-  "otaUrl": "https://ota.googlezip.net/packages/ota-api/google_marlin_marlin/8f201a56a8c8970a6f2870aff6d3d94d83fb7dce.zip",
-  "sizeBytes": 6555391,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/google_marlin_marlin/e24aedf6bf592314d4efe95b65d1031fbca0bf0d.zip",
+  "sizeBytes": 6875027,
   "securityPatch": "2019-10-06",
   "sdk": "29",
   "device": "marlin",
@@ -20,7 +20,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 1529,
+  "sourceId": 3309,
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-marlin/8f201a56a8c8970a6f2870aff6d3d94d83fb7dce.zip"
   ]

@@ -1,0 +1,25 @@
+{
+  "preBuild": "google/bullhead/bullhead:8.1.0/OPM3.171019.014/4503998:user/release-keys",
+  "postBuild": "google/bullhead/bullhead:8.1.0/OPM3.171019.016/4565142:user/release-keys",
+  "postTimestamp": 1516849845,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/google_bullhead_bullhead/1b3f6a47080a89eab872e8f949c1eb4c6ff62796.zip",
+  "sizeBytes": 41583719,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "bullhead",
+  "checkinDevice": "bullhead",
+  "title": "Android 8.1.0",
+  "description": "This update fixes critical bugs and improves the performance and stability of your Nexus 5X. If you download updates over the cellular network or while roaming, additional charges may apply.",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 12582912,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3180,
+  "archiveUrls": []
+}

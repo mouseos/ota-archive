@@ -1,0 +1,22 @@
+{
+  "preBuild": "google/nakasi/grouper:4.1.2/JZO54K/485486:user/release-keys",
+  "postBuild": "google/nakasi/grouper:4.2.2/JDQ39/573038:user/release-keys",
+  "postTimestamp": 1360362869,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_nakasi/da55f917feee7de9ddc2a5b049098adcc653bdd9.zip",
+  "sizeBytes": 97410315,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "grouper",
+  "checkinDevice": "grouper",
+  "title": "Android 4.2.2 System Update",
+  "description": "This system update for your Nexus 7 brings you the latest version of Android (4.2.2), with performance improvements, increased stability and bug fixes.",
+  "otaType": "incremental",
+  "abType": null,
+  "requiredCacheBytes": null,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 3336,
+  "archiveUrls": []
+}

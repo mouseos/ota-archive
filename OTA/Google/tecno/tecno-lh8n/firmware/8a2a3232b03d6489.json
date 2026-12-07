@@ -1,0 +1,27 @@
+{
+  "preBuild": "",
+  "postBuild": "TECNO/LH8n-RU/TECNO-LH8n:14/UP1A.231005.007/240703V658:user/release-keys",
+  "postTimestamp": 1719947948,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/c02ed5ee0901802e0852c3231742dbc50514aae7.zip",
+  "sizeBytes": 5021411949,
+  "securityPatch": "2024-06-05",
+  "sdk": "34",
+  "device": "TECNO-LH8n",
+  "checkinDevice": "TECNO-LH8n",
+  "title": "Tcard_LH8n-H333MN-U-RU-240703V658",
+  "description": "Внимание! Рутованное устройство после этого обновления может перестать работать.<br>\nЕсли заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\nВерсия обновления: LH8n-H333MN-U-RU-240703V658<br>\n\nМы исправили:<br>\n1. Обновлена версия с Android T до Android U.<br>\n2. Обновлена версия с HiOS 13.0 до HiOS 14.0.<br>\n3. В соответствии с функциями, которые интересуют пользователей, были обновлены или добавлены специальные функции, обеспечивающие адаптацию к большему количеству приложений и повышение общего опыта использования. Это включает, но не ограничивается: Умная зарядка AI и Ella.<br>\n\nЗаключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти на форуме TECNO SPOT (TECNO SPOT).<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 6454,
+  "archiveUrls": []
+}
