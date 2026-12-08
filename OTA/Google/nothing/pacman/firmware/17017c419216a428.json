@@ -26,5 +26,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "checkin",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-nothing-pacman/d8cbda5ecea57604ab45f7a70e3ee879205e6106.zip"
+  ]
 }
