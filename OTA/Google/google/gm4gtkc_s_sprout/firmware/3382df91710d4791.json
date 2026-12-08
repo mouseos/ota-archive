@@ -1,0 +1,25 @@
+{
+  "preBuild": "google/gm4gtkc_s/gm4gtkc_s_sprout:7.0/NRD91J/3306052:user/release-keys",
+  "postBuild": "google/gm4gtkc_s/gm4gtkc_s_sprout:7.0/NRD91N/3318108:user/release-keys",
+  "postTimestamp": 1475263379,
+  "otaUrl": "https://android.googleapis.com/packages/ota/google_gm4gtkcssprout_gm4gtkcs/1e7e0c4c109cccc3c6d5f875b5489e0194a4b08d.zip",
+  "sizeBytes": 39168912,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "gm4gtkc_s_sprout",
+  "checkinDevice": "gm4gtkc_s_sprout",
+  "title": "Android System Update (November 2016)",
+  "description": "This software update will upgrade your device to the November 2016 release of Android 7.0 Nougat, which improves security and fixes bugs. Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 51447296,
+  "partitions": [
+    "modem",
+    "system"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 6869,
+  "archiveUrls": []
+}

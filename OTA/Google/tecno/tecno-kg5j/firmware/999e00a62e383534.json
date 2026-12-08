@@ -1,0 +1,27 @@
+{
+  "preBuild": "TECNO/KG5j-OP/TECNO-KG5j:11/RP1A.200720.011/230825V672:user/release-keys",
+  "postBuild": "TECNO/KG5j-OP/TECNO-KG5j:11/RP1A.200720.011/231010V684:user/release-keys",
+  "postTimestamp": 1696912171,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/5428aa2771f5a4b855596fce2e128eac13b6ee3e.zip",
+  "sizeBytes": 46921319,
+  "securityPatch": "2023-09-05",
+  "sdk": "30",
+  "device": "TECNO-KG5j",
+  "checkinDevice": "TECNO-KG5j",
+  "title": "KG5j-H6126ABC-RGo-OP-230825V672-231010V684_20231010140058",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:KG5j-H6126ABC-RGo-OP-231010V684<br>    \n\nOptimized issues:  <br>    \n1.Updated Google Security Patch to September 5, 2023. <br>                              \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit the TECNO SPOT forum (TECNO SPOT) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 6945,
+  "archiveUrls": []
+}

@@ -1,0 +1,29 @@
+{
+  "preBuild": "TECNO/CL7k-IN/TECNO-CL7k:15/AP3A.240905.015.A2/127001:user/release-keys",
+  "postBuild": "TECNO/CL7k-IN/TECNO-CL7k:15/AP3A.240905.015.A2/128001:user/release-keys",
+  "postTimestamp": 1760114031,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/dac5cf15a296c15192672fb3daa9fa2f604aede6.zip",
+  "sizeBytes": 1544110910,
+  "securityPatch": "2025-10-01",
+  "sdk": "35",
+  "device": "TECNO-CL7k",
+  "checkinDevice": "TECNO-CL7k",
+  "title": "CL7k-15.0.3.127-IN001PF001AZ-15.1.2.128-IN001PF001AZ_20251011041817",
+  "description": "<br>It is recommended to perform OTA upgrade when the battery is over 50%.<br>\n<br>Update Version:<br>\nCL7k-15.1.2.128(IN001PF001AZ)<br>\n<br>Update Content:<br>\nOS Version<br>\nUpgraded from HiOS 15.1.0 to HiOS 15.1.2 for a smarter user interface that gives your device a new look.\n<br>\n<br>Changed Functions:<br>\n1. Updated Google Security Patch to October 1, 2025.<br>\n2. Phone Cast: Added the feature to cast your phone screen to a tablet of the same brand. This allows you to enjoy a larger screen experience for work or entertainment, with the ability to view and operate your phone and seamlessly copy-paste text across devices.\n<br>\n3. AI Writing: Supported intelligent recognition of email contexts for automatic optimization of format and content. Provided scenario-based text polishing for social media posts.\n<br>\n4. Screenshot: Added a Smart Touch shortcut below the screenshot thumbnail, allowing easy recognition of QR codes on the page.\n<br>\n5. Mistouch Prevention for Pocket Mode: Optimized for the accidental touch issue in pocket mode during calls on third-party apps.\n<br>\n6. Battery and Power Saving: Enhanced visual design, simplified mode selection process, and improved the user experience.\n<br>\n7. Theme Store: Allowed changing theme designs for system apps like Phone, Contacts, and Messages.\n<br>\n8. Cloud Service: Added cloud storage, cloud drive, and space expansion, allowing users to upload personal data to the cloud, ensuring data security and freeing up local storage space.<br>\n<br>Fixed Issues:<br>\n1. Improved the system stability and running smoothness.\n<br>\n<br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the TECNO SPOT forum (TECNO SPOT) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm_dlkm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 6421,
+  "archiveUrls": []
+}

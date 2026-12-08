@@ -1,9 +1,9 @@
 {
-  "preBuild": "google/barbet/barbet:14/AP2A.240605.024/11860263:user/release-keys",
+  "preBuild": "google/barbet/barbet:14/AP2A.240705.004/11875680:user/release-keys",
   "postBuild": "google/barbet/barbet:14/AP2A.240805.005.S4/12281092:user/release-keys",
   "postTimestamp": 1724743343,
-  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/fd03305498d9c125eed0ab8779ed1eda53cc0eb7.zip",
-  "sizeBytes": 23113537,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/ae6df51e8d425871d3a8501b6b64083d357b46c2.zip",
+  "sizeBytes": 16641170,
   "securityPatch": "2024-08-05",
   "sdk": "34",
   "device": "barbet",
@@ -22,7 +22,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "otachecker",
-  "sourceId": 502,
+  "sourceId": 6883,
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-barbet/fd03305498d9c125eed0ab8779ed1eda53cc0eb7.zip"
   ]

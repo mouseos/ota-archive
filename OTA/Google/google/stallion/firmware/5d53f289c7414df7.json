@@ -1,0 +1,29 @@
+{
+  "preBuild": "google/stallion/stallion:16/BD6A.251031.001.A4/14430399:user/release-keys",
+  "postBuild": "google/stallion/stallion:16/CP1A.260405.005/15001963:user/release-keys",
+  "postTimestamp": 1773127245,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/c86dad4992a524ec14f6ea8b55a1eb6ca8e7308b.zip",
+  "sizeBytes": 921575219,
+  "securityPatch": "2026-04-05",
+  "sdk": "36",
+  "device": "stallion",
+  "checkinDevice": "stallion",
+  "title": "Android 16",
+  "description": "This update fixes critical bugs and improves the performance and stability of your device. Learn more at g.co/pixel/community. \n\n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 6957,
+  "archiveUrls": []
+}

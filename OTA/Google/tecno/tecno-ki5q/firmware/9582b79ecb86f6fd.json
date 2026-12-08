@@ -1,0 +1,26 @@
+{
+  "preBuild": "TECNO/KI5q-GL/TECNO-KI5q:13/TP1A.220624.014/230822V1339:user/release-keys",
+  "postBuild": "TECNO/KI5q-GL/TECNO-KI5q:13/TP1A.220624.014/231016V1533:user/release-keys",
+  "postTimestamp": 1697419315,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/d654ceafc4aac25586dd448a33ce0653db56891e.zip",
+  "sizeBytes": 457014441,
+  "securityPatch": "2023-10-05",
+  "sdk": "33",
+  "device": "TECNO-KI5q",
+  "checkinDevice": "TECNO-KI5q",
+  "title": "KI5q-H6127AlAmAnAoApAq-T-GL-230822V1339-231016V1533_20231016201849",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:KI5q-H6127AlAmAnAoApAq-T-GL-231016V1533<br>\n\nOptimized issues: <br>\n1.Updated Google Security Patch to October 5, 2023.<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the TECNO SPOT forum (TECNO SPOT) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 6892,
+  "archiveUrls": []
+}

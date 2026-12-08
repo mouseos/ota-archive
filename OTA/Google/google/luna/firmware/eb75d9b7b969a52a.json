@@ -1,0 +1,30 @@
+{
+  "preBuild": "",
+  "postBuild": "google/luna/luna:17/CP3A.260905.002/15989242:user/release-keys|google/selene/selene:17/CP3A.260905.002/15989242:user/release-keys|google/seluna/seluna:17/CP3A.260905.002/15989242:user/release-keys",
+  "postTimestamp": 1785504620,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/2a6b886913a294123b56a414203b5a69522bd480.zip",
+  "sizeBytes": 2293265222,
+  "securityPatch": "2026-08-05",
+  "sdk": "37",
+  "device": "luna",
+  "checkinDevice": "luna",
+  "title": "System update",
+  "description": "This update includes new features, critical bug fixes and improves the performance and stability of your device. \n<p>Downloading updates over a mobile network or while roaming may cause additional charges.",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 6879,
+  "archiveUrls": []
+}
