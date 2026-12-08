@@ -1,0 +1,22 @@
+{
+  "preBuild": "TECNO/KJ5n-RU/TECNO-KJ5n:13/TP1A.220624.014/231122V471:user/release-keys",
+  "postBuild": "TECNO/KJ5n-RU/TECNO-KJ5n:13/TP1A.220624.014/231226V569:user/release-keys",
+  "postTimestamp": 1703577728,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/aff4feeec8a32baa7cc11ca4c43b2f7f05d4ba90.zip",
+  "sizeBytes": 241683376,
+  "securityPatch": "2023-11-05",
+  "sdk": "33",
+  "device": "TECNO-KJ5n",
+  "checkinDevice": "TECNO-KJ5n",
+  "title": "KJ5n-H6931KL-T-RU-231122V471-231226V569_20240102162928",
+  "description": "Внимание! Рутованное устройство после этого обновления может перестать работать.<br>\nЕсли заряд аккумулятора ниже 50%, перед началом обновления подключите телефон к зарядному устройству.<br>\nВерсия обновления:KJ5n-H6931KL-T-RU-231226V569<br>\n\nИзменён функционал:<br>\n1.Обновлен патч безопасности Google от 5 ноября 2023 года.<br>\n2.Улучшен пользовательский интерфейс.<br>\n\nЗаключение:<br>\n1.Оптимизированы стабильность и быстродействие системы, а также устранен ряд других проблем.<br>\n2.Подробную информацию можно найти на форуме TECNO SPOT (TECNO SPOT).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7102,
+  "archiveUrls": []
+}

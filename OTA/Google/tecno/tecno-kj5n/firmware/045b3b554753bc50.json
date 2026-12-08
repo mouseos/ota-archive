@@ -1,0 +1,22 @@
+{
+  "preBuild": "TECNO/KJ5n-RU/TECNO-KJ5n:13/TP1A.220624.014/250312V1498:user/release-keys",
+  "postBuild": "TECNO/KJ5n-RU/TECNO-KJ5n:13/TP1A.220624.014/250514V1520:user/release-keys",
+  "postTimestamp": 1747227956,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/e3f130cfb0091ef252b5ecb85035f2003a4ba30d.zip",
+  "sizeBytes": 91707220,
+  "securityPatch": "2025-05-05",
+  "sdk": "33",
+  "device": "TECNO-KJ5n",
+  "checkinDevice": "TECNO-KJ5n",
+  "title": "KJ5n-H6931KL-T-RU-250312V1498-250514V1520_20250515163610",
+  "description": "<br>Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br><br>Версия обновления:<br> KJ5n-H6931KL-T-RU-250514V1520<br><br>Версия обновления:<br>1. Обновлен патч безопасности Google от 5 мая 2025 года.<br><br>Заключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти на форуме TECNO SPOT (https://tspot.tecno.com).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7115,
+  "archiveUrls": []
+}

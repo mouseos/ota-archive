@@ -1,0 +1,28 @@
+{
+  "preBuild": "",
+  "postBuild": "Infinix/X1301-OP/Infinix-X1301:14/UKQ1.240826.001/250430V38:user/release-keys",
+  "postTimestamp": 1745984136,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/4d1684250ed38d16fb9466c3255e3a7936e5c800.zip",
+  "sizeBytes": 2300758215,
+  "securityPatch": "2025-04-05",
+  "sdk": "34",
+  "device": "Infinix-X1301",
+  "checkinDevice": "Infinix-X1301",
+  "title": "X1301-TC843A-U-OP-250416V20-to-X1301-TC843A-U-OP-250430V38",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X1301-TC843A-U-OP-250430V38<br><br>Changed Functions:<br>1. Updated Google Security Patch to April 5, 2025.<br><br>Fixed Issues:<br>1. Updated some pre-installed apps.<br>2. Fixed some reported issues.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7217,
+  "archiveUrls": []
+}

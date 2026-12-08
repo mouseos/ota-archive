@@ -1,0 +1,22 @@
+{
+  "preBuild": "TECNO/KJ5n-RU/TECNO-KJ5n:13/TP1A.220624.014/231226V569:user/release-keys",
+  "postBuild": "TECNO/KJ5n-RU/TECNO-KJ5n:13/TP1A.220624.014/240113V612:user/release-keys",
+  "postTimestamp": 1705126953,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/aadbd19412a8d7c508f8548c9a24d7584ef3c122.zip",
+  "sizeBytes": 359327833,
+  "securityPatch": "2024-01-01",
+  "sdk": "33",
+  "device": "TECNO-KJ5n",
+  "checkinDevice": "TECNO-KJ5n",
+  "title": "KJ5n-H6931KL-T-RU-231226V569-240113V612_20240115130749",
+  "description": "Внимание! Рутованное устройство после этого обновления может перестать работать.<br>\nЕсли заряд аккумулятора ниже 50%, перед началом обновления подключите телефон к зарядному устройству.<br>\nВерсия обновления:KJ5n-H6931KL-T-RU-240113V612<br>\n\nИзменён функционал:<br>\n1.Обновлен патч безопасности Google от 5 января 2024 года.<br>\n2.Улучшен пользовательский интерфейс.<br>\n\nЗаключение:<br>\n1.Оптимизированы стабильность и быстродействие системы, а также устранен ряд других проблем.<br>\n2.Подробную информацию можно найти на форуме TECNO SPOT (TECNO SPOT).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7106,
+  "archiveUrls": []
+}

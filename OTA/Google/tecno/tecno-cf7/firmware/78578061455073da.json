@@ -1,0 +1,25 @@
+{
+  "preBuild": "TECNO/H399/TECNO-CF7:8.1.0/O11019/BCDEFH-200224V237:user/release-keys",
+  "postBuild": "TECNO/H399/TECNO-CF7:8.1.0/O11019/BCDEFH-200427V240:user/release-keys",
+  "postTimestamp": 1587917880,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/tecno_tecnocf7_h399/08cca00d8d33c216082d6c1b6a07ab45b5cb9109.zip",
+  "sizeBytes": 56538398,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "TECNO-CF7",
+  "checkinDevice": "TECNO-CF7",
+  "title": "CF7-H399BCDEFH-O-200224V237-200427V240_20200427170541",
+  "description": "Caution! This update may crash rooted devices.<br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br> \nUpdate Version:CF7-H399BCDEFH-O-200427V240<br> \n\nChanged Functions: <br>      \n1.Updated Google Security Patch to May 5, 2020. <br> \n\nReminding:<br>     \n1.Optimized system stability and performance while fixing other issues.<br> \n2.Visit the TECNO spot forum (http://bbs.tecno-mobile.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 452984832,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7156,
+  "archiveUrls": []
+}

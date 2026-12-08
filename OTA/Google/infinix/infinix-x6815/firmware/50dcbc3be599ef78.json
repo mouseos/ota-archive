@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6815-GL/Infinix-X6815:12/SP1A.210812.016/221218V347:user/release-keys",
+  "postBuild": "Infinix/X6815-GL/Infinix-X6815:12/SP1A.210812.016/230907V519:user/release-keys",
+  "postTimestamp": 1694033186,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/dfb392e7588bb2a5c074dce4b7af6e7225b20386.zip",
+  "sizeBytes": 940569024,
+  "securityPatch": "2023-09-05",
+  "sdk": "31",
+  "device": "Infinix-X6815",
+  "checkinDevice": "Infinix-X6815",
+  "title": "X6815-H771A-S-GL-221218V347-230907V519_20230907052140",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X6815-H771A-S-GL-230907V519<br>    \n\nOptimized issues:  <br>    \n1.Updated Google Security Patch to September 5, 2023. <br>                              \n2.For a better user experience, we may remove some pre-installed apps (HiTranslate, Palmpay, Xshare mini, Freefire) that are less used in your region. If you really need to use them, please download the latest versions in Google Play.<br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7230,
+  "archiveUrls": []
+}

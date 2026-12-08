@@ -1,0 +1,22 @@
+{
+  "preBuild": "OnePlus/OPD2403/OP5DAAL1:14/UKQ1.231108.001/U.R4T3.190b53a_1884f-137ad:user/release-keys",
+  "postBuild": "OnePlus/OPD2403/OP5DAAL1:14/UKQ1.231108.001/U.R4T3.1aa66d7_1-491:user/release-keys",
+  "postTimestamp": 1729688577,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/410fc672eb18ce5e036f93d95a356a1d44aa9f3c.zip",
+  "sizeBytes": 1004567688,
+  "securityPatch": "2024-10-05",
+  "sdk": "34",
+  "device": "OP5DAAL1",
+  "checkinDevice": "OP5DAAL1",
+  "title": "OPD2403_14.1.0.602(EX01) is available",
+  "description": "New version: OPD2403_14.1.0.602(EX01)<p>The latest system version was detected. This time, the system stability and security are optimized. It is recommended to update and use it..</p>System<p>• Reduces the power consumption of music Live Alerts.</p><p>• Fixes a performance issue that may occur when pulling down the notification drawer</p>• Fixes an issue that may cause your internet connection to be frequently disconnected for Hearthstone.</p><p>• Improves gaming experience.</p><p>• Fixes a display issue with the task bar that may occur when you go from an app to the Home screen.</p>Apps<p> • Fixes an issue that might cause some apps to crash.</p>Accessories<p> • Fixes an occasional connection issue when the stylus is first attached to the tablet.</p>Please do not turn off your device while the update is installing. During Installation you cannot use your device at all.",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7092,
+  "archiveUrls": []
+}

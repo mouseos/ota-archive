@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/F6318/Infinix-X6511B:11/RP1A.201005.001/OP-V61-20220812:user/release-keys",
+  "postBuild": "Infinix/F6318/Infinix-X6511B:11/RP1A.201005.001/OP-V63-20220829:user/release-keys",
+  "postTimestamp": 1661766453,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/dc65a37dfba3629e58ec9395a24899669a6f7bf8.zip",
+  "sizeBytes": 18214346,
+  "securityPatch": "2022-08-05",
+  "sdk": "30",
+  "device": "Infinix-X6511B",
+  "checkinDevice": "Infinix-X6511B",
+  "title": "X6511B-F6318-11.0-OP-OTA-V61-V63-20220829_205645",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X6511B-F6318-11.0-OP-V63-20220829<br>\n\nFixed Issues:<br>\n1.Updated Google Security Patch to August.<br>\n2.Fixed known issues.<br>\n\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XCLUB (Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7194,
+  "archiveUrls": []
+}

@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X672-RU/Infinix-X672:12/SP1A.210812.016/230706V2102:user/release-keys",
+  "postBuild": "Infinix/X672-RU/Infinix-X672:12/SP1A.210812.016/230809V2312:user/release-keys",
+  "postTimestamp": 1691581241,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/3623ca3121ff244586db2236f21b3a4fad7c2269.zip",
+  "sizeBytes": 58775783,
+  "securityPatch": "2023-08-05",
+  "sdk": "31",
+  "device": "Infinix-X672",
+  "checkinDevice": "Infinix-X672",
+  "title": "X672-H815A-S-RU-230706V2102-230809V2312_20230809201226",
+  "description": "Внимание! Рутованное устройство после этого обновления может перестать работать.<br>\nЕсли заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\nВерсия обновления: X672-H815A-S-RU-230809V2312<br>\nИзменён функционал:<br>\n1. Обновлен патч безопасности Google от 5 августа 2023 года.<br>\nИсправлены проблемы:<br> \n1. Устранена проблема, связанная с нестабильной работой (по отзывам пользователей).<br>\nЗаключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (Geekbar).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7225,
+  "archiveUrls": []
+}

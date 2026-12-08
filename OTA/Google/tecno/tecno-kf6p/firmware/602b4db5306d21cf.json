@@ -1,0 +1,27 @@
+{
+  "preBuild": "TECNO/KF6p-GL/TECNO-KF6p:11/RP1A.200720.011/230210V509:user/release-keys",
+  "postBuild": "TECNO/KF6p-GL/TECNO-KF6p:11/RP1A.200720.011/230323V512:user/release-keys",
+  "postTimestamp": 1679523303,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/b8a8d7c70c4a350b5b621158a0d344420b421a33.zip",
+  "sizeBytes": 46887534,
+  "securityPatch": "2023-03-05",
+  "sdk": "30",
+  "device": "TECNO-KF6p",
+  "checkinDevice": "TECNO-KF6p",
+  "title": "KF6p-H6218HLQ-R-GL-230210V509-230323V512_20230323122405",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:KF6p-H6218HLQ-R-GL-230323V512<br>\n\nOptimized issues:<br>\n1.Update Google Security Patch to Mar 5,2023.<br>\n2.Improved user experience.<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the TECNO SPOT forum (TECNO SPOT) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7210,
+  "archiveUrls": []
+}

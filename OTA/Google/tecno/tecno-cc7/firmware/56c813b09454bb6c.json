@@ -1,0 +1,25 @@
+{
+  "preBuild": "TECNO/H626/TECNO-CC7:9/PPR1.180610.011/ABC-210527V423:user/release-keys",
+  "postBuild": "TECNO/H626/TECNO-CC7:9/PPR1.180610.011/ABC-210719V427:user/release-keys",
+  "postTimestamp": 1626699403,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/5b6ae0228f853264c974a33eb63847482fd357d6.zip",
+  "sizeBytes": 406622788,
+  "securityPatch": "2021-08-05",
+  "sdk": "28",
+  "device": "TECNO-CC7",
+  "checkinDevice": "TECNO-CC7",
+  "title": "CC7-H626ABC-P-210527V423-210719V427_20210727113239",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:CC7-H626ABC-P-210719V427<br>\n\n\nChanged Functions:<br>\n1.Updated Google Security Patch to Aug. 5, 2021<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the TECNO spot forum (http://bbs.tecno-mobile.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7062,
+  "archiveUrls": []
+}

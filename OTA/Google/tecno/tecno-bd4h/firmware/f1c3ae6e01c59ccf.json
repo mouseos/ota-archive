@@ -1,0 +1,27 @@
+{
+  "preBuild": "TECNO/BD4h-OP/TECNO-BD4h:11/RP1A.200720.011/230914V317:user/release-keys",
+  "postBuild": "TECNO/BD4h-OP/TECNO-BD4h:11/RP1A.200720.011/231110V320:user/release-keys",
+  "postTimestamp": 1699612615,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/9a840eee2167c277cac0ba576efc7b6e97b6a992.zip",
+  "sizeBytes": 38972856,
+  "securityPatch": "2023-11-05",
+  "sdk": "30",
+  "device": "TECNO-BD4h",
+  "checkinDevice": "TECNO-BD4h",
+  "title": "BD4h-XQ656SJ-RGo-OP-230914V317-TO-BD4h-XQ656SJ-RGo-OP-231110V320",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 40%.<br>\nUpdate Version:BD4h-XQ656SJ-RGo-OP-231110V320<br>\n\nChanged Functions:<br>\n1.Updated Google Security Patch to Nov. 5, 2023<br>\n2.Updated Google GMS Package to 11_202203.go.<br>\n\nOptimized issues: <br>\n1.Incorporate the latest google patch<br>\n\nFixed issues:<br>\n1.Update Optimize performance<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7104,
+  "archiveUrls": []
+}

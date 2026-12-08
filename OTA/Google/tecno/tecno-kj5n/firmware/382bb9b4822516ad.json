@@ -1,0 +1,22 @@
+{
+  "preBuild": "TECNO/KJ5n-RU/TECNO-KJ5n:13/TP1A.220624.014/240709V999:user/release-keys",
+  "postBuild": "TECNO/KJ5n-RU/TECNO-KJ5n:13/TP1A.220624.014/241115V1308:user/release-keys",
+  "postTimestamp": 1731612244,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/21ef7bfd85fd47b9a16a3180bebfda92e2157479.zip",
+  "sizeBytes": 1054158307,
+  "securityPatch": "2024-11-05",
+  "sdk": "33",
+  "device": "TECNO-KJ5n",
+  "checkinDevice": "TECNO-KJ5n",
+  "title": "KJ5n-H6931KL-T-RU-240709V999-241115V1308_20241128105836",
+  "description": "<br>Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br><br>Версия обновления:<br> KJ5n-H6931KL-T-RU-241115V1308<br><br>Версия обновления:<br>1. Обновлен патч безопасности Google от 5 ноября 2024 года.<br>2. Обновление системы «Google Play» (GPSU) до версии от 1 октября 2024.<br><br>Изменён функционал:<br>1. Исправлена проблема с периодической замедленной реакцией системы после включения «Переводчика Ella».<br><br>Заключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти на форуме TECNO SPOT (https://tspot.tecno.com).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7111,
+  "archiveUrls": []
+}
