@@ -26,5 +26,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 6863,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-google-eos/b7076b399da3d60d58384b3f1451e75431cdfc4c.zip"
+  ]
 }
