@@ -1,0 +1,26 @@
+{
+  "preBuild": "Infinix/X6835-GL/Infinix-X6835:13/TP1A.220624.014/241016V1886:user/release-keys",
+  "postBuild": "Infinix/X6835-GL/Infinix-X6835:13/TP1A.220624.014/241212V1896:user/release-keys",
+  "postTimestamp": 1733977444,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/51f56bcfbd2e5fbe00b3a9a01669809d452f0b14.zip",
+  "sizeBytes": 271404799,
+  "securityPatch": "2024-12-05",
+  "sdk": "33",
+  "device": "Infinix-X6835",
+  "checkinDevice": "Infinix-X6835",
+  "title": "X6835-H6514QRST-T-GL-241016V1886-241212V1896_20241212125619",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6835-H6514QRST-T-GL-241212V1896<br><br>Changed Functions:<br>1. Updated Google Security Patch to December 5, 2024.<br><br>Fixed Issues:<br>1. Fixed the issue where blocking Google Chrome in Parental Controls did not take effect.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7378,
+  "archiveUrls": []
+}

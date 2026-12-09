@@ -1,0 +1,24 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/DoctorStrange_00EEA/DRSA_sprout:12/SKQ1.220119.001/00WW_3_500:user/release-keys",
+  "postTimestamp": 1679144589,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/2f836ef044c0e10f90d6f93f5135bfb11bfe82a3.zip",
+  "sizeBytes": 1722728294,
+  "securityPatch": "2023-03-01",
+  "sdk": "31",
+  "device": "DRSA_sprout",
+  "checkinDevice": "DRSA_sprout",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Android 12 (V3.500)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2023-03<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "full",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "system"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7377,
+  "archiveUrls": []
+}

@@ -1,0 +1,26 @@
+{
+  "preBuild": "Infinix/X6835-GL/Infinix-X6835:13/TP1A.220624.014/241212V1896:user/release-keys",
+  "postBuild": "Infinix/X6835-GL/Infinix-X6835:13/TP1A.220624.014/250218V1900:user/release-keys",
+  "postTimestamp": 1739847487,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/88c758b89d8cb2f40f5dec8b37e6f09ada21ce15.zip",
+  "sizeBytes": 434383000,
+  "securityPatch": "2025-02-05",
+  "sdk": "33",
+  "device": "Infinix-X6835",
+  "checkinDevice": "Infinix-X6835",
+  "title": "X6835-H6514QRST-T-GL-241212V1896-250218V1900_20250218114240",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6835-H6514QRST-T-GL-250218V1900<br><br>Changed Functions:<br>1. Updated Google Security Patch to February 5, 2025.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7380,
+  "archiveUrls": []
+}

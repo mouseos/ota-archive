@@ -1,0 +1,22 @@
+{
+  "preBuild": "Infinix/X6836-OP/Infinix-X6836:13/TP1A.220624.014/250722V1996:user/release-keys",
+  "postBuild": "Infinix/X6836-OP/Infinix-X6836:13/TP1A.220624.014/250908V2010:user/release-keys",
+  "postTimestamp": 1757330703,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/70d136e62dc608ff0eb0fe01948853568bc34398.zip",
+  "sizeBytes": 109479179,
+  "securityPatch": "2025-10-01",
+  "sdk": "33",
+  "device": "Infinix-X6836",
+  "checkinDevice": "Infinix-X6836",
+  "title": "X6836-H6932DEFGHI-T-OP-250722V1996-250908V2010_20250909144858",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6836-H6932DEFGHI-T-OP-250908V2010<br><br>Changed Functions:<br>1. Updated Google Security Patch to October 1, 2025.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7459,
+  "archiveUrls": []
+}

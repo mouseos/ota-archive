@@ -1,0 +1,22 @@
+{
+  "preBuild": "Infinix/X6836-OP/Infinix-X6836:13/TP1A.220624.014/240509V1263:user/release-keys",
+  "postBuild": "Infinix/X6836-OP/Infinix-X6836:13/TP1A.220624.014/241115V1726:user/release-keys",
+  "postTimestamp": 1731647762,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/8ae275dde9e02bc6836e1d71f09260e830ecd061.zip",
+  "sizeBytes": 1984631039,
+  "securityPatch": "2024-11-05",
+  "sdk": "33",
+  "device": "Infinix-X6836",
+  "checkinDevice": "Infinix-X6836",
+  "title": "X6836-H6932DEFGHI-T-OP-240509V1263-241115V1726_20241204144935",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6836-H6932DEFGHI-T-OP-241115V1726<br><br>Changed Functions:<br>1. Updated Google Security Patch to November 5, 2024.<br><br>Fixed Issues:<br>1. Fixed the issue with volume adjustment when a Truecaller voice call was answered.<br>2. Fixed the issue of abnormal Bluetooth device sound during calls with dual instances of Viber open.<br>3. Fixed the issue that the clock icon in Work Profile was displayed abnormally.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7454,
+  "archiveUrls": []
+}

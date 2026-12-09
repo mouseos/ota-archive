@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H6110/Infinix-X650B:9/PPR1.180610.011/JKO-191127V303:user/release-keys",
+  "postBuild": "Infinix/H6110/Infinix-X650B:9/PPR1.180610.011/JKO-200306V322:user/release-keys",
+  "postTimestamp": 1583505837,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx650b_h6110/719a4ba0d7456ce1d9d44a2489ae7e837f267054.zip",
+  "sizeBytes": 658791795,
+  "securityPatch": "2020-03-05",
+  "sdk": "28",
+  "device": "Infinix-X650B",
+  "checkinDevice": "Infinix-X650B",
+  "title": "X650B-H6110JKO-P-191127V303-200306V322_20200309095956",
+  "description": "Caution! This update may crash rooted devices.   <br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.  <br>\nUpdate Version: X650B-H6110JKO-P-200306V322  <br>\nChanged Functions: <br>\n1.Updated to Google GMS package 202001<br>\n2.Updated to Google Security Patch 20200305<br>\n\nReminding:   <br>\n1.Optimized system stability and performance while fixing other issues.  <br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7414,
+  "archiveUrls": []
+}

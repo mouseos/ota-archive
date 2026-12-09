@@ -1,0 +1,26 @@
+{
+  "preBuild": "Infinix/X6835-GL/Infinix-X6835:13/TP1A.220624.014/240205V1578:user/release-keys",
+  "postBuild": "Infinix/X6835-GL/Infinix-X6835:13/TP1A.220624.014/240417V1732:user/release-keys",
+  "postTimestamp": 1713338695,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/1dea26b26344e4a6d78b6299af3d0adf0b5c6279.zip",
+  "sizeBytes": 374007171,
+  "securityPatch": "2024-04-05",
+  "sdk": "33",
+  "device": "Infinix-X6835",
+  "checkinDevice": "Infinix-X6835",
+  "title": "X6835-H6514QRST-T-GL-240205V1578-240417V1732_20240417174755",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X6835-H6514QRST-T-GL-240417V1732<br>    \n\nOptimized issues:  <br>    \n1.Updated Google Security Patch to April 5, 2024. <br>                              \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit the XClub forum (Geekbar) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7371,
+  "archiveUrls": []
+}

@@ -1,0 +1,28 @@
+{
+  "preBuild": "Nokia/DoctorDoom_00RU/DRD:11/RKQ1.210303.002/00WW_2_19D:user/release-keys",
+  "postBuild": "Nokia/DoctorDoom_00RU/DRD:11/RKQ1.210303.002/00WW_2_19E:user/release-keys",
+  "postTimestamp": 1652853522,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/31c46395f9c62471d8dd7ed03db272f552d0afb6.zip",
+  "sizeBytes": 29915013,
+  "securityPatch": "2022-05-01",
+  "sdk": "30",
+  "device": "DRD",
+  "checkinDevice": "DRD",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2022-05<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "custom",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7386,
+  "archiveUrls": []
+}

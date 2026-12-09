@@ -1,0 +1,26 @@
+{
+  "preBuild": "Infinix/X6835-GL/Infinix-X6835:13/TP1A.220624.014/240611V1849:user/release-keys",
+  "postBuild": "Infinix/X6835-GL/Infinix-X6835:13/TP1A.220624.014/240815V1873:user/release-keys",
+  "postTimestamp": 1723724293,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/643471535bfc9b497fee7bee82d4d8c58c9aadaf.zip",
+  "sizeBytes": 1214012631,
+  "securityPatch": "2024-08-05",
+  "sdk": "33",
+  "device": "Infinix-X6835",
+  "checkinDevice": "Infinix-X6835",
+  "title": "X6835-H6514QRST-T-GL-240611V1849-240815V1873_20240815205946",
+  "description": "Please plug in charger to OTA upgrade when power is lower than 50%.<br>\n<br>\nUpdate Version:<br>\nX6835-H6514QRST-T-GL-240815V1873<br>\n<br>\nChanged Functions:<br>\n1. Updated Google Security Patch to August 5, 2024.<br>\n2. Updated Google GMS Package to 13_202406.<br>\n<br>\nFixed Issues:<br>\n1. Optimized Magazine Lockscreen for a better experience of swiping left to unlock.<br>\n<br>\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7373,
+  "archiveUrls": []
+}

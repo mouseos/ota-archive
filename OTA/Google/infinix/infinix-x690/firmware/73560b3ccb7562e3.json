@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X690-GL/Infinix-X690:10/QP1A.190711.020/BCFG-GL-210329V350:user/release-keys",
+  "postBuild": "Infinix/X690-GL/Infinix-X690:10/QP1A.190711.020/BCFG-GL-210622V360:user/release-keys",
+  "postTimestamp": 1624340592,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/ed5f625e7046fd00ae832b1ac7cce1619aec1240.zip",
+  "sizeBytes": 115207945,
+  "securityPatch": "2021-06-05",
+  "sdk": "29",
+  "device": "Infinix-X690",
+  "checkinDevice": "Infinix-X690",
+  "title": "X690-H691BCFG-Q-GL-210329V350-210622V360_20210623151721",
+  "description": "Caution! This update may crash rooted devices.<br>     \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>     \nUpdate Version:X690-H691BCFG-Q-GL-210622V360<br>  \n\nOptimized issues:  <br>                      \n1.Updated Google Security Patch to Jun 5, 2021. <br>             \n2.Improved user experience. <br>           \n\nReminding:<br>     \n1.Optimized system stability and performance while fixing other issues.<br>      \n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "boot",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7481,
+  "archiveUrls": []
+}

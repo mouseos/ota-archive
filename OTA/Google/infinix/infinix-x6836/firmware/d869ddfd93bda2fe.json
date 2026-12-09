@@ -1,0 +1,22 @@
+{
+  "preBuild": "Infinix/X6836-OP/Infinix-X6836:13/TP1A.220624.014/241115V1726:user/release-keys",
+  "postBuild": "Infinix/X6836-OP/Infinix-X6836:13/TP1A.220624.014/250116V1950:user/release-keys",
+  "postTimestamp": 1737026226,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/fb1a69009fbb34bb0e21af655d48f563b9b7b621.zip",
+  "sizeBytes": 636334720,
+  "securityPatch": "2025-01-05",
+  "sdk": "33",
+  "device": "Infinix-X6836",
+  "checkinDevice": "Infinix-X6836",
+  "title": "X6836-H6932DEFGHI-T-OP-241115V1726-250116V1950_20250116205546",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6836-H6932DEFGHI-T-OP-250116V1950<br><br>Changed Functions:<br>1. Updated Google Security Patch to January 5, 2025.<br>2. Upgraded the kernel version from 4.19 to 5.10. Upon the first boot, a large amount of data will be loaded. Please be patient and wait a few minutes before using your phone.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7455,
+  "archiveUrls": []
+}

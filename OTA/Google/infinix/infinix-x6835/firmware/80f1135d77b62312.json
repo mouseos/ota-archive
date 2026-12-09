@@ -1,0 +1,26 @@
+{
+  "preBuild": "Infinix/X6835-GL/Infinix-X6835:13/TP1A.220624.014/230821V1158:user/release-keys",
+  "postBuild": "Infinix/X6835-GL/Infinix-X6835:13/TP1A.220624.014/230905V1208:user/release-keys",
+  "postTimestamp": 1693903488,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a23073a46ec4943289f08ae0d65498030a9a130b.zip",
+  "sizeBytes": 53253368,
+  "securityPatch": "2023-08-05",
+  "sdk": "33",
+  "device": "Infinix-X6835",
+  "checkinDevice": "Infinix-X6835",
+  "title": "X6835-H6514QRST-T-GL-230821V1158-230905V1208_20230906102759",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version: X6835-H6514QRST-T-GL-230905V1208<br>\n\nOptimized Issues:<br>\n1. Improved WhatsApp experience.<br>\n\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (Geekbar) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7367,
+  "archiveUrls": []
+}

@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6816C-GL/Infinix-X6816C:11/RP1A.201005.001/240109V20:user/release-keys",
+  "postBuild": "Infinix/X6816C-GL/Infinix-X6816C:11/RP1A.201005.001/240314V21:user/release-keys",
+  "postTimestamp": 1710423294,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/71eca65c2ffb2d7b52b4b799b03844fc3c68172a.zip",
+  "sizeBytes": 17098559,
+  "securityPatch": "2024-02-05",
+  "sdk": "30",
+  "device": "Infinix-X6816C",
+  "checkinDevice": "Infinix-X6816C",
+  "title": "X6816C-ST683SBCDS-R-GL-240109V20-to-X6816C-ST683SBCDS-R-GL-240314V21",
+  "description": "Caution! This update may crash rooted devices. <br> Please plug in charger to OTA upgrade when power is lower than 40%. <br> <b>Update Version: </b>X6816C-ST683SBCDS-R-GL-240314V21<br> <b>Changed Functions: </b><br> <li>1. Updated Google Security Patch to Feb. 5, 2024.</li> <li>2. Updated Google GMS Package to 11_202203</li> <b>Optimized issue: </b><br> <li>1. Incorporate the latest google patch </li> <b>Fixed issues:</b> <br> <li>1. Update Optimize performance </li>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7366,
+  "archiveUrls": []
+}

@@ -1,0 +1,22 @@
+{
+  "preBuild": "Infinix/X6836-OP/Infinix-X6836:13/TP1A.220624.014/250116V1950:user/release-keys",
+  "postBuild": "Infinix/X6836-OP/Infinix-X6836:13/TP1A.220624.014/250311V1958:user/release-keys",
+  "postTimestamp": 1741690550,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/cea1ba27f18ef412ac88d7153a5db045033072f1.zip",
+  "sizeBytes": 103591406,
+  "securityPatch": "2025-03-05",
+  "sdk": "33",
+  "device": "Infinix-X6836",
+  "checkinDevice": "Infinix-X6836",
+  "title": "X6836-H6932DEFGHI-T-OP-250116V1950-250311V1958_20250314163422",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6836-H6932DEFGHI-T-OP-250311V1958<br><br>Changed Functions:<br>1. Updated Google Security Patch to March 5, 2025.<br><br>Fixed Issues:<br>1. Fixed the occasional issue where the flashlight failed to blink when used by the Shopee app.<br>2. Fixed the issue where the ExoPlayer app could not play encrypted videos.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7456,
+  "archiveUrls": []
+}
