@@ -25,5 +25,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "checkin",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-nothing-a024/bc92883b07ed28f548cf3f65300ff0bdb98c316a.zip"
+  ]
 }
