@@ -1,0 +1,29 @@
+{
+  "preBuild": "Nothing/Metroid/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2609242115:user/release-keys|Nothing/MetroidEEA/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2609242115:user/release-keys|Nothing/MetroidIND/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2609242115:user/release-keys|Nothing/MetroidJPN/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2609242115:user/release-keys|Nothing/MetroidTUR/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2609242115:user/release-keys",
+  "postBuild": "Nothing/Metroid/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2611271550:user/release-keys|Nothing/MetroidEEA/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2611271550:user/release-keys|Nothing/MetroidIND/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2611271550:user/release-keys|Nothing/MetroidJPN/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2611271550:user/release-keys|Nothing/MetroidTUR/Metroid:17/CQ2A.260522.002-CP2A.260605.016/2611271550:user/release-keys",
+  "postTimestamp": 1795765814,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/bc92883b07ed28f548cf3f65300ff0bdb98c316a.zip",
+  "sizeBytes": 598692446,
+  "securityPatch": "2026-12-01",
+  "sdk": "37",
+  "device": "Metroid",
+  "checkinDevice": "Metroid",
+  "title": "Nothing OS 5.0 (Metroid-C5.0-20261127-1550)",
+  "description": "What's New in This Update\n<b>Visual Refinements</b><br>\n<br>\n👆 Optimised the Quick Settings tile interaction with subtle animations for a smoother visual feel.<br>\n↔️ Refined the remove and resize icon visual display in Quick Settings edit mode.<br>\n🍃 Optimised the widget transition animation smoothness under the Translucent theme.<br>\n<br>\n<b>General Improvements and Bug Fixes</b><br>\n<br>\n🤳 Added support for multiple cameras in third-party camera apps.<br>\n🗄️ The separate notification panel and Quick Settings can now collapse quickly by tapping the empty area at the bottom.<br>\n🌑 Improved display refresh rate stability during video playback in dark environments.<br>\n⌛ Fixed an occasional issue where closing the Glyph Timer while watching videos could stop playback.<br>\n📲 Fixed an issue where devices couldn't find each other via Quick Share in certain cases.<br>\n🛜 Fixed an occasional issue where the Wi-Fi tile in Quick Settings failed to indicate when a connected network had no internet access.<br>\n🔆 Fixed occasional black screens in the camera and screen flickers in certain situations.<br>\n😎 Fixed an issue where calls couldn't be answered via connected smart glasses.<br>\n🔗 Enhanced Bluetooth connection stability.<br>\n📷 Enhanced overall camera stability.<br>\n⚙️ Enhanced overall system stability.<br>\n🛡️ Updated to December 2026 security patch.<br>\n<br>\n<b>Notes:</b><br>\nThe device may temporarily heat up and increase power consumption during the update and will quickly return to normal after the process is complete.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "checkin",
+  "archiveUrls": []
+}
