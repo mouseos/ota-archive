@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8023C/Infinix-X606C:8.1.0/O11019/CE-O-190123V41:user/release-keys",
+  "postBuild": "Infinix/H8023C/Infinix-X606C:8.1.0/O11019/CE-O-190403V47:user/release-keys",
+  "postTimestamp": 1554287044,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx606c_h8023c/7763033565239ff3e48d8b0a5fc4d84baf888b4d.zip",
+  "sizeBytes": 40390341,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X606C",
+  "checkinDevice": "Infinix-X606C",
+  "title": "X606C-H8023CE-O-190123V41-190403V47_20190408171531",
+  "description": "Caution! This update may crash rooted devices.   <br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.  <br> \nUpdate Version: X606C-H8023CE-O-190403V47  <br> \nChanged Functions: <br> \n1. Updated to Google Security Patch 201904<br> \n2. Updated the emergency service call numbers list<br> \n\nFixed issues:  <br> \n1. Fixed issue that when input method settings only with Google Voice, unlock not works on the lock screen interface<br> \n2. Fixed Kenya Safaricom operator name display problem during the call<br> \n\nReminding:   <br> \n1 . Optimized system stability and performance while fixing other issues.  <br> \n2. Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information. <br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 37416960,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8252,
+  "archiveUrls": []
+}

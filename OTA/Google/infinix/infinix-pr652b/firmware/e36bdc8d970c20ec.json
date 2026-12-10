@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/F6317/Infinix-PR652B:11/RP1A.201005.001/OP-V046-20210830:user/release-keys",
+  "postBuild": "Infinix/F6317/Infinix-PR652B:11/RP1A.201005.001/OP-V048-20211025:user/release-keys",
+  "postTimestamp": 1635155223,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/61c305a06e18d5bc3479f1701ad858c4e3849763.zip",
+  "sizeBytes": 417918209,
+  "securityPatch": "2021-10-05",
+  "sdk": "30",
+  "device": "Infinix-PR652B",
+  "checkinDevice": "Infinix-PR652B",
+  "title": "PR652B-F6317-11.0-OP-OTA-V046-V048-20211026_091545",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version: PR652B-F6317-11.0-OP-V048-20211025<br>\n\nOptimized issues: <br>\n1. Updated Google Security Patch to October.<br>\n\nFixed issues:<br>\n1. Fixed low activation rate based on sales statistics.<br>\n2. Fixed known issues.<br>\n\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8236,
+  "archiveUrls": []
+}

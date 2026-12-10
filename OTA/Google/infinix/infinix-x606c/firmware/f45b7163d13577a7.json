@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8023C/Infinix-X606C:8.1.0/O11019/CE-O-181121V101:user/release-keys",
+  "postBuild": "Infinix/H8023C/Infinix-X606C:8.1.0/O11019/CE-O-190123V41:user/release-keys",
+  "postTimestamp": 1548232476,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx606c_h8023c/44d9ee2ea2b196298bb8b8f6797461cad56f3b10.zip",
+  "sizeBytes": 509334015,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X606C",
+  "checkinDevice": "Infinix-X606C",
+  "title": "X606C-H8023CE-O-181121V101-190123V41_20190129140217",
+  "description": "Caution! This update may crash rooted devices.   <br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.  <br>\nUpdate Version:  X606C-H8023CE-O-190123V41 <br>\nChanged Functions: <br>\n1. Updated to latest Google Security Patch 201902 <br>\n2. Updated GPRS globalization parameters <br>\n3. Removed SportBet app <br>\n\nReminding:   <br>\n1 . Optimized system stability and performance while fixing other issues.  <br>\n2. Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 42270720,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8251,
+  "archiveUrls": []
+}

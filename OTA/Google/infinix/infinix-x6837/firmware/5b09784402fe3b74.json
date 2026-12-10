@@ -1,0 +1,22 @@
+{
+  "preBuild": "Infinix/X6837-RU/Infinix-X6837:13/TP1A.220624.014/241115V1474:user/release-keys",
+  "postBuild": "Infinix/X6837-RU/Infinix-X6837:13/TP1A.220624.014/250108V1507:user/release-keys",
+  "postTimestamp": 1736335658,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/60ddf59d01a83304d051f83226a5866cf912d4e9.zip",
+  "sizeBytes": 137973260,
+  "securityPatch": "2025-01-05",
+  "sdk": "33",
+  "device": "Infinix-X6837",
+  "checkinDevice": "Infinix-X6837",
+  "title": "X6837-H897CFAb-T-RU-241115V1474-250108V1507_20250109154752",
+  "description": "<br>Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br><br>Версия обновления:<br>X6837-H897CFAb-T-RU-250108V1507<br><br>Изменён функционал:<br> 1. Обновлен патч безопасности Google от 5 января 2025 года.<br><br>Заключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 8398,
+  "archiveUrls": []
+}

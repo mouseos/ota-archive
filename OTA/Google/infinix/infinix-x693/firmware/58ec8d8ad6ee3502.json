@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X693-GL/Infinix-X693:11/RP1A.200720.011/211102V736:user/release-keys",
+  "postBuild": "Infinix/X693-GL/Infinix-X693:11/RP1A.200720.011/220214V756:user/release-keys",
+  "postTimestamp": 1644830886,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/f2e601e7932899afd1d86ebf9fa185a4a5628dcb.zip",
+  "sizeBytes": 203171248,
+  "securityPatch": "2022-02-05",
+  "sdk": "30",
+  "device": "Infinix-X693",
+  "checkinDevice": "Infinix-X693",
+  "title": "X693-H697BCDEFTU-R-GL-211102V736-220214V756_20220215094424",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X693-H697BCDEFTU-R-GL-220214V756<br>\nChanged Functions: <br>\n1. Updated Google Security Patch to February 5, 2022. <br>\nFixed issues:<br>\n1. Optimized the stability issue from user feedback.<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8310,
+  "archiveUrls": []
+}

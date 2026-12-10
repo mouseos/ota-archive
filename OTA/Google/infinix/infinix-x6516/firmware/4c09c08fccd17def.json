@@ -1,0 +1,28 @@
+{
+  "preBuild": "Infinix/X6516-GL/Infinix-X6516:12/SP1A.210812.001/240909V765:user/release-keys",
+  "postBuild": "Infinix/X6516-GL/Infinix-X6516:12/SP1A.210812.001/241114V780:user/release-keys",
+  "postTimestamp": 1731556076,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/c20e36eaede21b2424430130130eee00330e2189.zip",
+  "sizeBytes": 84300900,
+  "securityPatch": "2024-11-05",
+  "sdk": "31",
+  "device": "Infinix-X6516",
+  "checkinDevice": "Infinix-X6516",
+  "title": "X6516-SE668SABCD-SGo-GL-240909V765-to-X6516-SE668SABCD-SGo-GL-241114V780",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6516-SE668SABCD-SGo-GL-241114V780<br><br>Changed Functions:<br>1. Updated Google Security Patch to November 5, 2024.<br>\n2. Updated Google GMS Package to 12_202212.go.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 8264,
+  "archiveUrls": []
+}

@@ -1,5 +1,5 @@
 {
-  "preBuild": "",
+  "preBuild": "google/tegu_beta/tegu:CinnamonBun/CP41.260701.005/15834971:user/release-keys",
   "postBuild": "google/tegu/tegu:17/CP2A.260605.012/15430684:user/release-keys",
   "postTimestamp": 1778884776,
   "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/fce42c297f12d490c4a2cf23dcd695d80aa8497d.zip",
@@ -23,8 +23,7 @@
   ],
   "hasFirmware": false,
   "hasApex": true,
-  "source": "otachecker",
-  "sourceId": 6887,
+  "source": "checkin",
   "archiveUrls": [
     "https://archive.org/download/ota-google-google-tegu/24c6fe0c3f8e380d6f0e2e8d5ef85ad1c4d71047.zip"
   ]

@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X657C-GL/Infinix-X657C:10/QP1A.190711.020/GH-GL-220426V311:user/release-keys",
+  "postBuild": "Infinix/X657C-GL/Infinix-X657C:10/QP1A.190711.020/GH-GL-220610V322:user/release-keys",
+  "postTimestamp": 1654861038,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/faab682e4c0a2063a0da94e330b88ba2169f8704.zip",
+  "sizeBytes": 84141272,
+  "securityPatch": "2022-06-05",
+  "sdk": "29",
+  "device": "Infinix-X657C",
+  "checkinDevice": "Infinix-X657C",
+  "title": "X657C-H6117GH-QGo-GL-220426V311-220610V322_20220612135935",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X657C-H6117GH-QGo-GL-220610V322<br>    \n\nOptimized issues:  <br>                     \n1.Updated Google Security Patch to June 5, 2022. <br>            \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "boot",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8280,
+  "archiveUrls": []
+}

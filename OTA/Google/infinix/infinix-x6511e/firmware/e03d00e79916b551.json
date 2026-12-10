@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6511E-GL/Infinix-X6511E:11/RP1A.200720.011/220926V805:user/release-keys",
+  "postBuild": "Infinix/X6511E-GL/Infinix-X6511E:11/RP1A.200720.011/221101V810:user/release-keys",
+  "postTimestamp": 1667287844,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/186dcac3f1b4c6af857299de50f63d7820ce3e8f.zip",
+  "sizeBytes": 79534607,
+  "securityPatch": "2022-11-05",
+  "sdk": "30",
+  "device": "Infinix-X6511E",
+  "checkinDevice": "Infinix-X6511E",
+  "title": "X6511E-H6126EFGMV-RGo-GL-220926V805-221101V810_20221107180542",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X6511E-H6126EFGMV-RGo-GL-221101V810<br>    \n\nOptimized issues:  <br>                     \n1.Updated Google Security Patch to November 5, 2022. <br>            \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8352,
+  "archiveUrls": []
+}

@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X6882-RU/Infinix-X6882:14/UP1A.231005.007/260411V1590:user/release-keys",
+  "postBuild": "Infinix/X6882-RU/Infinix-X6882:14/UP1A.231005.007/260710V1603:user/release-keys",
+  "postTimestamp": 1783678464,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/b552635c57f29f33fa610c91debef56f9e477d0d.zip",
+  "sizeBytes": 144634438,
+  "securityPatch": "2026-08-01",
+  "sdk": "34",
+  "device": "Infinix-X6882",
+  "checkinDevice": "Infinix-X6882",
+  "title": "X6882-H8915DJPAGM-U-RU-260411V1590-260710V1603_20260721143857",
+  "description": "<br>Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br><br>Версия обновления:<br>X6882-H8915DJPAGM-U-RU-260710V1603<br><br>Изменён функционал:<br> 1. Обновлен патч безопасности Google от 1 августа 2026 года.<br><br>Заключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm_dlkm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 8222,
+  "archiveUrls": []
+}

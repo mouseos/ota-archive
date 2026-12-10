@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8023C/Infinix-X606C:8.1.0/O11019/CE-O-200303V71:user/release-keys",
+  "postBuild": "Infinix/H8023C/Infinix-X606C:8.1.0/O11019/CE-O-200506V75:user/release-keys",
+  "postTimestamp": 1588739212,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx606c_h8023c/c1f80323ab2a8240f5c7f30457a9ed6eb72fcc39.zip",
+  "sizeBytes": 30133068,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X606C",
+  "checkinDevice": "Infinix-X606C",
+  "title": "X606C-H8023CE-O-200303V71-200506V75_20200508091049",
+  "description": "Caution! This update may crash rooted devices.<br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br> \nUpdate Version:X606C-H8023CE-O-200506V75 <br>  \nChanged Functions: <br>  \n1.Updated Google Security Patch to May 5, 2020. <br> \n\nReminding:<br> \n1.Optimized system stability and performance while fixing other issues.<br> \n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 268435456,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8258,
+  "archiveUrls": []
+}

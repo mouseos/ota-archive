@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X693-GL/Infinix-X693:11/RP1A.200720.011/220214V756:user/release-keys",
+  "postBuild": "Infinix/X693-GL/Infinix-X693:11/RP1A.200720.011/220318V761:user/release-keys",
+  "postTimestamp": 1647608560,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/5e73a68bc4c3262f81f3a1b1c4adbbe2acda1078.zip",
+  "sizeBytes": 85429055,
+  "securityPatch": "2022-02-05",
+  "sdk": "30",
+  "device": "Infinix-X693",
+  "checkinDevice": "Infinix-X693",
+  "title": "X693-H697BCDEFTU-R-GL-220214V756-220318V761_20220318224005",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X693-H697BCDEFTU-R-GL-220318V761<br> \n\nChanged Functions: <br>\n1.Infinix Wallet:\nInfinix Wallet, a system-integrated, brand-exclusive, and multi-dimensional fintech service platform which covers financial services, bill payment and local life. Moreover, you can get instant credit in this app and enjoy now and pay later. With it, you can enjoy a smarter, safer, and more convenient digital life.<br>\n\nOptimized issues:  <br>                     \n1.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8312,
+  "archiveUrls": []
+}

@@ -1,0 +1,22 @@
+{
+  "preBuild": "Infinix/X6837-RU/Infinix-X6837:13/TP1A.220624.014/240929V1433:user/release-keys",
+  "postBuild": "Infinix/X6837-RU/Infinix-X6837:13/TP1A.220624.014/241115V1474:user/release-keys",
+  "postTimestamp": 1731652076,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/d42618966aab45d1210cb4a039db8a17ddafa687.zip",
+  "sizeBytes": 343941612,
+  "securityPatch": "2024-11-05",
+  "sdk": "33",
+  "device": "Infinix-X6837",
+  "checkinDevice": "Infinix-X6837",
+  "title": "X6837-H897CFAb-T-RU-240929V1433-241115V1474_20241118162648",
+  "description": "<br>Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br><br>Версия обновления:<br>X6837-H897CFAb-T-RU-241115V1474<br><br>Изменён функционал:<br> 1. Обновлен патч безопасности Google от 5 ноября 2024 года.<br><br>Устраненная проблема:<br>1. Устранена проблема с неправильным отображением значка «Часов» в рабочем профиле.<br><br>Заключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 8397,
+  "archiveUrls": []
+}

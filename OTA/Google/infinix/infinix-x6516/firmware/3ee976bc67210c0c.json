@@ -1,0 +1,28 @@
+{
+  "preBuild": "Infinix/X6516-GL/Infinix-X6516:12/SP1A.210812.001/230919V677:user/release-keys",
+  "postBuild": "Infinix/X6516-GL/Infinix-X6516:12/SP1A.210812.001/240124V720:user/release-keys",
+  "postTimestamp": 1706095368,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/7ff7ee0b4fd7d85112ba4202629405f967d88bfa.zip",
+  "sizeBytes": 417571989,
+  "securityPatch": "2024-01-05",
+  "sdk": "31",
+  "device": "Infinix-X6516",
+  "checkinDevice": "Infinix-X6516",
+  "title": "X6516-SE668SABCD-SGo-GL-230919V677-to-X6516-SE668SABCD-SGo-GL-240124V720",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 40%.<br>\nUpdate Version:X6516-SE668SABCD-SGo-GL-240124V720<br>\n\nChanged Functions:<br>\n1.Updated Google Security Patch to Jan. 5, 2024<br>\n2.Updated Google GMS Package to 12_202212.go.<br>\n\nOptimized issues: <br>\n1.Incorporate the latest google patch<br>\n\nFixed issues:<br>\n1.Update Optimize performance<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 8176,
+  "archiveUrls": []
+}

@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X665E-GL/Infinix-X665E:12/SP1A.210812.016/240313V1711:user/release-keys",
+  "postBuild": "Infinix/X665E-GL/Infinix-X665E:12/SP1A.210812.016/240526V1716:user/release-keys",
+  "postTimestamp": 1716723831,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/085b121fbca1a68ea84ec73baadef57e04006ffc.zip",
+  "sizeBytes": 58570841,
+  "securityPatch": "2024-05-05",
+  "sdk": "31",
+  "device": "Infinix-X665E",
+  "checkinDevice": "Infinix-X665E",
+  "title": "X665E-H6126YZAaAbAcAdAeAfAg-S-GL-240313V1711-240526V1716_20240526201459",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X665E-H6126YZAaAbAcAdAeAfAg-S-GL-240526V1716<br>    \n\nOptimized issues:  <br>                     \n1.Updated Google Security Patch to May 5, 2024. <br>            \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 8385,
+  "archiveUrls": []
+}

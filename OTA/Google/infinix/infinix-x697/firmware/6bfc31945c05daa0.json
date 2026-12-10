@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X697-OP/Infinix-X697:11/RP1A.200720.011/230713V1704:user/release-keys",
+  "postBuild": "Infinix/X697-OP/Infinix-X697:11/RP1A.200720.011/231023V1728:user/release-keys",
+  "postTimestamp": 1698072946,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/151da9827631027e4001df766565bb78e1f5eafb.zip",
+  "sizeBytes": 49899577,
+  "securityPatch": "2023-09-05",
+  "sdk": "30",
+  "device": "Infinix-X697",
+  "checkinDevice": "Infinix-X697",
+  "title": "X697-H812ABC-R-OP-230713V1704-231023V1728_20231024110924",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X697-H812ABC-R-OP-231023V1728<br>    \n\nOptimized issues:  <br>                                 \n1.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8149,
+  "archiveUrls": []
+}
