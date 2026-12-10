@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X675-GL/Infinix-X675:11/RP1A.201005.001/220719V16:user/release-keys",
+  "postBuild": "Infinix/X675-GL/Infinix-X675:11/RP1A.201005.001/220824V18:user/release-keys",
+  "postTimestamp": 1661354232,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/2b0b0d08d2472f28e221e325a7fe98dccbb721f6.zip",
+  "sizeBytes": 29315979,
+  "securityPatch": "2022-08-05",
+  "sdk": "30",
+  "device": "Infinix-X675",
+  "checkinDevice": "Infinix-X675",
+  "title": "X675-V880BNAB-R-GL-220719V16_to_X675-V880BNAB-R-GL-220824V18",
+  "description": "Caution! This update may crash rooted devices. <br> Please plug in charger to OTA upgrade when power is lower than 50%. <br> <b>Update Version: </b>X675-V880BNAB-R-GL-220824V18<br> <b>Changed Functions: </b><br> <li>1. Updated Google Security Patch to Aug 5, 2022.</li> <b>Optimized issue: </b><br> <li>1. Incorporate the latest google patch </li> <b>Fixed issues:</b> <br> <li>1. Update Optimize performance </li>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7581,
+  "archiveUrls": []
+}

@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6532C-OP/Infinix-X6532C:14/UP1A.231005.007/261021V1757:user/release-keys",
+  "postBuild": "Infinix/X6532C-OP/Infinix-X6532C:14/UP1A.231005.007/261117V1762:user/release-keys",
+  "postTimestamp": 1794886568,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/0c89c6d09c65aec5547f8a979a95822971671bec.zip",
+  "sizeBytes": 57390766,
+  "securityPatch": "2026-10-05",
+  "sdk": "34",
+  "device": "Infinix-X6532C",
+  "checkinDevice": "Infinix-X6532C",
+  "title": "X6532C-MF380ABCDEFGH-UGo-OP-261021V1757-to-X6532C-MF380ABCDEFGH-UGo-OP-261117V1762",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6532C-MF380ABCDEFGH-UGo-OP-261117V1762<br><br>Changed Functions:<br>1. Updated Google Security Patch to October 5, 2026.<br><br>Fixed Issues:<br>1. Updated some pre-installed apps.<br>2. Fixed some known issues to improve the user experience.<br><br>Reminding:<br> 1. Optimized system stability and performance while fixing other issues.<br> 2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7347,
+  "archiveUrls": []
+}

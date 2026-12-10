@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X675-GL/Infinix-X675:11/RP1A.201005.001/230809V24:user/release-keys",
+  "postBuild": "Infinix/X675-GL/Infinix-X675:11/RP1A.201005.001/231013V25:user/release-keys",
+  "postTimestamp": 1697209137,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/f0b2945517a274eec8c563871e04133dc45fcae2.zip",
+  "sizeBytes": 18436549,
+  "securityPatch": "2023-10-05",
+  "sdk": "30",
+  "device": "Infinix-X675",
+  "checkinDevice": "Infinix-X675",
+  "title": "X675-V880BNAB-R-GL-230809V24-to-X675-V880BNAB-R-GL-231013V25",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X675-V880BNAB-R-GL-231013V25<br>\nOptimized issues:<br>\n1.Updated Google Security Patch to Oct 5, 2023.<br>\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7588,
+  "archiveUrls": []
+}

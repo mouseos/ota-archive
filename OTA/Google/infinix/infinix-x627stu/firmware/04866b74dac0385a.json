@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H624/Infinix-X627STU:9/PPR1.180610.011/STXYZAa-190725V253:user/release-keys",
+  "postBuild": "Infinix/H624/Infinix-X627STU:9/PPR1.180610.011/STXYZAa-190805V261:user/release-keys",
+  "postTimestamp": 1565007551,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx627stu_h624/4c9cf84b4220ea562f093fc7fe4335b3c547818b.zip",
+  "sizeBytes": 257146924,
+  "securityPatch": "2019-08-05",
+  "sdk": "28",
+  "device": "Infinix-X627STU",
+  "checkinDevice": "Infinix-X627STU",
+  "title": "X627-H624STXYZAa-P-190725V253-190805V261_20190806201857",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X627-H624STXYZAa-P-190805V261<br>\n\nChanged Functions:<br>\n1.Updated to the latest Google Security Patch 20190805<br>\n\nOptimized issues: <br>\n1.Integrated the latest security Google security patch to enhance the security and stability of your system<br>\n2.Updated the third-party application to give you ultimate user experience<br>\n3.Improved the system speed to give you better fluency experienc<br>\n\nFixed issues:<br>\n1.Fixed the issue of translation display<br>\n2.Fixed the issue of application error reporting<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7651,
+  "archiveUrls": []
+}

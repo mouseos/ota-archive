@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X689F-OP/Infinix-X689F:11/RP1A.200720.011/221030V1242:user/release-keys",
+  "postBuild": "Infinix/X689F-OP/Infinix-X689F:11/RP1A.200720.011/221212V1252:user/release-keys",
+  "postTimestamp": 1670848588,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a147fbe680ccabcaeeb90035f2744119f75cb8e8.zip",
+  "sizeBytes": 89999372,
+  "securityPatch": "2022-12-05",
+  "sdk": "30",
+  "device": "Infinix-X689F",
+  "checkinDevice": "Infinix-X689F",
+  "title": "X689F-H6510ABCDEF-R-GL-221030V1242-221212V1252_20221212212954",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version: X689F-H6510ABCDEF-R-GL-221212V1252<br>    \n\nOptimized issues:  <br>    \n1.Updated Google Security Patch to Dec. 5, 2022. <br>                              \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7764,
+  "archiveUrls": []
+}

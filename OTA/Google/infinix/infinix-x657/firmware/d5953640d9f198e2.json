@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X657-OP/Infinix-X657:10/QP1A.190711.020/A-OP-210406V464:user/release-keys",
+  "postBuild": "Infinix/X657-OP/Infinix-X657:10/QP1A.190711.020/A-OP-210621V517:user/release-keys",
+  "postTimestamp": 1624266301,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/c633ed11e3efc78015170ef8185150bbf92d6fe8.zip",
+  "sizeBytes": 155600092,
+  "securityPatch": "2021-06-05",
+  "sdk": "29",
+  "device": "Infinix-X657",
+  "checkinDevice": "Infinix-X657",
+  "title": "X657-H8030A-QGo-OP-210406V464-210621V517_20210622132832",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X657-H8030A-QGo-OP-210621V517<br> \n\nOptimized issues:  <br>                     \n1.Updated Google Security Patch to Jun 5, 2021. <br>            \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 310378496,
+  "partitions": [
+    "boot",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7684,
+  "archiveUrls": []
+}

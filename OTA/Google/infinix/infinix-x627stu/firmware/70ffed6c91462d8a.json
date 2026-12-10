@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H624/Infinix-X627STU:9/PPR1.180610.011/STXYZAa-191227V300:user/release-keys",
+  "postBuild": "Infinix/H624/Infinix-X627STU:9/PPR1.180610.011/STXYZAa-200407V306:user/release-keys",
+  "postTimestamp": 1586254108,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx627stu_h624/3b84c48dc7722eed8fd16e069642496d1dd6d524.zip",
+  "sizeBytes": 513858109,
+  "securityPatch": "2020-04-05",
+  "sdk": "28",
+  "device": "Infinix-X627STU",
+  "checkinDevice": "Infinix-X627STU",
+  "title": "X627-H624STXYZAa-P-191227V300-200407V306_20200410093350",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X627-H624STXYZAa-P-200407V306 <br> \nChanged Functions: <br> \n1.Updated Google Security Patch to April 5, 2020. <br>\n2.Updated Google GMS Package to 9_202001. <br>  \n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7655,
+  "archiveUrls": []
+}

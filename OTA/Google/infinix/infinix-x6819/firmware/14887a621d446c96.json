@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6819-OP/Infinix-X6819:12/SP1A.210812.016/230809V1217:user/release-keys",
+  "postBuild": "Infinix/X6819-OP/Infinix-X6819:12/SP1A.210812.016/231013V1228:user/release-keys",
+  "postTimestamp": 1697169556,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/aee0eba97fede9d1a8147aef6b1224cab3cb3d11.zip",
+  "sizeBytes": 243665751,
+  "securityPatch": "2023-10-05",
+  "sdk": "31",
+  "device": "Infinix-X6819",
+  "checkinDevice": "Infinix-X6819",
+  "title": "X6819-H6920G-S-OP-230809V1217-231013V1228_20231013142250",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X6819-H6920G-S-OP-231013V1228<br>    \n\nOptimized issues:  <br>    \n1.Updated Google Security Patch to October 5, 2023. <br>                              \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 7754,
+  "archiveUrls": []
+}

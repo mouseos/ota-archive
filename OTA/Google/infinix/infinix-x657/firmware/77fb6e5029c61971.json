@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X657-OP/Infinix-X657:10/QP1A.190711.020/AB-OP-220218V668:user/release-keys",
+  "postBuild": "Infinix/X657-OP/Infinix-X657:10/QP1A.190711.020/AB-OP-220327V692:user/release-keys",
+  "postTimestamp": 1648357253,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/755017e14a3b959b2f3cdcea1bce439b984aae01.zip",
+  "sizeBytes": 83225754,
+  "securityPatch": "2022-02-05",
+  "sdk": "29",
+  "device": "Infinix-X657",
+  "checkinDevice": "Infinix-X657",
+  "title": "X657-H8030AB-QGo-OP-220218V668-220327V692_20220328140724",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X657-H8030AB-QGo-OP-220327V692<br> \n\nOptimized issues:  <br>                             \n1.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 310378496,
+  "partitions": [
+    "boot",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7689,
+  "archiveUrls": []
+}

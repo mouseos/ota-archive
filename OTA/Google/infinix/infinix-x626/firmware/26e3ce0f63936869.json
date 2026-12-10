@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H624/Infinix-X626:9/PPR1.180610.011/JK-200508V412:user/release-keys",
+  "postBuild": "Infinix/H624/Infinix-X626:9/PPR1.180610.011/JK-200612V417:user/release-keys",
+  "postTimestamp": 1591893372,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx626_h624/d82b775fa82d740a3f3f3ac332f9692d38de1b43.zip",
+  "sizeBytes": 621828185,
+  "securityPatch": "2020-06-05",
+  "sdk": "28",
+  "device": "Infinix-X626",
+  "checkinDevice": "Infinix-X626",
+  "title": "X626-H624JK-P-200508V412-200612V417_20200713162957",
+  "description": "Caution! This update may crash rooted devices.<br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br> \nUpdate Version:X626-H624JK-P-200612V417<br>  \nChanged Functions: <br>  \n1.Updated Google Security Patch to June 5, 2020. <br> \n\n\nReminding:<br> \n1.Optimized system stability and performance while fixing other issues.<br> \n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7353,
+  "archiveUrls": []
+}

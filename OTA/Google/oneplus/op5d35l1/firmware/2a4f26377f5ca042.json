@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/CPH2611/OP5D35L1:16/TP1A.220905.001/U.R4T3.1ac58b3_72e1c2_72e1c5:user/release-keys",
+  "preBuild": "OnePlus/CPH2611/OP5D35L1:16/TP1A.220905.001/U.R4T3.14b8271_eeda2c_f016dc:user/release-keys",
   "postBuild": "OnePlus/CPH2611/OP5D35L1:16/TP1A.220905.001/U.R4T3.9c77f1_1ac9890_1ac987a:user/release-keys",
   "postTimestamp": 1784294254,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/36ac1da4bade80da44e99b43975b145ea2f4fb94.zip",
-  "sizeBytes": 2674931240,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/d38148ff9841d5c8e0caf26869e2fe48ee8cf43f.zip",
+  "sizeBytes": 2227964653,
   "securityPatch": "2026-07-01",
   "sdk": "36",
   "device": "OP5D35L1",
@@ -33,7 +33,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 2583,
+  "sourceId": 7592,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-op5d35l1/36ac1da4bade80da44e99b43975b145ea2f4fb94.zip"
   ]

@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H624/Infinix-X627STU:9/PPR1.180610.011/STXYZAa-201207V337:user/release-keys",
+  "postBuild": "Infinix/H624/Infinix-X627STU:9/PPR1.180610.011/STXYZAa-210127V340:user/release-keys",
+  "postTimestamp": 1611722636,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/455472357a678fb1860e7819750ec6c975d36a11.zip",
+  "sizeBytes": 262826586,
+  "securityPatch": "2021-02-05",
+  "sdk": "28",
+  "device": "Infinix-X627STU",
+  "checkinDevice": "Infinix-X627STU",
+  "title": "X627-H624STXYZAa-P-201207V337-210127V340_20210129194342",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X627-H624STXYZAa-P-210127V340<br>\n\nChanged Functions: <br>     \n1.Updated Google Security Patch to February 5, 2021. <br>\n\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 7661,
+  "archiveUrls": []
+}
