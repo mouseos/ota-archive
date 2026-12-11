@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H627/Infinix-X652C:9/PPR1.180610.011/EF-200731V239:user/release-keys",
+  "postBuild": "Infinix/H627/Infinix-X652C:9/PPR1.180610.011/EF-200915V243:user/release-keys",
+  "postTimestamp": 1600145153,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx652c_h627/b04a83bf0c36269dc7c9d9f33ef8caf06235a91c.zip",
+  "sizeBytes": 353927302,
+  "securityPatch": "2020-09-05",
+  "sdk": "28",
+  "device": "Infinix-X652C",
+  "checkinDevice": "Infinix-X652C",
+  "title": "X652C-H627EF-P-200731V239-200915V243_20200916171640",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X652C-H627EF-P-200915V243<br>\n\nChanged Functions: <br>     \n1.Updated Google Security Patch to September 5, 2020. <br>\n\n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8792,
+  "archiveUrls": []
+}

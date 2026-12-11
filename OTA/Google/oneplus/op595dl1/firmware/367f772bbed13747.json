@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/CPH2583/OP595DL1:16/BP2A.250605.015/U.R4T3.1ee2725_642f40_642bb6:user/release-keys",
+  "preBuild": "OnePlus/CPH2583/OP595DL1:16/BP2A.250605.015/U.R4T3.4f93090-29426eb-296fc63:user/release-keys",
   "postBuild": "OnePlus/CPH2583/OP595DL1:17/CP2A.260605.016/U.R4T3.1908c91_df9793_da2339:user/release-keys",
   "postTimestamp": 1794221321,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/3dc899f3dceb68536dadba637353af7b45bdb7af.zip",
-  "sizeBytes": 3679520024,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/996d1e4f5e65e7f51d0d683653c0a5e989c3e7c7.zip",
+  "sizeBytes": 3424066660,
   "securityPatch": "2026-11-01",
   "sdk": "37",
   "device": "OP595DL1",
@@ -33,7 +33,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 7667,
+  "sourceId": 8493,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-op595dl1/3dc899f3dceb68536dadba637353af7b45bdb7af.zip"
   ]

@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X657C-GL/Infinix-X657C:10/QP1A.190711.020/GH-GL-210401V219:user/release-keys",
+  "postBuild": "Infinix/X657C-GL/Infinix-X657C:10/QP1A.190711.020/GH-GL-210414V219:user/release-keys",
+  "postTimestamp": 1618366069,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/6164d75cdc1a08b3b296787abb8e537518ffd9f0.zip",
+  "sizeBytes": 157519131,
+  "securityPatch": "2021-04-05",
+  "sdk": "29",
+  "device": "Infinix-X657C",
+  "checkinDevice": "Infinix-X657C",
+  "title": "X657C-H6117GH-QGo-GL-210401V219-210414V219_20210414140851",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X657C-H6117GH-QGo-GL-210414V219<br>\n\nChanged Functions:<br>\n1.Optimized the stability issue from user feedback.<br>\n\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "boot",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8688,
+  "archiveUrls": []
+}

@@ -1,0 +1,28 @@
+{
+  "preBuild": "Infinix/X6517-GL/Infinix-X6517:12/SP1A.210812.016/230322V523:user/release-keys",
+  "postBuild": "Infinix/X6517-GL/Infinix-X6517:12/SP1A.210812.016/230506V634:user/release-keys",
+  "postTimestamp": 1683326407,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/806d589993e475923ffb35a100b5b6eb4904dec2.zip",
+  "sizeBytes": 88551957,
+  "securityPatch": "2023-03-05",
+  "sdk": "31",
+  "device": "Infinix-X6517",
+  "checkinDevice": "Infinix-X6517",
+  "title": "X6517-V6500AACD-S-GL-230322V523-to-X6517-V6500AACD-S-GL-230506V634",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X6517-V6500AACD-S-GL-230506V634<br>\n\nChanged Functions:<br>\n1.  Optimized some user experience issues.<br>\n\nOptimized issues: <br>\n1. Optimized some user experience issues. <br>\n\nFixed issues:<br>\n1. Optimized some user experience issues.<br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 8918,
+  "archiveUrls": []
+}

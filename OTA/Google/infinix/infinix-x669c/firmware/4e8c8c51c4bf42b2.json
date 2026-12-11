@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X669C-GL/Infinix-X669C:12/SP1A.210812.016/230518V857:user/release-keys",
+  "postBuild": "Infinix/X669C-GL/Infinix-X669C:12/SP1A.210812.016/231011V1097:user/release-keys",
+  "postTimestamp": 1697016595,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/1d33a1d5e51272729541500d52e66374e666eefa.zip",
+  "sizeBytes": 426654859,
+  "securityPatch": "2023-09-05",
+  "sdk": "31",
+  "device": "Infinix-X669C",
+  "checkinDevice": "Infinix-X669C",
+  "title": "X669C-H6127AgAhAxAyBcBdBeBfBg-S-GL-230518V857-231011V1097_20231024151322",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>   \nUpdate Version:X669C-H6127AgAhAxAyBcBdBeBfBg-S-GL-231011V1097<br>     \n\nOptimized issues:  <br>   \n1. Optimize System Stability and Improved User Experience.<br>   \n\nReminding:<br>     \n1.Optimized system stability and performance while fixing other issues. <br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 8745,
+  "archiveUrls": []
+}

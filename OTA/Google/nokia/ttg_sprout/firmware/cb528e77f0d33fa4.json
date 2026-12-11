@@ -1,9 +1,9 @@
 {
-  "preBuild": "Nokia/TheThing_00EEA/TTG_sprout:14/UKQ1.231003.002/00WW_4_17F:user/release-keys|Nokia/TheThing_00WW/TTG_sprout:14/UKQ1.231003.002/00WW_4_17F:user/release-keys",
+  "preBuild": "Nokia/TheThing_00EEA/TTG_sprout:14/UKQ1.231003.002/00WW_4_17G:user/release-keys|Nokia/TheThing_00WW/TTG_sprout:14/UKQ1.231003.002/00WW_4_17G:user/release-keys",
   "postBuild": "Nokia/TheThing_00EEA/TTG_sprout:14/UKQ1.231003.002/00WW_4_200:user/release-keys|Nokia/TheThing_00WW/TTG_sprout:14/UKQ1.231003.002/00WW_4_200:user/release-keys",
   "postTimestamp": 1742919583,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a8cb980186875d61bc90b917ca93187dddf6febf.zip",
-  "sizeBytes": 540136482,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/a42587fa4932fffb672ec1580980c81b17cd1635.zip",
+  "sizeBytes": 589546872,
   "securityPatch": "2025-03-01",
   "sdk": "34",
   "device": "TTG_sprout",
@@ -23,7 +23,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "otachecker",
-  "sourceId": 1235,
+  "sourceId": 8551,
   "archiveUrls": [
     "https://archive.org/download/ota-google-nokia-ttg_sprout/a8cb980186875d61bc90b917ca93187dddf6febf.zip"
   ]

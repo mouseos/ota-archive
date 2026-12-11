@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8023/Infinix-X606:8.1.0/O11019/CE-O-191220V176:user/release-keys",
+  "postBuild": "Infinix/H8023/Infinix-X606:8.1.0/O11019/CE-O-200305V178:user/release-keys",
+  "postTimestamp": 1583400132,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx606_h8023/fc4af10176ec3b3cde7144cd944a4e85b76484b1.zip",
+  "sizeBytes": 109490666,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X606",
+  "checkinDevice": "Infinix-X606",
+  "title": "X606-H8023CE-O-191220V176-200305V178_20200311093838",
+  "description": "Caution! This update may crash rooted devices.<br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br> \nUpdate Version:X606-H8023CE-O-200305V178<br>  \nChanged Functions: <br>  \nUpdated Google Security Patch to March 5, 2020. <br>  \n\nReminding:<br> \n1.Optimized system stability and performance while fixing other issues.<br> \n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 268435456,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8877,
+  "archiveUrls": []
+}

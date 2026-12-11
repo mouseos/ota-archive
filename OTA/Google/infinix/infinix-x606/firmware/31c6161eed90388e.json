@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8023/Infinix-X606:8.1.0/O11019/CE-O-190621V155:user/release-keys",
+  "postBuild": "Infinix/H8023/Infinix-X606:8.1.0/O11019/CE-O-190905V166:user/release-keys",
+  "postTimestamp": 1567683818,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx606_h8023/724a960f1f8d3bcd6b9373ecfeae0ae7bc9e0158.zip",
+  "sizeBytes": 201652660,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X606",
+  "checkinDevice": "Infinix-X606",
+  "title": "X606-H8023CE-O-190621V155-190905V166_20190906155805",
+  "description": "Caution! This update may crash rooted devices.<br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br> \nUpdate Version: X606-H8023CE-O-190905V166<br> \nChanged Functions:<br> \n1. Updated to the latest Google Security Patch 20190905 <br> \n2. Removed Touchpal keyboard <br> \nReminding:<br> \n1.Optimized system stability and performance while fixing other issues.<br> \n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 268435456,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8874,
+  "archiveUrls": []
+}

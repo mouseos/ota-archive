@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8023/Infinix-X606:8.1.0/O11019/CE-O-190510V152:user/release-keys",
+  "postBuild": "Infinix/H8023/Infinix-X606:8.1.0/O11019/CE-O-190621V155:user/release-keys",
+  "postTimestamp": 1561093363,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx606_h8023/6b273ecd586c619024aad7daed90bf6fadf1f8b0.zip",
+  "sizeBytes": 76030188,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X606",
+  "checkinDevice": "Infinix-X606",
+  "title": "X606-H8023CE-O-190510V152-190621V155_20190626170404",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\n<b>Update Version:</b>X606-H8023CE-O-190621V155 <br>\n<b>Changed Functions:</b><br>\n<li>1.Updated to Google Security Patch 201907</li>\n<li>2.The XClub App just updates to V4.0.0, new version, new UI, new experience. Discover breaking news, funny jokes, and hot topics here, also can join in any topic you are interested in, get your news, ask for advice, discuss and share your opinions. Under workable network and open XClub app to click the update button now</li>\n<b>Reminding:</b><br>\n<li>1.Optimized system stability and performance while fixing other issues.</li>\n<li>2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.</li>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 34148352,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8873,
+  "archiveUrls": []
+}

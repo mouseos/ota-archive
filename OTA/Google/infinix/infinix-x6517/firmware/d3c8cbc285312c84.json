@@ -1,0 +1,28 @@
+{
+  "preBuild": "Infinix/X6517-GL/Infinix-X6517:12/SP1A.210812.016/230506V634:user/release-keys",
+  "postBuild": "Infinix/X6517-GL/Infinix-X6517:12/SP1A.210812.016/240515V1111:user/release-keys",
+  "postTimestamp": 1715768574,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/ead331f1d412cd93f283ad036200375751ed115b.zip",
+  "sizeBytes": 605998676,
+  "securityPatch": "2024-05-05",
+  "sdk": "31",
+  "device": "Infinix-X6517",
+  "checkinDevice": "Infinix-X6517",
+  "title": "X6517-V6500AACDE-S-GL-230506V634-to-X6517-V6500AACDE-S-GL-240515V1111",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X6517-V6500AACDE-S-GL-240515V1111<br>\nOptimized issues:<br>\n1.Updated Google Security Patch to May 5, 2024.<br>\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 8919,
+  "archiveUrls": []
+}

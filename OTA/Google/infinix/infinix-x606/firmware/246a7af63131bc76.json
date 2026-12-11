@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H8023/Infinix-X606:8.1.0/O11019/CE-O-181227V134:user/release-keys",
+  "postBuild": "Infinix/H8023/Infinix-X606:8.1.0/O11019/CE-O-190301V147:user/release-keys",
+  "postTimestamp": 1551424131,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx606_h8023/b2c5a66081a9a68c448ffef9d50fe0fdef59767e.zip",
+  "sizeBytes": 212595867,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X606",
+  "checkinDevice": "Infinix-X606",
+  "title": "X606-H8023CE-O-181227V134-190301V147_20190311093609",
+  "description": "Caution! This update may crash rooted devices.   <br> \nPlease plug in charger to OTA upgrade when power is lower than 50%.  <br> \nUpdate Version:  X606-H8023CE-O-190301V147<br> \nChanged Functions: <br> \n1. Updated to latest Google Security Patch 201903<br> \n2. Updated GPRS parameters<br> \n3. Updated Google GMS package to 201812<br> \nReminding:   <br> \n1 . Optimized system stability and performance while fixing other issues.  <br> \n2. Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information. <br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 44556288,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8871,
+  "archiveUrls": []
+}

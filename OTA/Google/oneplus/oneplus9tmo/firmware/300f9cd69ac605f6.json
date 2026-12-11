@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/OnePlus9TMO/OnePlus9TMO:14/UKQ1.230924.001/R.1c2b93f-9239-45ec82:user/release-keys",
+  "preBuild": "OnePlus/OnePlus9TMO/OnePlus9TMO:14/UKQ1.230924.001/R.1b226ff_1-355a42:user/release-keys",
   "postBuild": "OnePlus/OnePlus9TMO/OnePlus9TMO:14/UKQ1.230924.001/R.206282a_225-895b6d:user/release-keys",
   "postTimestamp": 1760523072,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/1396806598c5781b787adc63c309cae58f11b68b.zip",
-  "sizeBytes": 15270244,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/5267a9797b9983b8ae4ae9a343f3277d16e5951b.zip",
+  "sizeBytes": 58672655,
   "securityPatch": "2025-02-01",
   "sdk": "34",
   "device": "OnePlus9TMO",
@@ -17,7 +17,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 2584,
+  "sourceId": 8649,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-oneplus9tmo/1396806598c5781b787adc63c309cae58f11b68b.zip"
   ]

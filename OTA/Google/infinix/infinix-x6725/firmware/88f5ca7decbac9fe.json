@@ -1,14 +1,14 @@
 {
-  "preBuild": "Infinix/X6725-OPPJ/Infinix-X6725:15/AP3A.240905.015.A2/185014:user/release-keys",
+  "preBuild": "Infinix/X6725-OPPJ/Infinix-X6725:15/AP3A.240905.015.A2/180016:user/release-keys",
   "postBuild": "Infinix/X6725-OPPJ/Infinix-X6725:15/AP3A.240905.015.A2/200011:user/release-keys",
   "postTimestamp": 1792592708,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/247b0bba961a3d5c41fef1e2217ac9bd44d6588d.zip",
-  "sizeBytes": 151027361,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/eacf7b408d4221d8bc5341c5a6fc80c67d347e0c.zip",
+  "sizeBytes": 263083702,
   "securityPatch": "2026-10-05",
   "sdk": "35",
   "device": "Infinix-X6725",
   "checkinDevice": "Infinix-X6725",
-  "title": "X6725-15.1.2.185SP10-OPPJ001PL001AZ-15.1.2.200SP01-OPPJ001PL001AZ_20261022143937",
+  "title": "X6725-15.1.2.180SP05-OPPJ001PL001AZ-15.1.2.200SP01-OPPJ001PL001AZ_20261022143807",
   "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6725-15.1.2.200SP01(OPPJ001PL001AZ)<br><br>Changed Functions:<br>1. Updated Google Security Patch to October 5, 2026.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
   "otaType": "incremental",
   "abType": "AB",
@@ -32,7 +32,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 7411,
+  "sourceId": 8699,
   "archiveUrls": [
     "https://archive.org/download/ota-google-infinix-infinix-x6725/247b0bba961a3d5c41fef1e2217ac9bd44d6588d.zip"
   ]

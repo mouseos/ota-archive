@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6812B-RU/Infinix-X6812B:11/RP1A.200720.011/230807V899:user/release-keys",
+  "postBuild": "Infinix/X6812B-RU/Infinix-X6812B:11/RP1A.200720.011/231009V921:user/release-keys",
+  "postTimestamp": 1696867915,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/18eee18b66c8cf1a07080d6aea4f4cdf2eec8e98.zip",
+  "sizeBytes": 42274955,
+  "securityPatch": "2023-10-05",
+  "sdk": "30",
+  "device": "Infinix-X6812B",
+  "checkinDevice": "Infinix-X6812B",
+  "title": "X6812B-H6912KL-R-RU-230807V899-231009V921_20231010004400",
+  "description": "Внимание! Рутованное устройство после этого обновления может перестать работать.<br>\nЕсли заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br>\nВерсия обновления:X6812B-H6912KL-R-RU-231009V921<br>\n\nУстраненная проблема: <br>\n1. Обновлен патч безопасности Google от 5 октября 2023 года.<br>\n2. Повышено удобство пользования. <br>\n\nНапоминание:<br>\n1.Оптимизированы стабильность и быстродействие системы, а также устранен ряд других проблем.<br>\n2. Подробную информацию можно найти на форуме XClub (Geekbar).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 8725,
+  "archiveUrls": []
+}
