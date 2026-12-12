@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/QL1668/Infinix-X573:8.0.0/OPR1.170623.032/DEF-180816V38:user/release-keys",
+  "postBuild": "Infinix/QL1668/Infinix-X573:8.0.0/OPR1.170623.032/DEF-180926V40:user/release-keys",
+  "postTimestamp": 1538029069,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx573_ql1668/add19bd8f075f31fabd5da835b850d2fb7730457.zip",
+  "sizeBytes": 795904987,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X573",
+  "checkinDevice": "Infinix-X573",
+  "title": "X573-QL1668DEF-O-180816V38_to_X573-QL1668DEF-O-180926V40",
+  "description": "Caution! This update may crash rooted devices. <br>\nPlease plug in charger to OTA upgrade when power is lower than 40%. <br>\nUpdate Version:  X573-QL1668DEF-O-180926V40<br>\nChanged Functions: <br>\n1. Updated Google Security Patch to September 1, 2018. <br>\n2. Updated pre-install apks. <br>\n3. add the gesture navigation feature. <br>\n\nFixed issues:  <br>\n1. Fixed system stability issues.<br>\n\nReminding: <br>\n1. Optimized system stability and performance while fixing other issues. <br>\n2. Visit the XCLUB forum ( http://bbs.infinixmobility.com ) for more information. <br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 189706240,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9358,
+  "archiveUrls": []
+}

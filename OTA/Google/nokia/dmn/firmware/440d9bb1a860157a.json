@@ -1,0 +1,27 @@
+{
+  "preBuild": "Nokia/Domino_00EEA/DMN:11/RP1A.200720.011/00WW_1_21B:user/release-keys|Nokia/Domino_00F1/DMN:11/RP1A.200720.011/00WW_1_21B:user/release-keys|Nokia/Domino_00FD/DMN:11/RP1A.200720.011/00WW_1_21B:user/release-keys|Nokia/Domino_00M0/DMN:11/RP1A.200720.011/00WW_1_21B:user/release-keys|Nokia/Domino_00RU/DMN:11/RP1A.200720.011/00WW_1_21B:user/release-keys|Nokia/Domino_00W1/DMN:11/RP1A.200720.011/00WW_1_21B:user/release-keys|Nokia/Domino_00WW/DMN:11/RP1A.200720.011/00WW_1_21B:user/release-keys|Nokia/Domino_0CLA/DMN:11/RP1A.200720.011/00WW_1_21B:user/release-keys",
+  "postBuild": "Nokia/Domino_00EEA/DMN:11/RP1A.200720.011/00WW_1_400:user/release-keys|Nokia/Domino_00F1/DMN:11/RP1A.200720.011/00WW_1_400:user/release-keys|Nokia/Domino_00FD/DMN:11/RP1A.200720.011/00WW_1_400:user/release-keys|Nokia/Domino_00M0/DMN:11/RP1A.200720.011/00WW_1_400:user/release-keys|Nokia/Domino_00RU/DMN:11/RP1A.200720.011/00WW_1_400:user/release-keys|Nokia/Domino_00W1/DMN:11/RP1A.200720.011/00WW_1_400:user/release-keys|Nokia/Domino_00WW/DMN:11/RP1A.200720.011/00WW_1_400:user/release-keys|Nokia/Domino_0CLA/DMN:11/RP1A.200720.011/00WW_1_400:user/release-keys",
+  "postTimestamp": 1703491501,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/588b77e5c79d142a5d39f33910b04d6cc6430bce.zip",
+  "sizeBytes": 152774721,
+  "securityPatch": "2023-12-05",
+  "sdk": "30",
+  "device": "DMN",
+  "checkinDevice": "DMN",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Android 11 (V1.400)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2023-12<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "custom1",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9203,
+  "archiveUrls": []
+}

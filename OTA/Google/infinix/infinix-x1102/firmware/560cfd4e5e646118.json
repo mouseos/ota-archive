@@ -1,0 +1,30 @@
+{
+  "preBuild": "Infinix/X1102-OP/Infinix-X1102:15/AP3A.240905.015.A2/250728V1942:user/release-keys",
+  "postBuild": "Infinix/X1102-OP/Infinix-X1102:15/AP3A.240905.015.A2/250808V1974:user/release-keys",
+  "postTimestamp": 1754654161,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/84e8bb7b0f0a8c166ba0599b50cdd32cc7b3aaf3.zip",
+  "sizeBytes": 117515162,
+  "securityPatch": "2025-07-05",
+  "sdk": "35",
+  "device": "Infinix-X1102",
+  "checkinDevice": "Infinix-X1102",
+  "title": "X1102-T725AABCDEFGHIJKL-V-OP-250728V1942-to-X1102-T725AABCDEFGHIJKL-V-OP-250808V1974",
+  "description": "Please plug in charger to OTA upgrade when power is lower than 50%.<br>\n<br>\nUpdate Version:<br>\nX1102-T725AABCDEFGHIJKL-V-OP-250808V1974<br>\n<br>\nChanged Functions:<br>\n1. Updated Google Security Patch to July 5, 2025.<br>\n<br>\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm_dlkm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 9493,
+  "archiveUrls": []
+}

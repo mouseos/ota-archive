@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X689C-OP/Infinix-X689C:11/RP1A.200720.011/220609V289:user/release-keys",
+  "postBuild": "Infinix/X689C-OP/Infinix-X689C:11/RP1A.200720.011/220822V296:user/release-keys",
+  "postTimestamp": 1661162566,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/297434bf9d071ecdbf959e10129b64c6e6dd3b5a.zip",
+  "sizeBytes": 200700788,
+  "securityPatch": "2022-08-01",
+  "sdk": "30",
+  "device": "Infinix-X689C",
+  "checkinDevice": "Infinix-X689C",
+  "title": "X689C-H696AnAo-R-OP-220609V289-220822V296_20220822193243",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X689C-H696AnAo-R-OP-220822V296<br>    \n\nOptimized issues:  <br>                     \n1.Updated Google Security Patch to August 1, 2022. <br>          \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9549,
+  "archiveUrls": []
+}

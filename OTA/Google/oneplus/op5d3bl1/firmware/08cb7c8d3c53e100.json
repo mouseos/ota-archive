@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/CPH2647/OP5D3BL1:15/UKQ1.231108.001/V.R4T3.1c22870-1_1:user/release-keys",
+  "preBuild": "OnePlus/CPH2647/OP5D3BL1:15/UKQ1.231108.001/V.R4T3.1d7144c_1-172d5:user/release-keys",
   "postBuild": "OnePlus/CPH2647/OP5D3BL1:15/UKQ1.231108.001/V.R4T3.1dfc6e7-1-7289a:user/release-keys",
   "postTimestamp": 1748265601,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/942e7b62b8e3f6244c36859d2069c5ad5993cc1e.zip",
-  "sizeBytes": 2382601012,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/d529fd5fa576f6229603faa7aac928fd33c88169.zip",
+  "sizeBytes": 1284113923,
   "securityPatch": "2025-05-01",
   "sdk": "35",
   "device": "OP5D3BL1",
@@ -33,7 +33,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 2167,
+  "sourceId": 9236,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-op5d3bl1/942e7b62b8e3f6244c36859d2069c5ad5993cc1e.zip"
   ]

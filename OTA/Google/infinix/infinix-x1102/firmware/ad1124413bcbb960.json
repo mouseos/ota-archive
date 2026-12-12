@@ -1,0 +1,30 @@
+{
+  "preBuild": "Infinix/X1102-OP/Infinix-X1102:15/AP3A.240905.015.A2/260319V2277:user/release-keys",
+  "postBuild": "Infinix/X1102-OP/Infinix-X1102:15/AP3A.240905.015.A2/260430V2385:user/release-keys",
+  "postTimestamp": 1777547643,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/710ef5348a961a3f6bce8c5f911c53f3d1ae8368.zip",
+  "sizeBytes": 939085516,
+  "securityPatch": "2026-04-05",
+  "sdk": "35",
+  "device": "Infinix-X1102",
+  "checkinDevice": "Infinix-X1102",
+  "title": "X1102-T725AABCDEFGHIJKL-V-OP-260319V2277-to-X1102-T725AABCDEFGHIJKL-V-OP-260430V2385",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X1102-T725AABCDEFGHIJKL-V-OP-260430V2385<br><br>Changed Functions:<br>1. Updated Google Security Patch to April 2026.<br>2. Optimization experience bug.<br><br>Reminding:<br> 1. Optimized system stability and performance while fixing other issues.<br> 2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm_dlkm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 9506,
+  "archiveUrls": []
+}

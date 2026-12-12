@@ -1,0 +1,28 @@
+{
+  "preBuild": "Nokia/Cable_00WW/CBL:11/RKQ1.210215.001/00WW_2_16D:user/release-keys",
+  "postBuild": "Nokia/Cable_00WW/CBL:11/RKQ1.210215.001/00WW_2_16E:user/release-keys",
+  "postTimestamp": 1656913930,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/0f6120024f57cb2f96d24786a756f752e9d58f16.zip",
+  "sizeBytes": 52372904,
+  "securityPatch": "2022-07-05",
+  "sdk": "30",
+  "device": "CBL",
+  "checkinDevice": "CBL",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2022-07<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 88080384,
+  "partitions": [
+    "boot",
+    "carrier",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9565,
+  "archiveUrls": []
+}

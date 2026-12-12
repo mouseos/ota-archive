@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/OPD2403/OP5DAAL1:16/UKQ1.231108.001/U.R4T3.51d1aa7-2d21ba8-2de9256:user/release-keys",
+  "preBuild": "OnePlus/OPD2403/OP5DAAL1:16/UKQ1.231108.001/U.R4T3.367361a-12b9c76-12b9c73:user/release-keys",
   "postBuild": "OnePlus/OPD2403/OP5DAAL1:16/UKQ1.231108.001/U.R4T3.31362f8-b6a7dc-bdc05c:user/release-keys",
   "postTimestamp": 1789047268,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/7ed730086c47f80c245a52fdb598997180e7b0fe.zip",
-  "sizeBytes": 1458607532,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/96b6097f0ca09c5c2a7617183247269938ff0bcb.zip",
+  "sizeBytes": 2165253319,
   "securityPatch": "2026-09-01",
   "sdk": "36",
   "device": "OP5DAAL1",
@@ -33,7 +33,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 3682,
+  "sourceId": 9270,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-op5daal1/7ed730086c47f80c245a52fdb598997180e7b0fe.zip"
   ]

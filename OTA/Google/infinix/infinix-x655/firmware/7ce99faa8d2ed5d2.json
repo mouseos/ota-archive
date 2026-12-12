@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X655-OP/Infinix-X655:10/QP1A.190711.020/ABFG-OP-211103V463:user/release-keys",
+  "postBuild": "Infinix/X655-OP/Infinix-X655:10/QP1A.190711.020/ABFG-OP-220314V526:user/release-keys",
+  "postTimestamp": 1647241999,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/14f9d0ab3808d2c39332172bf44aafa49780b0bb.zip",
+  "sizeBytes": 129804905,
+  "securityPatch": "2022-03-05",
+  "sdk": "29",
+  "device": "Infinix-X655",
+  "checkinDevice": "Infinix-X655",
+  "title": "X655-H6210ABFG-Q-OP-211103V463-220314V526_20220314214100",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X655-H6210ABFG-Q-OP-220314V526<br> \n\nOptimized issues:  <br>                     \n1.Updated Google Security Patch to Mar. 5, 2022. <br>            \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "boot",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9426,
+  "archiveUrls": []
+}

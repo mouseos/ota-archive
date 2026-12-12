@@ -1,0 +1,28 @@
+{
+  "preBuild": "Nokia/Cable_00EEA/CBL:11/RKQ1.210215.001/00WW_2_21I:user/release-keys",
+  "postBuild": "Nokia/Cable_00EEA/CBL:11/RKQ1.210215.001/00WW_2_21J:user/release-keys",
+  "postTimestamp": 1701939662,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/88a67d9e221d5dc4d3b178952fe147a418ca682c.zip",
+  "sizeBytes": 56155911,
+  "securityPatch": "2023-12-01",
+  "sdk": "30",
+  "device": "CBL",
+  "checkinDevice": "CBL",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2023-12<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 88080384,
+  "partitions": [
+    "boot",
+    "carrier",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9096,
+  "archiveUrls": []
+}

@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/QL1668/Infinix-X573:8.0.0/OPR1.170623.032/DEF-190523V49:user/release-keys",
+  "postBuild": "Infinix/QL1668/Infinix-X573:8.0.0/OPR1.170623.032/DEF-190923V54:user/release-keys",
+  "postTimestamp": 1569224766,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx573_ql1668/4bf5f0ee4ed7f17ccd097764975270e98dce3acf.zip",
+  "sizeBytes": 180300804,
+  "securityPatch": null,
+  "sdk": null,
+  "device": "Infinix-X573",
+  "checkinDevice": "Infinix-X573",
+  "title": "X573-QL1668DEF-O-190523V49_to_X573-QL1668DEF-O-190923V54",
+  "description": "Caution! This update may crash rooted devices. <br>\nPlease plug in charger to OTA upgrade when power is lower than 40%. <br>\nUpdate Version:  73-QL1668DEF-O-190923V54<br>\nChanged Functions: <br>\n1.\tUpdated Google Security Patch to September 1, 2019. <br>\n\nFixed issues:  <br>\n1. Fixed the issue of system.<br>\n\nReminding: <br>\n1. Optimized system stability and performance while fixing other issues. <br>\n2. Visit the XCLUB forum ( http://bbs.infinixmobility.com ) for more information. <br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 104857600,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9366,
+  "archiveUrls": []
+}

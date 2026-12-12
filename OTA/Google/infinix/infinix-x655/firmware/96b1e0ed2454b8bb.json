@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X655-OP/Infinix-X655:10/QP1A.190711.020/ABFG-OP-201218V285:user/release-keys",
+  "postBuild": "Infinix/X655-OP/Infinix-X655:10/QP1A.190711.020/ABFG-OP-210113V297:user/release-keys",
+  "postTimestamp": 1610467556,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/18b1445c7550a6d19c8a665e4a9b80d35c6f168a.zip",
+  "sizeBytes": 190140235,
+  "securityPatch": "2021-01-05",
+  "sdk": "29",
+  "device": "Infinix-X655",
+  "checkinDevice": "Infinix-X655",
+  "title": "X655-H6210ABFG-Q-OP-201218V285-210113V297_20210113190730",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X655-H6210ABFG-Q-OP-210113V297<br>        \n\nOptimized issues:  <br>                     \n1.Updated Google Security Patch to Jan 5, 2021. <br>            \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "boot",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9420,
+  "archiveUrls": []
+}
