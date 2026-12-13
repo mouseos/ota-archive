@@ -1,0 +1,26 @@
+{
+  "preBuild": "Infinix/X6831-OP/Infinix-X6831:13/TP1A.220624.014/230714V1796:user/release-keys",
+  "postBuild": "Infinix/X6831-OP/Infinix-X6831:13/TP1A.220624.014/230822V2026:user/release-keys",
+  "postTimestamp": 1692709137,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/057995199953fa88a385558e5b3bba44a626361c.zip",
+  "sizeBytes": 714260439,
+  "securityPatch": "2023-08-05",
+  "sdk": "33",
+  "device": "Infinix-X6831",
+  "checkinDevice": "Infinix-X6831",
+  "title": "X6831-V7510AABCDEFJ-T-OP-230714V1796-230822V2026_20230823093716",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X6831-V7510AABCDEFJ-T-OP-230822V2026<br>\nOptimized issues:<br>\n1.Updated Google Security Patch to Aug 5, 2023.<br>\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 10591,
+  "archiveUrls": []
+}

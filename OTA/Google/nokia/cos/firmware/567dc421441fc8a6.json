@@ -1,9 +1,9 @@
 {
-  "preBuild": "Nokia/Cosmo_00BR/COS:11/RP1A.201005.001/00WW_1_80D:user/release-keys|Nokia/Cosmo_00EEA/COS:11/RP1A.201005.001/00WW_1_80D:user/release-keys|Nokia/Cosmo_00FD/COS:11/RP1A.201005.001/00WW_1_80D:user/release-keys|Nokia/Cosmo_00RU/COS:11/RP1A.201005.001/00WW_1_80D:user/release-keys|Nokia/Cosmo_00WW/COS:11/RP1A.201005.001/00WW_1_80D:user/release-keys",
+  "preBuild": "Nokia/Cosmo_00BR/COS:11/RP1A.201005.001/00WW_1_610:user/release-keys|Nokia/Cosmo_00EEA/COS:11/RP1A.201005.001/00WW_1_610:user/release-keys|Nokia/Cosmo_00FD/COS:11/RP1A.201005.001/00WW_1_610:user/release-keys|Nokia/Cosmo_00RU/COS:11/RP1A.201005.001/00WW_1_610:user/release-keys|Nokia/Cosmo_00WW/COS:11/RP1A.201005.001/00WW_1_610:user/release-keys",
   "postBuild": "Nokia/Cosmo_00BR/COS:11/RP1A.201005.001/00WW_1_870:user/release-keys|Nokia/Cosmo_00EEA/COS:11/RP1A.201005.001/00WW_1_870:user/release-keys|Nokia/Cosmo_00FD/COS:11/RP1A.201005.001/00WW_1_870:user/release-keys|Nokia/Cosmo_00RU/COS:11/RP1A.201005.001/00WW_1_870:user/release-keys|Nokia/Cosmo_00WW/COS:11/RP1A.201005.001/00WW_1_870:user/release-keys",
   "postTimestamp": 1683726553,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/462ca264150ae33b6c41f4454722245ee9b10c88.zip",
-  "sizeBytes": 28084448,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/7a30cf38ea51971e4db0053fe225942624d8cad2.zip",
+  "sizeBytes": 294172818,
   "securityPatch": "2023-04-05",
   "sdk": "30",
   "device": "COS",
@@ -23,7 +23,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 570,
+  "sourceId": 10496,
   "archiveUrls": [
     "https://archive.org/download/ota-google-nokia-cos/462ca264150ae33b6c41f4454722245ee9b10c88.zip"
   ]

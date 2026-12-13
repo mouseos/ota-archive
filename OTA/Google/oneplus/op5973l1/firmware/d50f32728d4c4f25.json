@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/CPH2551/OP5973L1:16/BP2A.250605.015/T.R4T3.39d0968-17b17ea-17b17e8:user/release-keys",
+  "preBuild": "OnePlus/CPH2551/OP5973L1:16/BP2A.250605.015/T.R4T3.1618e49_af6e56_af6e54:user/release-keys",
   "postBuild": "OnePlus/CPH2551/OP5973L1:16/BP2A.250605.015/T.R4T3.d34d4a_1599d02_14ea436:user/release-keys",
   "postTimestamp": 1772545596,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/7e0c26df92bd3671a23173821c6d70f3860d3a82.zip",
-  "sizeBytes": 84299418,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/c8cd6c581be02d0f65a3b830cd85b665f761e63e.zip",
+  "sizeBytes": 1845729299,
   "securityPatch": "2026-03-01",
   "sdk": "36",
   "device": "OP5973L1",
@@ -33,7 +33,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 4381,
+  "sourceId": 10717,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-op5973l1/7e0c26df92bd3671a23173821c6d70f3860d3a82.zip"
   ]

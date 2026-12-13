@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/CPH2451/OP594DL1:15/TP1A.220905.001/T.R4T3.2c897a5-cd296e-ce536b:user/release-keys",
+  "preBuild": "OnePlus/CPH2451/OP594DL1:15/TP1A.220905.001/T.R4T3.3000bdc-fcd4ed-fcd4ec:user/release-keys",
   "postBuild": "OnePlus/CPH2451/OP594DL1:16/TP1A.220905.001/T.R4T3.182acf7_a305ff_a30602:user/release-keys",
   "postTimestamp": 1769592683,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/eec1bf0db8c0735327614e779d9e9ddb32241e82.zip",
-  "sizeBytes": 3966994529,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/f89b248a53f63b28ffe78afdf06adc6bbec19e6e.zip",
+  "sizeBytes": 3966882633,
   "securityPatch": "2026-02-01",
   "sdk": "36",
   "device": "OP594DL1",
@@ -33,7 +33,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 2881,
+  "sourceId": 10399,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-op594dl1/eec1bf0db8c0735327614e779d9e9ddb32241e82.zip"
   ]

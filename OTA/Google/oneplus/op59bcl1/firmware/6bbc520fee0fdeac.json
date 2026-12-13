@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/OPD2203/OP59BCL1:16/BP2A.250605.015/T.R4T3.4b31a54-282f92c:user/release-keys",
+  "preBuild": "OnePlus/OPD2203/OP59BCL1:16/BP2A.250605.015/T.R4T3.4f08503-2ad84ab:user/release-keys",
   "postBuild": "OnePlus/OPD2203/OP59BCL1:16/BP2A.250605.015/T.R4T3.24fbe1f_409ef:user/release-keys",
   "postTimestamp": 1786418883,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/96b57bff47dc20454edc785e8a894b8e746b9a11.zip",
-  "sizeBytes": 2115538412,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/e6560c53db18032e178e8e05e60446452788d731.zip",
+  "sizeBytes": 1357886261,
   "securityPatch": "2026-08-01",
   "sdk": "36",
   "device": "OP59BCL1",
@@ -33,7 +33,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 9350,
+  "sourceId": 10334,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-op59bcl1/96b57bff47dc20454edc785e8a894b8e746b9a11.zip"
   ]

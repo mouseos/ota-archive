@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H627/Infinix-X652B:9/PPR1.180610.011/CDM-191214V225:user/release-keys",
+  "postBuild": "Infinix/H627/Infinix-X652B:9/PPR1.180610.011/CDM-191230V235:user/release-keys",
+  "postTimestamp": 1577717296,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/infinix_infinixx652b_h627/2e25781c5f6191881f532af1d2bfd5beae0316d5.zip",
+  "sizeBytes": 382112144,
+  "securityPatch": "2020-01-05",
+  "sdk": "28",
+  "device": "Infinix-X652B",
+  "checkinDevice": "Infinix-X652B",
+  "title": "X652B-H627CDM-P-191214V225-191230V235_20191231095513",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X652B-H627CDM-P-191230V235<br>\nChanged Functions:<br>\n1. Updated to the latest Google Security Patch 20200105<br>\n2. Updated to Google GMS package 201911<br>\nOptimized issues:<br>\n1. Improved game performance<br>\n2. Optimized the camera effects and performance<br>\n3. Optimized the system stability and performance <br>\nFixed issues:<br>\n1. Fixed preview freeze issue after video captured in TikTok <br>\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 10728,
+  "archiveUrls": []
+}

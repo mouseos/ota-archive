@@ -1,0 +1,26 @@
+{
+  "preBuild": "Infinix/X6832-GL/Infinix-X6832:13/TP1A.220624.014/240617V1544:user/release-keys",
+  "postBuild": "Infinix/X6832-GL/Infinix-X6832:13/TP1A.220624.014/240827V1561:user/release-keys",
+  "postTimestamp": 1724756853,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/7ef08bba5dccf02846a3a7024a2b67714f21b503.zip",
+  "sizeBytes": 1262814231,
+  "securityPatch": "2024-08-05",
+  "sdk": "33",
+  "device": "Infinix-X6832",
+  "checkinDevice": "Infinix-X6832",
+  "title": "X6832-H333JKLQ-T-GL-240617V1544-240827V1561_20240827194438",
+  "description": "Please plug in charger to OTA upgrade when power is lower than 50%.<br>\n<br>\nUpdate Version:<br>\nX6832-H333JKLQ-T-GL-240827V1561<br>\n<br>\nChanged Functions:<br>\n1. Updated Google Security Patch to August 5, 2024.<br>\n2. Updated Google GMS Package to 14_202406.<br>\n<br>\nFixed Issues:<br>\n1. Fixed the issue that Magazine Lockscreen can still be accessed after it was turned off.<br>\n2. Improved the thumbnail loading speed of AI Gallery for smoother image preview.<br>\n<br>\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 10660,
+  "archiveUrls": []
+}

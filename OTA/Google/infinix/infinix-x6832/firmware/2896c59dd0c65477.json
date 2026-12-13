@@ -1,0 +1,26 @@
+{
+  "preBuild": "Infinix/X6832-GL/Infinix-X6832:13/TP1A.220624.014/231215V1410:user/release-keys",
+  "postBuild": "Infinix/X6832-GL/Infinix-X6832:13/TP1A.220624.014/240219V1508:user/release-keys",
+  "postTimestamp": 1708318050,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/77b064e6bc05d78bda10217a90f30592297742a8.zip",
+  "sizeBytes": 205635059,
+  "securityPatch": "2024-02-05",
+  "sdk": "33",
+  "device": "Infinix-X6832",
+  "checkinDevice": "Infinix-X6832",
+  "title": "X6832-H333JKLQ-T-GL-231215V1410-240219V1508_20240219134119",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X6832-H333JKLQ-T-GL-240219V1508<br>    \n\nOptimized issues:  <br>                     \n1.Updated Google Security Patch to February 5, 2024. <br>            \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 10657,
+  "archiveUrls": []
+}

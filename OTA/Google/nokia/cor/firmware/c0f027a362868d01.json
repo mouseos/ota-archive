@@ -1,0 +1,28 @@
+{
+  "preBuild": "Nokia/CosmoRefresh_00EEA/COR:11/RP1A.201005.001/00WW_1_300:user/release-keys|Nokia/CosmoRefresh_00FD/COR:11/RP1A.201005.001/00WW_1_300:user/release-keys|Nokia/CosmoRefresh_00ID/COR:11/RP1A.201005.001/00WW_1_300:user/release-keys|Nokia/CosmoRefresh_00IN/COR:11/RP1A.201005.001/00WW_1_300:user/release-keys|Nokia/CosmoRefresh_00M0/COR:11/RP1A.201005.001/00WW_1_300:user/release-keys|Nokia/CosmoRefresh_00RU/COR:11/RP1A.201005.001/00WW_1_300:user/release-keys|Nokia/CosmoRefresh_00WW/COR:11/RP1A.201005.001/00WW_1_300:user/release-keys|Nokia/CosmoRefresh_0GWW/COR:11/RP1A.201005.001/00WW_1_300:user/release-keys",
+  "postBuild": "Nokia/CosmoRefresh_00EEA/COR:11/RP1A.201005.001/00WW_1_30C:user/release-keys|Nokia/CosmoRefresh_00FD/COR:11/RP1A.201005.001/00WW_1_30C:user/release-keys|Nokia/CosmoRefresh_00ID/COR:11/RP1A.201005.001/00WW_1_30C:user/release-keys|Nokia/CosmoRefresh_00IN/COR:11/RP1A.201005.001/00WW_1_30C:user/release-keys|Nokia/CosmoRefresh_00M0/COR:11/RP1A.201005.001/00WW_1_30C:user/release-keys|Nokia/CosmoRefresh_00RU/COR:11/RP1A.201005.001/00WW_1_30C:user/release-keys|Nokia/CosmoRefresh_00WW/COR:11/RP1A.201005.001/00WW_1_30C:user/release-keys|Nokia/CosmoRefresh_0GWW/COR:11/RP1A.201005.001/00WW_1_30C:user/release-keys",
+  "postTimestamp": 1716862410,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/6350380cc48f5d3aa894a823397a456fce3bb08a.zip",
+  "sizeBytes": 19797520,
+  "securityPatch": "2024-06-01",
+  "sdk": "30",
+  "device": "COR",
+  "checkinDevice": "COR",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2024-06<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "custom1",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 10327,
+  "archiveUrls": []
+}

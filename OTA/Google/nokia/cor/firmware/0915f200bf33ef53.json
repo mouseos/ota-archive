@@ -1,0 +1,28 @@
+{
+  "preBuild": "Nokia/CosmoRefresh_00EEA/COR:11/RP1A.201005.001/00WW_1_020:user/release-keys|Nokia/CosmoRefresh_00FD/COR:11/RP1A.201005.001/00WW_1_020:user/release-keys|Nokia/CosmoRefresh_00ID/COR:11/RP1A.201005.001/00WW_1_020:user/release-keys|Nokia/CosmoRefresh_00IN/COR:11/RP1A.201005.001/00WW_1_020:user/release-keys|Nokia/CosmoRefresh_00M0/COR:11/RP1A.201005.001/00WW_1_020:user/release-keys|Nokia/CosmoRefresh_00RU/COR:11/RP1A.201005.001/00WW_1_020:user/release-keys|Nokia/CosmoRefresh_00WW/COR:11/RP1A.201005.001/00WW_1_020:user/release-keys|Nokia/CosmoRefresh_0GWW/COR:11/RP1A.201005.001/00WW_1_020:user/release-keys",
+  "postBuild": "Nokia/CosmoRefresh_00EEA/COR:11/RP1A.201005.001/00WW_1_200:user/release-keys|Nokia/CosmoRefresh_00FD/COR:11/RP1A.201005.001/00WW_1_200:user/release-keys|Nokia/CosmoRefresh_00ID/COR:11/RP1A.201005.001/00WW_1_200:user/release-keys|Nokia/CosmoRefresh_00IN/COR:11/RP1A.201005.001/00WW_1_200:user/release-keys|Nokia/CosmoRefresh_00M0/COR:11/RP1A.201005.001/00WW_1_200:user/release-keys|Nokia/CosmoRefresh_00RU/COR:11/RP1A.201005.001/00WW_1_200:user/release-keys|Nokia/CosmoRefresh_00WW/COR:11/RP1A.201005.001/00WW_1_200:user/release-keys|Nokia/CosmoRefresh_0GWW/COR:11/RP1A.201005.001/00WW_1_200:user/release-keys",
+  "postTimestamp": 1661183881,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/fa734170603e65cc39b2c044609ab0ec5b4422b4.zip",
+  "sizeBytes": 212585241,
+  "securityPatch": "2022-08-05",
+  "sdk": "30",
+  "device": "COR",
+  "checkinDevice": "COR",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Android 11 (V1.200)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2022-08<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "custom1",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 10324,
+  "archiveUrls": []
+}

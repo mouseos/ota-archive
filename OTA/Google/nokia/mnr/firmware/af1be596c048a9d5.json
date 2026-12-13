@@ -1,9 +1,9 @@
 {
-  "preBuild": "Nokia/Monster_00EEA/MNR:11/RP1A.201005.001/00WW_1_41A:user/release-keys|Nokia/Monster_00RU/MNR:11/RP1A.201005.001/00WW_1_41A:user/release-keys|Nokia/Monster_00WW/MNR:11/RP1A.201005.001/00WW_1_41A:user/release-keys",
+  "preBuild": "Nokia/Monster_00EEA/MNR:11/RP1A.201005.001/00WW_1_660:user/release-keys|Nokia/Monster_00RU/MNR:11/RP1A.201005.001/00WW_1_660:user/release-keys|Nokia/Monster_00WW/MNR:11/RP1A.201005.001/00WW_1_660:user/release-keys",
   "postBuild": "Nokia/Monster_00EEA/MNR:11/RP1A.201005.001/00WW_1_830:user/release-keys|Nokia/Monster_00RU/MNR:11/RP1A.201005.001/00WW_1_830:user/release-keys|Nokia/Monster_00WW/MNR:11/RP1A.201005.001/00WW_1_830:user/release-keys",
   "postTimestamp": 1659855353,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/ac51294868785eb11ad61f34c1d542ba5c324420.zip",
-  "sizeBytes": 303109102,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/aa19ec0ef6b02e0bf800aee6bd6056259aed1f33.zip",
+  "sizeBytes": 208133031,
   "securityPatch": "2022-08-05",
   "sdk": "30",
   "device": "MNR",
@@ -23,7 +23,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 9870,
+  "sourceId": 10541,
   "archiveUrls": [
     "https://archive.org/download/ota-google-nokia-mnr/cbb030d39883122381c2b1d5b07f041455cf9e74.zip"
   ]

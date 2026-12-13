@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/CPH2749/OP611FL1:17/CP2A.260605.016/B.R4T3.1339f06_1392bb5_13213dd:user/release-keys",
+  "preBuild": "OnePlus/CPH2749/OP611FL1:17/CP2A.260605.016/B.R4T3.55357f5-2eb9868-2eda512:user/release-keys",
   "postBuild": "OnePlus/CPH2749/OP611FL1:17/CP2A.260605.016/B.R4T3.13ebdb6_12c69f3_12baa91:user/release-keys",
   "postTimestamp": 1793698584,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/7eb735df03b491b5ae398fc16676d1ffdd93e594.zip",
-  "sizeBytes": 2011799071,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/0db34c92c9d34ea64e54b9e0b31542c09d687954.zip",
+  "sizeBytes": 2011319438,
   "securityPatch": "2026-11-01",
   "sdk": "37",
   "device": "OP611FL1",
@@ -30,7 +30,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 7328,
+  "sourceId": 10332,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-op611fl1/7eb735df03b491b5ae398fc16676d1ffdd93e594.zip"
   ]

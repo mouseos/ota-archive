@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X693-GL/Infinix-X693:11/RP1A.200720.011/210329V413:user/release-keys",
+  "postBuild": "Infinix/X693-GL/Infinix-X693:11/RP1A.200720.011/210429V504:user/release-keys",
+  "postTimestamp": 1619696194,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/da1d96ccd83f8613ae434f744b4af6386d4f656f.zip",
+  "sizeBytes": 378415676,
+  "securityPatch": "2021-03-05",
+  "sdk": "30",
+  "device": "Infinix-X693",
+  "checkinDevice": "Infinix-X693",
+  "title": "X693-H697BCDEFTU-R-GL-210329V413-210429V504_20210429203415",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X693-H697BCDEFTU-R-GL-210429V504<br>\nFixed issues:<br>\n1.Optimized the stability issue from user feedback.<br>\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 10597,
+  "archiveUrls": []
+}

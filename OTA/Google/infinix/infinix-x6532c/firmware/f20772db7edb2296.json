@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6532C-IN/Infinix-X6532C:14/UP1A.231005.007/241214V1319:user/release-keys",
+  "postBuild": "Infinix/X6532C-IN/Infinix-X6532C:14/UP1A.231005.007/250107V1362:user/release-keys",
+  "postTimestamp": 1736236057,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/cbdef34fe5683fe701d089c474a6e8e3633f3ca5.zip",
+  "sizeBytes": 139885944,
+  "securityPatch": "2025-01-05",
+  "sdk": "34",
+  "device": "Infinix-X6532C",
+  "checkinDevice": "Infinix-X6532C",
+  "title": "X6532C-MF380EG-UGo-IN-241214V1319-to-X6532C-MF380EG-UGo-IN-250107V1362",
+  "description": "Caution!This update may cause rooted devices to freeze.<br> Please plug in charge to OTA upgrade when power is lower than 50%.<br> Update version:<br>X6532C-MF380EG-UGo-IN-250107V1362 <br><br> Add, delete, update functions or applications (Changed Functions):<br> 1. Updated some built-in apps<br> 2. Updated APN parameters<br> 3. Update security patch to 2025/1/5<br> 4. Fix some aftersale issues<br><br> Reminding:<br> 1.Optimized system stability and performance while fixing other issues",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 10612,
+  "archiveUrls": []
+}

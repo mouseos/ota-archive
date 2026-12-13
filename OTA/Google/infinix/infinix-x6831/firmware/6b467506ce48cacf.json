@@ -1,0 +1,26 @@
+{
+  "preBuild": "Infinix/X6831-RU/Infinix-X6831:13/TP1A.220624.014/240805V2768:user/release-keys",
+  "postBuild": "Infinix/X6831-RU/Infinix-X6831:13/TP1A.220624.014/241031V2805:user/release-keys",
+  "postTimestamp": 1730344976,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/0055b5efb0230e4dc30704e3fb389b86f128f77a.zip",
+  "sizeBytes": 122056276,
+  "securityPatch": "2024-10-05",
+  "sdk": "33",
+  "device": "Infinix-X6831",
+  "checkinDevice": "Infinix-X6831",
+  "title": "X6831-V7510AEF-T-RU-240805V2768-to-X6831-V7510AEF-T-RU-241031V2805",
+  "description": "Внимание! Это обновление может вызвать сбои на устройствах с полученными правами Root.<br>\nПожалуйста, подключите зарядное устройство для процесса обновления OTA, если заряд батареи составляет менее 50%.<br>\nВерсия обновления: X6831-V7510AEF-T-RU-241031V2805<br>\nОптимизированные проблемы:<br>\nОптимизированы безопасность и стабильность системы с последним патчем безопасности от Google.<br>\nНапоминание:<br>\nОптимизирована стабильность и производительность системы при исправлении других проблем.<br>\nПосетите форум XClub (Geekbar) для получения дополнительной информации.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 10681,
+  "archiveUrls": []
+}

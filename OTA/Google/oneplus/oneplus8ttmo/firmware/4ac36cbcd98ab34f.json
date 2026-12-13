@@ -1,9 +1,9 @@
 {
-  "preBuild": "OnePlus/OnePlus8TTMO/OnePlus8TTMO:14/UKQ1.230924.001/R.163aaa4-1f72d_418a8:user/release-keys",
+  "preBuild": "OnePlus/OnePlus8TTMO/OnePlus8TTMO:14/UKQ1.230924.001/R.17f484f_1-120db2:user/release-keys",
   "postBuild": "OnePlus/OnePlus8TTMO/OnePlus8TTMO:14/UKQ1.230924.001/R.19c7cbf_1-2f4222:user/release-keys",
   "postTimestamp": 1724895621,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/80b2d5be4ade709b6c2cc1934aa8463a38d18ede.zip",
-  "sizeBytes": 669675301,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/7a5ffa9ee00d4e87f478613b2393fccf177da5fd.zip",
+  "sizeBytes": 121183011,
   "securityPatch": "2024-09-05",
   "sdk": "34",
   "device": "OnePlus8TTMO",
@@ -17,7 +17,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "otachecker",
-  "sourceId": 338,
+  "sourceId": 10730,
   "archiveUrls": [
     "https://archive.org/download/ota-google-oneplus-oneplus8ttmo/80b2d5be4ade709b6c2cc1934aa8463a38d18ede.zip"
   ]

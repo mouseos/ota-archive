@@ -1,14 +1,14 @@
 {
-  "preBuild": "Infinix/X6880-OP/Infinix-X6880:15/AP3A.240905.015.A2/145011:user/release-keys",
+  "preBuild": "Infinix/X6880-OP/Infinix-X6880:15/AP3A.240905.015.A2/128002:user/release-keys",
   "postBuild": "Infinix/X6880-OP/Infinix-X6880:15/AP3A.240905.015.A2/200001:user/release-keys",
   "postTimestamp": 1791961478,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/296fd991dcaa7f45a39f2bcc09c321e6c189fc64.zip",
-  "sizeBytes": 511742070,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/6468e43a0c89babd12a4fcdc757b6397481c8596.zip",
+  "sizeBytes": 612805775,
   "securityPatch": "2026-10-05",
   "sdk": "35",
   "device": "Infinix-X6880",
   "checkinDevice": "Infinix-X6880",
-  "title": "X6880-15.1.2.145SP10-OP001PF001AZ-15.1.2.200-OP001PF001AZ_20261026190755",
+  "title": "X6880-15.1.2.128-OP001PF001AZ-15.1.2.200-OP001PF001AZ_20261026190837",
   "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X6880-15.1.2.200(OP001PF001AZ)<br><br>Changed Functions:<br>1. Updated Google Security Patch to October 5, 2026.<br><br>Reminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
   "otaType": "incremental",
   "abType": "AB",
@@ -32,7 +32,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "otachecker",
-  "sourceId": 7493,
+  "sourceId": 10693,
   "archiveUrls": [
     "https://archive.org/download/ota-google-infinix-infinix-x6880/ff7b85c0175920b1d278b59f2662983be9d82b23.zip"
   ]
