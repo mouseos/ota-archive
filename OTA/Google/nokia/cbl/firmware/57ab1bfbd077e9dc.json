@@ -24,5 +24,7 @@
   "hasApex": false,
   "source": "otachecker",
   "sourceId": 9606,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-nokia-cbl/e84ef2cc0aedecfc793472e2c7ffb5cbde06efbf.zip"
+  ]
 }
