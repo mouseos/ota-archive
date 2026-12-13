@@ -18,5 +18,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 10280,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-hmd-mkda/518afcc407ce3a6786209e6f7280752d6ab1841d.zip"
+  ]
 }
