@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H576/Infinix-X625C:9/PPR1.180610.011/AB-201013V392:user/release-keys",
+  "postBuild": "Infinix/H576/Infinix-X625C:9/PPR1.180610.011/AB-201203V409:user/release-keys",
+  "postTimestamp": 1606999076,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/021e76adac4cc7a828258aa9f954baf4453cf495.zip",
+  "sizeBytes": 98463447,
+  "securityPatch": "2020-12-05",
+  "sdk": "28",
+  "device": "Infinix-X625C",
+  "checkinDevice": "Infinix-X625C",
+  "title": "X625C-H576AB-P-201013V392-201203V409_20201207202203",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X625C-H576AB-P-201203V409<br>\n\nChanged Functions: <br>     \n1.Updated Google Security Patch to December 5, 2020. <br>\n\n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB forum (http://bbs.infinixmobility.com) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 209715200,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9951,
+  "archiveUrls": []
+}

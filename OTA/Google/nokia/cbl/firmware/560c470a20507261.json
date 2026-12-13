@@ -1,0 +1,27 @@
+{
+  "preBuild": "",
+  "postBuild": "Nokia/Cable_00FD/CBL:11/RKQ1.210215.001/00WW_2_160:user/release-keys",
+  "postTimestamp": 1634903015,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/1a3fd9013a19eff09c107d8f1c9e20f1313e11e3.zip",
+  "sizeBytes": 1250986282,
+  "securityPatch": "2021-11-05",
+  "sdk": "30",
+  "device": "CBL",
+  "checkinDevice": "CBL",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Android 11 (V2.160)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2021-11<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "full",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "carrier",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9590,
+  "archiveUrls": []
+}

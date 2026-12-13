@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X1101B-OP/Infinix-X1101B:14/UP1A.231005.007/260407V1739:user/release-keys",
+  "postBuild": "Infinix/X1101B-OP/Infinix-X1101B:14/UP1A.231005.007/260625V1747:user/release-keys",
+  "postTimestamp": 1782360699,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/5eae9cd6316f9187978294616721404e7ada0f3d.zip",
+  "sizeBytes": 84288237,
+  "securityPatch": "2026-08-01",
+  "sdk": "34",
+  "device": "Infinix-X1101B",
+  "checkinDevice": "Infinix-X1101B",
+  "title": "X1101B-M1101CDEGHIJKL-U-OP-260407V1739-to-X1101B-M1101CDEGHIJKL-U-OP-260625V1747",
+  "description": "<br>Please plug in charger to OTA upgrade when power is lower than 50%.<br><br>Update Version:<br>X1101B-M1101CDEGHIJKL-U-OP-260625V1747<br><br>Changed Functions:<br>1. Updated Google Security Patch to August 1, 2026.<br><br>Reminding:<br>\n\n1. Optimized system stability and performance while fixing other issues.<br>\n\n2. Visit the XClub forum (https://www.infinix.club) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm_dlkm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 10127,
+  "archiveUrls": []
+}

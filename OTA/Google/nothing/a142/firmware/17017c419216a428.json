@@ -1,9 +1,9 @@
 {
-  "preBuild": "Nothing/Pacman/Pacman:16/BP2A.250605.031.A3/2608130941:user/release-keys|Nothing/PacmanEEA/Pacman:16/BP2A.250605.031.A3/2608130941:user/release-keys|Nothing/PacmanIND/Pacman:16/BP2A.250605.031.A3/2608130941:user/release-keys|Nothing/PacmanJPN/Pacman:16/BP2A.250605.031.A3/2608130941:user/release-keys",
+  "preBuild": "Nothing/Pacman/Pacman:16/BP2A.250605.031.A3/2609281157:user/release-keys|Nothing/PacmanEEA/Pacman:16/BP2A.250605.031.A3/2609281157:user/release-keys|Nothing/PacmanIND/Pacman:16/BP2A.250605.031.A3/2609281157:user/release-keys|Nothing/PacmanJPN/Pacman:16/BP2A.250605.031.A3/2609281157:user/release-keys",
   "postBuild": "Nothing/Pacman/Pacman:17/CP2A.260605.016/2612031127:user/release-keys|Nothing/PacmanEEA/Pacman:17/CP2A.260605.016/2612031127:user/release-keys|Nothing/PacmanIND/Pacman:17/CP2A.260605.016/2612031127:user/release-keys|Nothing/PacmanJPN/Pacman:17/CP2A.260605.016/2612031127:user/release-keys",
   "postTimestamp": 1796268447,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/d8cbda5ecea57604ab45f7a70e3ee879205e6106.zip",
-  "sizeBytes": 3148533903,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/97bc40443951555620ad4106b927e0bc5b33cb73.zip",
+  "sizeBytes": 3148800907,
   "securityPatch": "2026-11-01",
   "sdk": "37",
   "device": "Pacman",

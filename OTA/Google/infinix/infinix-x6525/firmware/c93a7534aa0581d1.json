@@ -1,0 +1,29 @@
+{
+  "preBuild": "Infinix/X6525-RU/Infinix-X6525:13/TP1A.220624.014/250513V226:user/release-keys",
+  "postBuild": "Infinix/X6525-RU/Infinix-X6525:13/TP1A.220624.014/250707V229:user/release-keys",
+  "postTimestamp": 1751861304,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/63dfeb832cc240219ae0f99fd28aef8a5396203c.zip",
+  "sizeBytes": 80316469,
+  "securityPatch": "2025-07-05",
+  "sdk": "33",
+  "device": "Infinix-X6525",
+  "checkinDevice": "Infinix-X6525",
+  "title": "X6525-F069CFIGcGfGi-TGo-RU-OTA-250513V226-250707V229_20250707_150927",
+  "description": "<br>Если заряд аккумулятора ниже 50%, перед началом обновления по беспроводной сети подключите телефон к зарядному устройству.<br><br>Версия обновления:<br>X6525-F069CFIGcGfGi-TGo-RU-250707V229<br><br>Изменён функционал:<br> 1. Обновлен патч безопасности Google от 5 июля 2025 года.<br><br>Заключение:<br>\n1. Оптимизированы стабильность и быстродействие системы, а также устранен ряд проблем.<br>\n2. Подробную информацию можно найти в XClub (https://www.infinix.club).<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 10135,
+  "archiveUrls": []
+}

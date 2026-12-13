@@ -1,0 +1,27 @@
+{
+  "preBuild": "Infinix/X6810-GL/Infinix-X6810:11/RP1A.200720.011/230613V797:user/release-keys",
+  "postBuild": "Infinix/X6810-GL/Infinix-X6810:11/RP1A.200720.011/230824V805:user/release-keys",
+  "postTimestamp": 1692896167,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/69390f4bd75719b02e27d19c95c902d46d997e2a.zip",
+  "sizeBytes": 39355437,
+  "securityPatch": "2023-08-05",
+  "sdk": "30",
+  "device": "Infinix-X6810",
+  "checkinDevice": "Infinix-X6810",
+  "title": "X6810-H858AB-R-GL-230613V797-230824V805_20230825013910",
+  "description": "Caution! This update may crash rooted devices.<br>    \nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>    \nUpdate Version:X6810-H858AB-R-GL-230824V805<br>    \n\nOptimized issues:  <br>    \n1.Updated Google Security Patch to August 5, 2023. <br>                              \n2.Improved user experience. <br>          \n\nReminding:<br>    \n1.Optimized system stability and performance while fixing other issues.<br>     \n2.Visit XClub forum(Geekbar)for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 10094,
+  "archiveUrls": []
+}

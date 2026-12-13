@@ -1,0 +1,28 @@
+{
+  "preBuild": "Nokia/Cable_00WW/CBL:10/QKQ1.200809.002/00WW_1_060:user/release-keys",
+  "postBuild": "Nokia/Cable_00WW/CBL:10/QKQ1.200809.002/00WW_1_120:user/release-keys",
+  "postTimestamp": 1621962202,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/fa364a07984f4ec7d13c18048366e70607f6f07c.zip",
+  "sizeBytes": 639364642,
+  "securityPatch": "2021-05-05",
+  "sdk": "29",
+  "device": "CBL",
+  "checkinDevice": "CBL",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Android 10 (V1.120)<br><br><b>What’s New</b><br>- Improved system stability<br>- User interface enhancements<br>- Google Security Patch 2021-05<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 88080384,
+  "partitions": [
+    "boot",
+    "carrier",
+    "product",
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": true,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 9800,
+  "archiveUrls": []
+}

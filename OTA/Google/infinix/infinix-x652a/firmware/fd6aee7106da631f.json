@@ -1,0 +1,25 @@
+{
+  "preBuild": "Infinix/H628/Infinix-X652A:9/PPR1.180610.011/LK-201208V163:user/release-keys",
+  "postBuild": "Infinix/H628/Infinix-X652A:9/PPR1.180610.011/LK-210127V166:user/release-keys",
+  "postTimestamp": 1611725112,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/ee3edf4152fedd64d7c536a6f7622a881feebe50.zip",
+  "sizeBytes": 323887981,
+  "securityPatch": "2021-02-05",
+  "sdk": "28",
+  "device": "Infinix-X652A",
+  "checkinDevice": "Infinix-X652A",
+  "title": "X652A-H628LK-P-201208V163-210127V166_20210127194243",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version:X652A-H628LK-P-210127V166<br>\n\nChanged Functions: <br>     \n1.Updated Google Security Patch to February 5, 2021. <br>\n\n\nReminding:<br>\n1.Optimized system stability and performance while fixing other issues.<br>\n2.Visit the XCLUB(Infinix Help Station) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "BLOCK",
+  "requiredCacheBytes": 314572800,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "otachecker",
+  "sourceId": 10112,
+  "archiveUrls": []
+}

@@ -1,0 +1,22 @@
+{
+  "preBuild": "HMD/Mockingbird_HMWW/MKDA:13/TP1A.220624.014/00WW_1_740:user/release-keys|Nokia/Mockingbird_00EEA/MKDA:13/TP1A.220624.014/00WW_1_740:user/release-keys|Nokia/Mockingbird_00FD/MKDA:13/TP1A.220624.014/00WW_1_740:user/release-keys|Nokia/Mockingbird_00ID/MKDA:13/TP1A.220624.014/00WW_1_740:user/release-keys|Nokia/Mockingbird_00IN/MKDA:13/TP1A.220624.014/00WW_1_740:user/release-keys|Nokia/Mockingbird_00M0/MKDA:13/TP1A.220624.014/00WW_1_740:user/release-keys|Nokia/Mockingbird_00WW/MKDA:13/TP1A.220624.014/00WW_1_740:user/release-keys|Nokia/Mockingbird_0CLA/MKDA:13/TP1A.220624.014/00WW_1_740:user/release-keys|Nokia/Mockingbird_0GWW/MKDA:13/TP1A.220624.014/00WW_1_740:user/release-keys",
+  "postBuild": "HMD/Mockingbird_HMWW/MKDA:13/TP1A.220624.014/00WW_1_74A:user/release-keys|Nokia/Mockingbird_00EEA/MKDA:13/TP1A.220624.014/00WW_1_74A:user/release-keys|Nokia/Mockingbird_00FD/MKDA:13/TP1A.220624.014/00WW_1_74A:user/release-keys|Nokia/Mockingbird_00ID/MKDA:13/TP1A.220624.014/00WW_1_74A:user/release-keys|Nokia/Mockingbird_00IN/MKDA:13/TP1A.220624.014/00WW_1_74A:user/release-keys|Nokia/Mockingbird_00M0/MKDA:13/TP1A.220624.014/00WW_1_74A:user/release-keys|Nokia/Mockingbird_00WW/MKDA:13/TP1A.220624.014/00WW_1_74A:user/release-keys|Nokia/Mockingbird_0CLA/MKDA:13/TP1A.220624.014/00WW_1_74A:user/release-keys|Nokia/Mockingbird_0GWW/MKDA:13/TP1A.220624.014/00WW_1_74A:user/release-keys",
+  "postTimestamp": 1724397627,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/9dc120fbff7c939d31f74160fb9273283b14b403.zip",
+  "sizeBytes": 50229907,
+  "securityPatch": "2024-09-05",
+  "sdk": "33",
+  "device": "MKDA",
+  "checkinDevice": "MKDA",
+  "title": "System update available",
+  "description": "<br><b>Notification</b><br>- Software update - Google Security Patch<br><br><b>What’s New</b><br>- Google Security Patch 2024-09<br><br><b>Advisory Notice</b><br>- It is recommended that Users use Wi-Fi wherever possible in order to download updates. If you wish to use Cellular Mobile connection, please note that downloading data over a Cellular Mobile Network (including when in a Roaming environment), may incur additional charges - check with your Network Provider should you have any concerns.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 10279,
+  "archiveUrls": []
+}

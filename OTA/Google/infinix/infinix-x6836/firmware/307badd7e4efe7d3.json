@@ -1,0 +1,22 @@
+{
+  "preBuild": "Infinix/X6836-OP/Infinix-X6836:13/TP1A.220624.014/231226V1013:user/release-keys",
+  "postBuild": "Infinix/X6836-OP/Infinix-X6836:13/TP1A.220624.014/240117V1091:user/release-keys",
+  "postTimestamp": 1705478955,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/c2970109c1344d10cb72b837c112ce6371b75f45.zip",
+  "sizeBytes": 316226645,
+  "securityPatch": "2024-01-01",
+  "sdk": "33",
+  "device": "Infinix-X6836",
+  "checkinDevice": "Infinix-X6836",
+  "title": "X6836-H6932DEFGHI-T-OP-231226V1013-240117V1091_20240117183927",
+  "description": "Caution! This update may crash rooted devices.<br>\nPlease plug in charger to OTA upgrade when power is lower than 50%.<br>\nUpdate Version: X6836-H6932DEFGHI-T-OP-240117V1091<br>\n\nOptimized Issues:<br>\n1. Updated Google Security Patch to January 1, 2024.<br>\n2. Improved the user experience.<br>\n\nReminding:<br>\n1. Optimized system stability and performance while fixing other issues.<br>\n2. Visit the XClub forum (Geekbar) for more information.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "otachecker",
+  "sourceId": 9977,
+  "archiveUrls": []
+}
