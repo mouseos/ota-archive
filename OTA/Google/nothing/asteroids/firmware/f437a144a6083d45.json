@@ -1,0 +1,29 @@
+{
+  "preBuild": "Nothing/Asteroids/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2611061007:user/release-keys|Nothing/AsteroidsEEA/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2611061007:user/release-keys|Nothing/AsteroidsIND/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2611061007:user/release-keys|Nothing/AsteroidsJPN/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2611061007:user/release-keys|Nothing/AsteroidsPro/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2611061007:user/release-keys|Nothing/AsteroidsProEEA/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2611061007:user/release-keys|Nothing/AsteroidsProIND/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2611061007:user/release-keys|Nothing/AsteroidsProTUR/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2611061007:user/release-keys|Nothing/AsteroidsTUR/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2611061007:user/release-keys",
+  "postBuild": "Nothing/Asteroids/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2612091815:user/release-keys|Nothing/AsteroidsEEA/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2612091815:user/release-keys|Nothing/AsteroidsIND/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2612091815:user/release-keys|Nothing/AsteroidsJPN/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2612091815:user/release-keys|Nothing/AsteroidsPro/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2612091815:user/release-keys|Nothing/AsteroidsProEEA/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2612091815:user/release-keys|Nothing/AsteroidsProIND/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2612091815:user/release-keys|Nothing/AsteroidsProTUR/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2612091815:user/release-keys|Nothing/AsteroidsTUR/Asteroids:17/CQ2A.260522.002-CP2A.260605.016/2612091815:user/release-keys",
+  "postTimestamp": 1796811304,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/58fd000f2b9c3c438daf88cfbd7ed4cf2f1c4289.zip",
+  "sizeBytes": 337734653,
+  "securityPatch": "2026-12-01",
+  "sdk": "37",
+  "device": "Asteroids",
+  "checkinDevice": "Asteroids",
+  "title": "Nothing OS 5.0 (Asteroids-C5.0-261209-1815)",
+  "description": "What's New in This Update\n<b>Visual Refinements</b><br>\n<br>\n👆 Optimised the Quick Settings tile interaction with subtle animations for a smoother visual feel.<br>\n↔️ Refined the remove and resize icon visual display in Quick Settings edit mode.<br>\n🍃 Optimised the widget transition animation smoothness under the Translucent theme.<br>\n<br>\n<b>General Improvements and Bug Fixes</b><br>\n<br>\n🗄️ The separate notification panel and Quick Settings can now collapse quickly by tapping the empty area at the bottom.<br>\n🎮 Improved display refresh rate stability during gameplay.<br>\n🕰️ Improved display stability for AOD analog clock faces.<br>\n📱 Fixed some glitches across Quick Settings and the notification panel for better responsiveness and display stability.<br>\n🔗 Enhanced Bluetooth connection stability.<br>\n📷 Enhanced overall camera stability.<br>\n⚙️ Enhanced overall system stability.<br>\n🛡️ Updated to December 2026 security patch.<br>\n<br> \n<b>Notes:</b><br>\nYour device may use more power and feel warmer during installation. Performance will return to normal after the update is complete.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "checkin",
+  "archiveUrls": []
+}
