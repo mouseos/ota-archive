@@ -25,5 +25,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "checkin",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-fairphone-fairphone_6/a92df809f2ad9a84aab12dc2e0c5790e72bc81a7.zip"
+  ]
 }
