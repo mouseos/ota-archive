@@ -20,5 +20,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "checkin",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-sharp-hh6_sprout/a8d8fdfe5d7ae9d0acc5588146ecfb36dbf7d056.zip"
+  ]
 }
