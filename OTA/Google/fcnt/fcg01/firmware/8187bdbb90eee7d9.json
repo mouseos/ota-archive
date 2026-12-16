@@ -23,5 +23,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "app",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-fcnt-fcg01/6f921f2cf4ead18396db23dd6b623529ee7b1ca2.zip"
+  ]
 }
