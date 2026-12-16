@@ -1,0 +1,29 @@
+{
+  "preBuild": "Nothing/Frogger/Frogger:17/CQ2A.260522.002-CP2A.260605.016/2610232145:user/release-keys|Nothing/FroggerEEA/Frogger:17/CQ2A.260522.002-CP2A.260605.016/2610232145:user/release-keys|Nothing/FroggerIND/Frogger:17/CQ2A.260522.002-CP2A.260605.016/2610232145:user/release-keys|Nothing/FroggerJPN/Frogger:17/CQ2A.260522.002-CP2A.260605.016/2610232145:user/release-keys|Nothing/FroggerTUR/Frogger:17/CQ2A.260522.002-CP2A.260605.016/2610232145:user/release-keys",
+  "postBuild": "Nothing/Frogger/Frogger:17/CQ2A.260522.002-CP2A.260605.016/2612091814:user/release-keys|Nothing/FroggerEEA/Frogger:17/CQ2A.260522.002-CP2A.260605.016/2612091814:user/release-keys|Nothing/FroggerIND/Frogger:17/CQ2A.260522.002-CP2A.260605.016/2612091814:user/release-keys|Nothing/FroggerJPN/Frogger:17/CQ2A.260522.002-CP2A.260605.016/2612091814:user/release-keys|Nothing/FroggerTUR/Frogger:17/CQ2A.260522.002-CP2A.260605.016/2612091814:user/release-keys",
+  "postTimestamp": 1796811277,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/743b2faf3b2d8dfd9985a89b8a6b1a8cbc329dce.zip",
+  "sizeBytes": 336552133,
+  "securityPatch": "2026-12-01",
+  "sdk": "37",
+  "device": "Frogger",
+  "checkinDevice": "Frogger",
+  "title": "Nothing OS 5.0 (Frogger-C5.0-261209-1814)",
+  "description": "What's New in This Update\n<b>Visual Refinements</b><br>\n<br>\n👆 Optimised the Quick Settings tile interaction with subtle animations for a smoother visual feel.<br>\n↔️ Refined the remove and resize icon visual display in Quick Settings edit mode.<br>\n🍃 Optimised the widget transition animation smoothness under the Translucent theme.<br>\n<br>\n<b>General Improvements and Bug Fixes</b><br>\n<br>\n🗄️ The separate notification panel and Quick Settings can now collapse quickly by tapping the empty area at the bottom.<br>\n🎮 Improved display refresh rate stability during gameplay.<br>\n🕰️ Improved display stability for AOD analog clock faces.<br>\n🫆 Fixed occasional screen flickering when waking the screen to unlock with fingerprint.<br>\n📱 Fixed some glitches across Quick Settings and the notification panel for better responsiveness and display stability.<br>\n🔗 Enhanced Bluetooth connection stability.<br>\n📷 Enhanced overall camera stability.<br>\n⚙️ Enhanced overall system stability.<br>\n🛡️ Updated to December 2026 security patch.<br>\n<br> \n<b>Notes:</b><br>\nYour device may use more power and feel warmer during installation. Performance will return to normal after the update is complete.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "checkin",
+  "archiveUrls": []
+}
