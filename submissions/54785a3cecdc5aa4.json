@@ -1,9 +1,0 @@
-{
-  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/4624066b54166b5c8c6f189f42dbff7b4ee4eb02.zip",
-  "fingerprint": "google/tegu_beta/tegu:DEV/DP21.261120.006/17058340:user/release-keys",
-  "manufacturer": "google",
-  "brand": "google",
-  "model": "pixel_9a",
-  "title": "Android 17",
-  "description": "このアップデートでは、デバイスの重大なバグの修正、パフォーマンスと安定性の改善が行われています。詳しくは <a href=\"http://g.co/pixel/community\">g.co/pixel/community</a> をご覧ください。\n\n<p>モバイル ネットワーク経由で、またはローミング時にアップデートをダウンロードすると、追加料金が発生する場合があります。"
-}
