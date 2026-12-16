@@ -1,0 +1,24 @@
+{
+  "preBuild": "SHARP/FS8032_00A0/HH6_sprout:10/QKQ1.190828.002/FS8032T0910Q:user/release-keys",
+  "postBuild": "SHARP/FS8032_00A0/HH6_sprout:10/QKQ1.190828.002/FS8032T1019Q:user/release-keys",
+  "postTimestamp": 1603073892,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/9554fcbd2a66f606a990b3d236146e0d52a21cac.zip",
+  "sizeBytes": 7515632,
+  "securityPatch": "2020-10-01",
+  "sdk": "29",
+  "device": "HH6_sprout",
+  "checkinDevice": "HH6_sprout",
+  "title": "System update available",
+  "description": "<br><b>Advisory Notice</b><br>- Downloading updates over mobile networks or when roaming may result in charges depending on your plan, please use Wi-Fi to download. <br><br><b>What’s New</b> <br>- Update Android security patch",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "system",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": false,
+  "source": "checkin",
+  "archiveUrls": []
+}
