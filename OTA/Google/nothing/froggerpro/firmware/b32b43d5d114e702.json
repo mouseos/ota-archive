@@ -1,0 +1,29 @@
+{
+  "preBuild": "Nothing/FroggerPro/FroggerPro:17/CQ2A.260522.002-CP2A.260605.016/2610211625:user/release-keys|Nothing/FroggerProEEA/FroggerPro:17/CQ2A.260522.002-CP2A.260605.016/2610211625:user/release-keys|Nothing/FroggerProIND/FroggerPro:17/CQ2A.260522.002-CP2A.260605.016/2610211625:user/release-keys|Nothing/FroggerProJPN/FroggerPro:17/CQ2A.260522.002-CP2A.260605.016/2610211625:user/release-keys|Nothing/FroggerProTUR/FroggerPro:17/CQ2A.260522.002-CP2A.260605.016/2610211625:user/release-keys",
+  "postBuild": "Nothing/FroggerPro/FroggerPro:17/CQ2A.260522.002-CP2A.260605.016/2612071917:user/release-keys|Nothing/FroggerProEEA/FroggerPro:17/CQ2A.260522.002-CP2A.260605.016/2612071917:user/release-keys|Nothing/FroggerProIND/FroggerPro:17/CQ2A.260522.002-CP2A.260605.016/2612071917:user/release-keys|Nothing/FroggerProJPN/FroggerPro:17/CQ2A.260522.002-CP2A.260605.016/2612071917:user/release-keys|Nothing/FroggerProTUR/FroggerPro:17/CQ2A.260522.002-CP2A.260605.016/2612071917:user/release-keys",
+  "postTimestamp": 1796642230,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/ac2555bb3c02cb049bdd09e9a3ee3be8a3a1cf83.zip",
+  "sizeBytes": 403234929,
+  "securityPatch": "2026-12-01",
+  "sdk": "37",
+  "device": "FroggerPro",
+  "checkinDevice": "FroggerPro",
+  "title": "Nothing OS 5.0 (FroggerPro-C5.0-261207-1917)",
+  "description": "What's New in This Update\n<b>Visual Refinements</b><br>\n<br>\n👆 Optimised the Quick Settings tile interaction with subtle animations for a smoother visual feel.<br>\n↔️ Refined the remove and resize icon visual display in Quick Settings edit mode.<br>\n🍃 Optimised the widget transition animation smoothness under the Translucent theme.<br>\n<br>\n<b>General Improvements and Bug Fixes</b><br>\n<br>\n🗄️ The separate notification panel and Quick Settings can now collapse quickly by tapping the empty area at the bottom.<br>\n📱 Refined toggle contrast in certain Settings UI for clearer visibility.<br>\n🕰️ Improved display stability for AOD analog clock faces.<br>\n🛜 Updated the maximum Wi-Fi hotspot connection limit to 16.<br>\n🔔 Fixed an issue where the notification volume icon didn't update when muting or unmuting using the slider in Sound & Vibration.<br>\n💾 Fixed an issue that prevented external drives from being recognised on the device.<br>\n📞 Fixed occasional audio distortion and noise in incoming call ringtones.<br>\n📷 Enhanced overall camera stability.<br>\n⚙️ Enhanced overall system stability.<br>\n🛡️ Updated to December 2026 security patch.<br>\n<br> \n<b>Notes:</b><br>\nYour device may use more power and feel warmer during installation. Performance will return to normal after the update is complete.<br>",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_dlkm",
+    "system_ext",
+    "vendor",
+    "vendor_dlkm"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "checkin",
+  "archiveUrls": []
+}
