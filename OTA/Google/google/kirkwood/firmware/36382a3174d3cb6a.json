@@ -27,5 +27,7 @@
   "hasApex": true,
   "source": "otachecker",
   "sourceId": 2521,
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-google-kirkwood/02c7281b7b3e35f56ac652b2e50c38ca41331da4.zip"
+  ]
 }
