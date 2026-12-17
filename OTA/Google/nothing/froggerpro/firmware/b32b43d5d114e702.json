@@ -25,5 +25,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "checkin",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-nothing-froggerpro/ac2555bb3c02cb049bdd09e9a3ee3be8a3a1cf83.zip"
+  ]
 }
