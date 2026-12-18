@@ -1,0 +1,9 @@
+{
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/b3b2dace16c91c77e32aaf65c1aeb419e7e20b54.zip",
+  "fingerprint": "FCNT/FCG02_jp_kdi/FCG02:16/V54RK51B/FCG02.20260724:user/release-keys",
+  "manufacturer": "",
+  "brand": "fcnt",
+  "model": "fcg02",
+  "title": "システムアップデートが利用可能",
+  "description": "【更新内容】（ビルド番号：V55RK53C）<br> \n・セキュリティの向上<br> \n<br> ※その他の更新も含まれています。\n<br>\n※インストール中は本機の電源を切らないでください。<br>\n注意事項に関する詳細は弊社ホームページをご確認ください。"
+}
