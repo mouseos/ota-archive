@@ -1,0 +1,27 @@
+{
+  "preBuild": "FCNT/FCG01_jp_kdi/FCG01:13/V65RK39B/FCG01.20230324:user/release-keys",
+  "postBuild": "FCNT/FCG01_jp_kdi/FCG01:13/V70RK50C/FCG01.20240622:user/release-keys",
+  "postTimestamp": 1719027978,
+  "otaUrl": "https://ota.googlezip.net/packages/ota-api/package/19de478bb90985373ec4326b528de55ac05d8365.zip",
+  "sizeBytes": 95352779,
+  "securityPatch": "2023-11-01",
+  "sdk": "33",
+  "device": "FCG01",
+  "checkinDevice": "FCG01",
+  "title": "システムアップデートが利用可能",
+  "description": "【更新内容】（ビルド番号：V70RK50C）<br>\n・通話後の操作改善<br> \n<br>\n※インストール中は本機の電源を切らないでください。<br>\n注意事項に関する詳細は弊社ホームページをご確認ください。",
+  "otaType": "incremental",
+  "abType": "AB",
+  "requiredCacheBytes": 0,
+  "partitions": [
+    "odm",
+    "product",
+    "system",
+    "system_ext",
+    "vendor"
+  ],
+  "hasFirmware": false,
+  "hasApex": true,
+  "source": "app",
+  "archiveUrls": []
+}
