@@ -26,5 +26,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "checkin",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-nothing-galaxian/8b49c3bec19a182f0f08c60eed0a0c84f3cc481b.zip"
+  ]
 }
