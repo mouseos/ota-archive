@@ -24,5 +24,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "checkin",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-nothing-pong/9458e8c4885dcaa90d997965c38b4f0ab0e835c8.zip"
+  ]
 }
