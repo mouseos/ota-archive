@@ -23,5 +23,7 @@
   "hasFirmware": false,
   "hasApex": true,
   "source": "checkin",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-benesse-50s904/b431496b5810c15860563128753d7bc3e77e4559.zip"
+  ]
 }
