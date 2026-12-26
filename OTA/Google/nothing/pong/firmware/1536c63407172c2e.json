@@ -1,9 +1,9 @@
 {
-  "preBuild": "Nothing/Pong/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2608181726:user/release-keys|Nothing/PongEEA/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2608181726:user/release-keys|Nothing/PongIND/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2608181726:user/release-keys",
+  "preBuild": "Nothing/Pong/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2610141615:user/release-keys|Nothing/PongEEA/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2610141615:user/release-keys|Nothing/PongIND/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2610141615:user/release-keys",
   "postBuild": "Nothing/Pong/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2612141237:user/release-keys|Nothing/PongEEA/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2612141237:user/release-keys|Nothing/PongIND/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2612141237:user/release-keys",
   "postTimestamp": 1797223047,
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/9458e8c4885dcaa90d997965c38b4f0ab0e835c8.zip",
-  "sizeBytes": 139649316,
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/ae5ba1aa98f77d36fc9d9b2d4a6f8a44e5d98c9c.zip",
+  "sizeBytes": 112194412,
   "securityPatch": "2026-12-01",
   "sdk": "36",
   "device": "Pong",
