@@ -1,0 +1,9 @@
+{
+  "otaUrl": "https://android.googleapis.com/packages/ota-api/kddi_jwt_jwtjpkdi/9cae1afebc93edcdddf0ae0e24db4beeacf67fde.zip",
+  "fingerprint": "KDDI/JWT_jp_kdi/JWT:8.0.0/SB217/01.00.01:user/release-keys",
+  "manufacturer": "",
+  "brand": "kddi",
+  "model": "jwt",
+  "title": "ソフトウェア更新",
+  "description": "新しいソフトウェアのダウンロードが可能です。<br>\nソフトウェア更新により、セキュリティの強化と、より快適にご利用いただくための改善が適用されますので、ダウンロードと更新の実施をお願いします。<br><br>\n■注意事項<br>\n・Wi-Fi通信環境下での実行をお勧めします。<br>\n・40%以上の電池残量が必要です。<br>\n・アップデート中は110番、119番、118番への電話も含め、メール送受信などすべての機能は操作できません。<br>"
+}
