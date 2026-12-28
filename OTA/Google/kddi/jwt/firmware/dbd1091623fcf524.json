@@ -22,5 +22,7 @@
   "hasFirmware": true,
   "hasApex": false,
   "source": "app",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-kddi-jwt/9cae1afebc93edcdddf0ae0e24db4beeacf67fde.zip"
+  ]
 }
