@@ -1,0 +1,8 @@
+{
+  "ro.product.model": "P710",
+  "ro.build.fingerprint": "Rakuten/P710/P710:10/QKQ1.200706.002/551:user/release-keys",
+  "ro.product.brand": "Rakuten",
+  "ro.build.version.sdk": "29",
+  "ro.build.version.security_patch": "2023-01-01",
+  "ro.product.device": "P710"
+}
