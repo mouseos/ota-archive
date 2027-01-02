@@ -1,9 +1,0 @@
-{
-  "otaUrl": "https://android.googleapis.com/packages/ota-api/package/38a631f29b312d2c73ef0e0d9ae5991881d72d2d.zip",
-  "fingerprint": "SHARP/SH-M09/SH-M09:11/S6010/03.00.00:user/release-keys",
-  "manufacturer": "",
-  "brand": "sharp",
-  "model": "sh-m09",
-  "title": "システムアップデート",
-  "description": "システムアップデートが利用可能です。（パケット通信が発生しますので、Wi-Fi通信環境下での実行をお勧めします。)<br>\n<br>\n更新できない場合は、お手数ですが下記にご連絡をお願い致します<br>\n<br>\nシャープデータ通信サポートセンター<br>\n電話番号 050-5846-5418<br>\n受付時間 10:00-17:00"
-}
