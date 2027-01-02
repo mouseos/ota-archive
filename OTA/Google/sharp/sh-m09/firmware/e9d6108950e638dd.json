@@ -19,5 +19,7 @@
   "hasFirmware": false,
   "hasApex": false,
   "source": "app",
-  "archiveUrls": []
+  "archiveUrls": [
+    "https://archive.org/download/ota-google-sharp-sh-m09/38a631f29b312d2c73ef0e0d9ae5991881d72d2d.zip"
+  ]
 }
